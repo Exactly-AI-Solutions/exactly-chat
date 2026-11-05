@@ -4,7 +4,7 @@
  * findings they account for. A hit means "this wording is in the prompt",
  * not "this line caused it": confirm with an ablation before editing.
  *
- *   npx tsx evals/trace.ts --transcripts <dir> [--kb <file>] [--client-dir client-config/corgi] \
+ *   npx tsx evals/trace.ts --transcripts <dir> [--kb <file>] [--client-dir client-config/corgi-variants/A] \
  *     [--as-of <iso>] [--checks voice.,leak.]   (prefixes of check ids; default voice.)
  */
 import { readFileSync } from "node:fs";
@@ -19,8 +19,8 @@ if (!args.transcripts) {
   console.error("Usage: npx tsx evals/trace.ts --transcripts <dir> [--kb <file>] [--client-dir <dir>] [--as-of <iso>] [--checks voice.]");
   process.exit(1);
 }
-const dir = args["client-dir"] ?? "client-config/corgi";
-const kbPath = args.kb ?? "kb/corgi/v3/Corgi_Runtime_Facts_firstperson_2026-11-02.md";
+const dir = args["client-dir"] ?? "client-config/corgi-variants/A";
+const kbPath = args.kb ?? join(dir, "kb.md");
 const prefixes = (args.checks ?? "voice.").split(",");
 
 type Unit = { where: string; text: string; grams: Set<string> };

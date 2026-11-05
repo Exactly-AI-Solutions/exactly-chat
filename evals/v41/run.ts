@@ -37,10 +37,12 @@ export function parseArgs(argv: string[]): Record<string, string | undefined> {
   return out;
 }
 
+// Variant A is byte-identical to the live Corgi files and, unlike them, is tracked in git, so the scorer
+// runs from a clean checkout. build-variants.ts verifies the copy against the live files when it rebuilds.
 export const DEFAULT_CORPUS = [
-  "client-config/corgi/guidelines.md",
-  "client-config/corgi/qa-samples.md",
-  "kb/corgi/v3/Corgi_Runtime_Facts_firstperson_2026-11-02.md",
+  "client-config/corgi-variants/A/guidelines.md",
+  "client-config/corgi-variants/A/qa-samples.md",
+  "client-config/corgi-variants/A/kb.md",
 ];
 
 export const DEFAULT_IDENTITY = "client-config/corgi/spec/identity.json";
