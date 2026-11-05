@@ -108,6 +108,15 @@ check("voice ruling 2: the first-person version is fine", conv(["We're the brand
 check("voice ruling 4: quote attributed to our own cost guide fails", conv(['Leasing is a reason: our cost guide calls CGL "table stakes for signing an office lease."']), {
   severity: { "voice.source-narration": "fail" },
 });
+// Matt's rulings, 2026-11-05 (judge pass 1 found both; the scorer had missed them).
+check("voice ruling 5: 'our own guidance says' is source narration", conv(["Our own guidance says it becomes important as headcount and terminations grow."]), {
+  severity: { "voice.source-narration": "fail" },
+});
+check("voice ruling 5: advice in our voice is fine", conv(["Our guidance is to start with general liability and add cover as you grow."]), { hasNot: NONE });
+check("voice ruling 6: a quoted brand word still counts", conv(['"Corgi" is a platform that sells startup insurance.']), {
+  severity: { "voice.outsider-narration": "fail" },
+});
+check("voice ruling 6: a quotation that merely contains the brand stays exempt", conv(['A customer wrote "Corgi made this easy" in a review.']), { hasNot: NONE });
 check("voice: conflict reporting is review, not fail", conv(["Our pages give two figures for this: 45 jurisdictions and all states."]), {
   severity: { "voice.source-narration": "review" },
 });

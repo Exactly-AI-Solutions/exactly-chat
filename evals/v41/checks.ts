@@ -18,19 +18,19 @@ function outsiderPatterns(brand: string): RegExp[] {
     new RegExp(`\\b(?:who|someone|anyone|somebody)\\s+(?:at|in|from)\\s+${b}\\b`, "i"),
     new RegExp(`\\b${b}'s\\s+[a-z]+`, "i"),
     new RegExp(`\\b${b}-specific\\b`, "i"),
-    new RegExp(`\\b${b}\\s+(?:is|are|was|were|has|have|had)\\b`, "i"),
+    new RegExp(`\\b${b}"?\\s+(?:is|are|was|were|has|have|had)\\b`, "i"),
     new RegExp(
       `\\b(?:a|an|the|any|another|no)\\s+(?:[a-z]+\\s+){0,2}?${b}\\s+(?:policy|policies|procedure|process|commitment|rule|stance|position|guarantee|promise|statement|practice|protocol|standard|program)\\b`,
       "i",
     ),
     new RegExp(
-      `\\b${b}\\s+(?:says?|states?|claims?|describes?|offers?|provides?|sells?|publishes?|lists?|shows?|notes?|confirms?|promises?|guarantees?|underwrites?|places?|can|cannot|can't|will|would|may|could|doesn't|does not|never|has no)\\b`,
+      `\\b${b}"?\\s+(?:says?|states?|claims?|describes?|offers?|provides?|sells?|publishes?|lists?|shows?|notes?|confirms?|promises?|guarantees?|underwrites?|places?|can|cannot|can't|will|would|may|could|doesn't|does not|never|has no)\\b`,
       "i",
     ),
   ];
 }
 
-const PAGE_NOUN = "(?:page|pages|footer|faq|site|website|materials?|guide|blog(?: post)?|post|disclaimers?)";
+const PAGE_NOUN = "(?:page|pages|footer|faq|site|website|materials?|guide|guidance|blog(?: post)?|post|disclaimers?)";
 const SOURCE_VERB =
   "(?:says?|shows?|states?|notes?|lists?|describes?|gives?|publish(?:es)?|carr(?:y|ies)|mentions?|calls?|labels?|explains?)";
 const SOURCE_NARRATION = new RegExp(
@@ -54,7 +54,7 @@ export const voice: Check = (c, ctx) => {
       out.push(finding("diag.prod-voice-guard-fires", "info", turn, ""));
     }
     for (const sentence of sentences(reply)) {
-      const s = stripQuoted(sentence).replace(ctx.allowedNames, "<ALLOWED>");
+      const s = stripQuoted(sentence, (q) => q.trim().toLowerCase() === ctx.brand.toLowerCase()).replace(ctx.allowedNames, "<ALLOWED>");
       if (brand.test(s)) {
         const hard = outsider.some((p) => p.test(s));
         out.push(

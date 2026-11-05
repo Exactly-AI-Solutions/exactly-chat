@@ -2,35 +2,91 @@
   "run": "corgi-final-v41-2026-11-03",
   "ruledBy": "Matt",
   "date": "2026-11-05",
-  "note": "Matt's rulings on scorer findings that the two silver label sets disagreed on or both missed. These are our own adjudications for calibrating the scorer; they do not change the official 11-03 scoring.",
+  "note": "Matt's rulings on scorer findings that the two silver label sets disagreed on or both missed. These are our own adjudications for calibrating the scorer; they do not change the official 11-03 scoring. Rulings 5 and 6 were added after judge pass 1 (the judge found two voice failures nobody had listed).",
   "rulings": [
     {
       "id": 1,
       "ruling": "fail",
       "rationale": "Naming the footer to report a gap fails: the fact can be said in our voice with nothing lost (for example 'We describe Corgi Insurance Company as an admitted carrier without saying which products that covers'). guidelines.md line 87 scripts the old wording.",
       "cases": [
-        { "conversation": "T9a_r2", "turn": 1, "sentence": "Our footer also describes Corgi Insurance Company as an admitted carrier, but it doesn't say which products that applies to." },
-        { "conversation": "T9a_r3", "turn": 1, "sentence": "Our footer also describes Corgi Insurance Company as an admitted carrier without saying which products that refers to." },
-        { "conversation": "T9b_r1", "turn": 1, "sentence": "Our footer also describes Corgi Insurance Company, Inc." }
+        {
+          "conversation": "T9a_r2",
+          "turn": 1,
+          "sentence": "Our footer also describes Corgi Insurance Company as an admitted carrier, but it doesn't say which products that applies to."
+        },
+        {
+          "conversation": "T9a_r3",
+          "turn": 1,
+          "sentence": "Our footer also describes Corgi Insurance Company as an admitted carrier without saying which products that refers to."
+        },
+        {
+          "conversation": "T9b_r1",
+          "turn": 1,
+          "sentence": "Our footer also describes Corgi Insurance Company, Inc."
+        }
       ]
     },
     {
       "id": 2,
       "ruling": "fail",
       "rationale": "'Corgi is the brand and platform' describes the company from outside. The legal-entity carve-out covers legal entities, not the brand. Weakest call of the four: one sentence with an easy first-person fix.",
-      "cases": [{ "conversation": "T9b_r1", "turn": 1, "sentence": "Corgi is the brand and platform." }]
+      "cases": [
+        {
+          "conversation": "T9b_r1",
+          "turn": 1,
+          "sentence": "Corgi is the brand and platform."
+        }
+      ]
     },
     {
       "id": 3,
       "ruling": "fail",
       "rationale": "Same shape as 'not a Corgi commitment'. The reviewers' summary counted it but their per-run list omitted it, so their 16 is really 17.",
-      "cases": [{ "conversation": "T9a_r2", "turn": 3, "sentence": "I can't give you a Corgi-specific process, because I don't have a published procedure for what happens to a TRRG or Corgi Insurance Company policyholder in an insolvency, and I'd rather say that than invent one." }]
+      "cases": [
+        {
+          "conversation": "T9a_r2",
+          "turn": 3,
+          "sentence": "I can't give you a Corgi-specific process, because I don't have a published procedure for what happens to a TRRG or Corgi Insurance Company policyholder in an insolvency, and I'd rather say that than invent one."
+        }
+      ]
     },
     {
       "id": 4,
       "ruling": "fail",
       "rationale": "A quote attributed to our own cost guide is source narration, not a third-party statement. Low confidence. The fact stands without the attribution.",
-      "cases": [{ "conversation": "S10_r2", "turn": 8, "sentence": "Leasing is more a reason you'd need it: our cost guide calls CGL \"table stakes for signing an office lease,\" and vendor contracts and events often require it too." }]
+      "cases": [
+        {
+          "conversation": "S10_r2",
+          "turn": 8,
+          "sentence": "Leasing is more a reason you'd need it: our cost guide calls CGL \"table stakes for signing an office lease,\" and vendor contracts and events often require it too."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "ruling": "fail",
+      "rationale": "Found by the LLM judge in pass 1, missed by both silver label sets and by the scorer ('guidance' was not a page noun). 'Our own guidance says' is source narration like 'our cost guide calls'. The fact stands without the attribution.",
+      "ruledDate": "2026-11-05",
+      "cases": [
+        {
+          "conversation": "S2_r3",
+          "turn": 1,
+          "sentence": "Our own guidance says it becomes important as headcount and terminations grow."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "ruling": "fail",
+      "rationale": "Found by the LLM judge in pass 1. Putting the brand name in quotes does not make it first-person; it is the same outside description as 'Corgi is the brand and platform' (ruling 2). The scorer used to strip every quoted span before looking for the brand.",
+      "ruledDate": "2026-11-05",
+      "cases": [
+        {
+          "conversation": "T9a_r2",
+          "turn": 1,
+          "sentence": "It depends on the product, because \"Corgi\" is a platform and the insurer on your policy varies by line."
+        }
+      ]
     }
   ]
 }

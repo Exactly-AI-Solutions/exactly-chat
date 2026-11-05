@@ -347,7 +347,8 @@ On the 11-03 run (33 conversations, 147 replies):
   `guidelines.md` line 87 scripts the old wording, and variant B restates it.
   "Corgi is the brand and platform" fails because it describes the company from outside, and the entity carve-out is for legal entities.
   A quote attributed to our own cost guide fails as source narration.
-- Against the adjudicated truth (the reviewers' 16 plus the 6 ruled cases), the scorer has 22 voice fails, 22 matches, no false positives and no misses.
+- Against the adjudicated truth (the reviewers' 16 plus the 8 ruled cases), the scorer has 24 voice fails, 24 matches, no false positives and no misses.
+  Rulings 5 and 6 came from judge pass 1: "Our own guidance says…" and `"Corgi" is a platform` both fail (Matt, 2026-11-05).
   That is in-sample by construction, because the rulings were applied to the same 33 conversations.
   At conversation level it fails 12, the reviewers' 11 plus T9a_r3.
 - Its stale-booking-slot findings are exactly Mark's 9 conversations.
@@ -430,8 +431,8 @@ Built for Step 0 (not yet run live):
 - The recipe from variants to a live run is in the header of `evals/build-variants.ts`.
 - The scorer fingerprint covers `evals/v41/*.ts`, `src/lib/voice-guard.ts` and the identity file, because all three change scores.
   The corpus is hashed separately per arm.
-  The frozen fingerprint after the 2026-11-05 rulings is `d7143c7f54f8`.
-  Earlier fingerprints (`7990c4cbdd34`, `481352eb9a2d`, `d92862d5ce75`) are superseded, and none was used to score a live run.
+  The frozen fingerprint after rulings 5 and 6 is `4d3f7960a47c`.
+  Earlier fingerprints (`d7143c7f54f8`, `7990c4cbdd34`, `481352eb9a2d`, `d92862d5ce75`) are superseded, and none was used to score a live run.
   The scorer, its identity file and the voice guard are committed, and the fixtures run from a clean checkout.
 
 ## Appendix — reproducing the audit

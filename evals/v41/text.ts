@@ -6,9 +6,13 @@ export function escapeRegExp(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
-/** Replace every double-quoted span with an empty pair, so quoted page text and testimonials are not scanned. */
-export function stripQuoted(s: string): string {
-  return s.replace(/"[^"\n]*"/g, '""');
+/**
+ * Replace every double-quoted span with an empty pair, so quoted page text and testimonials are not scanned.
+ * `keep` exempts spans that must stay visible: a quoted brand name is still the bot talking about the brand
+ * (Matt, 2026-11-05: `"Corgi" is a platform` fails like any other outsider narration).
+ */
+export function stripQuoted(s: string, keep?: (quoted: string) => boolean): string {
+  return s.replace(/"([^"\n]*)"/g, (whole, inner: string) => (keep?.(inner) ? whole : '""'));
 }
 
 /** Sentences and bullet lines, with markdown emphasis removed and curly quotes normalized. */
