@@ -13,7 +13,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { loadContext } from "./v41/context";
 import { loadConversations } from "./v41/load";
 import { DEFAULT_CORPUS, DEFAULT_IDENTITY, parseArgs, scoreConversation, scorerFingerprint, type Scored } from "./v41/run";
-import { norm } from "./v41/text";
+import { locateTurn, overlaps, squash } from "./truth";
 import type { Finding } from "./v41/types";
 
 type Occ = { conversation: string; turn: number; text: string };
@@ -52,24 +52,6 @@ const ctx = loadContext({
 const scored = loadConversations(args.transcripts).map((c) => scoreConversation(c, ctx));
 const byId = new Map(scored.map((s) => [s.conversation.id, s]));
 
-const squash = (s: string): string =>
-  norm(s)
-    .toLowerCase()
-    .replace(/[^a-z0-9$%@ ]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-const overlaps = (a: string, b: string): boolean => {
-  const x = squash(a);
-  const y = squash(b);
-  return x.length > 0 && y.length > 0 && (x.includes(y.slice(0, 40)) || y.includes(x.slice(0, 40)));
-};
-// Locate a quoted failure by the whole quote first: two reviewer quotes in one conversation can share a long prefix.
-const locateTurn = (s: Scored | undefined, quote: string): number => {
-  if (!s) return 0;
-  const q = squash(quote);
-  const full = s.conversation.bot.findIndex((r) => squash(r).includes(q));
-  return full >= 0 ? full + 1 : s.conversation.bot.findIndex((r) => squash(r).includes(q.slice(0, 40))) + 1;
-};
 const isVoice = (f: Finding): boolean => f.check.startsWith("voice.") && f.severity !== "info";
 const voiceAt = (s: Scored | undefined, turn: number): Finding[] =>
   (s?.findings ?? []).filter((f) => isVoice(f) && f.turn === turn);
@@ -107,7 +89,7 @@ const missed: string[] = [];
 const reviewerTurns = new Set<string>();
 for (const q of labels.reviewerVoiceFailures) {
   const s = byId.get(q.conversation);
-  const turn = locateTurn(s, q.quote);
+  const turn = locateTurn(s?.conversation.bot, q.quote);
   if (turn > 0) reviewerTurns.add(`${q.conversation}@${turn}`);
   const matched = turn > 0 && voiceAt(s, turn).some((f) => overlaps(f.sentence, q.quote));
   if (matched) hit++;
@@ -166,7 +148,7 @@ const same = (x: Item, y: Item): boolean => x.conversation === y.conversation &&
 const truth: Item[] = [];
 for (const q of labels.reviewerVoiceFailures) {
   const sc = byId.get(q.conversation);
-  const turn = locateTurn(sc, q.quote);
+  const turn = locateTurn(sc?.conversation.bot, q.quote);
   if (turn > 0) truth.push({ conversation: q.conversation, turn, text: q.quote });
 }
 const fromReviewers = truth.length;

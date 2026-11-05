@@ -108,7 +108,9 @@ Method:
 - Score with `evals/score.ts`, the deterministic v4.1 scorer, with its fingerprint recorded in the results.
   Freeze the scorer before the first live run, so scores cannot be tuned after the fact.
   Its voice recall on the 11-03 data is in-sample (Section 11), so these results are its first out-of-sample test.
-- Add the LLM-judge layer for what the scorer cannot score (chip tap, AI-coverage accuracy, demo-offer judgment).
+- Add the LLM judge for what the scorer cannot score (chip tap, AI-coverage accuracy, demo-offer judgment, material grounding).
+  The judge is a regression guard only: a variant that fails S14, T3, grounding or demo offers where the control passes is a stop.
+  It does not enter the decision rule, which was agreed on the deterministic voice counts.
 - Cost is about $11 in model spend for four variants of 33 conversations, at Mark's measured $2.78 per 33-conversation run.
   Matt approved the four throwaway tenants and the live run on 2026-11-04, on hold until he says to start.
 - The booking slots expire on 2026-11-05 in every arm, including the control.
@@ -362,8 +364,31 @@ On the 11-03 run (33 conversations, 147 replies):
 
 A scorer verdict of `CLEAN` means no deterministic findings.
 It is not a v4.1 pass: the chip-tap rule (S14), AI-coverage accuracy (T3), whether a demo offer "follows naturally", and quality scoring are not covered.
-Those need an LLM judge, which is the next layer.
+The LLM judge covers those, and it is described below.
 Posting scores to Langfuse is not built yet.
+
+The LLM judge (built 2026-11-05, smoke-tested on two conversations, not yet calibrated):
+- It makes one call per conversation and criterion with Opus 5.5 at medium effort, a different model from the Sonnet 5.5 bot.
+  The criteria are voice, material grounding, demo offers, booking times, chip tap (S14) and AI coverage (T3), each applied only to the scenarios it concerns.
+- The rubrics in `evals/judge/rubrics/` were written from the manifest, the guidelines, the KB and Matt's rulings before any judge output was seen.
+  Booking, chip and T3 are marked reconstructed, because the replacement chip text, the agreed T7 booking response and the v4 T3 wording are not in the package.
+  Whoever owns those rules should confirm the wording.
+- The model reports findings by kind, with a verbatim quote and a reply number.
+  Code, not the model, turns the kinds into pass, review or fail (`evals/judge/criteria.ts`).
+- Every quote is checked mechanically against the reply it cites.
+  Evidence with no matching quote can only ever produce a review item, never a fail.
+- The grounding and T3 calls receive the arm's own guidelines and KB as a cached prefix, so C1 and C2 are judged against the facts they were given.
+- A judge fingerprint covers the rubrics, the criteria table, the judge code, the model and the effort.
+  A results file refuses to mix two fingerprints, and any change after calibration counts as a new judge.
+- The smoke test used 7 calls and averaged 283 output tokens per call, far below the 1,500 first assumed.
+  It judged T9b_r2's two outsider-voice phrases as fails and S14_r1 as a pass, and every quote verified.
+  One of those is an easy case, because the manifest's own example list names "not a Corgi commitment".
+- Voice is in-sample on the 11-03 data, because its categories include Matt's rulings on that data.
+  The first out-of-sample test is the Step 0 run.
+- Stability has to be measured with two passes before any criterion can gate anything, and the provider documents `effort` rather than temperature as the control on these models.
+- A full pass over the 11-03 transcripts is 114 calls.
+  At assumed prices of $5/$25 to $15/$75 per million input/output tokens it comes to about $3 to $9.
+  The real prices are not known to the tool, so the spend cap and the estimate use flags, and real spend has to be read from the Console.
 
 Built for Step 0 (not yet run live):
 - `evals/build-variants.ts` builds the four variants from the live files by exact-match edits and writes a manifest with hashes.

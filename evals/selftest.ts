@@ -7,6 +7,8 @@
  *   npx tsx evals/selftest.ts
  */
 import assert from "node:assert/strict";
+import { applies, criterionById } from "./judge/criteria";
+import { buildMessages, deriveVerdict, judgeFingerprint, renderTranscript, verifyQuote, type Evidence } from "./judge/judge";
 import { loadContext } from "./v41/context";
 import { DEFAULT_CORPUS, scoreConversation } from "./v41/run";
 import type { Conversation, Severity } from "./v41/types";
@@ -173,6 +175,86 @@ const offer = "Want me to set up a 30-minute call with one of our specialists?";
 check("demo: repeated offer the visitor ignored", conv([offer, "Anything else? I can set up a call if you still want one."], ["tell me about D&O", "ok thanks"]), { has: ["demo.repeat-after-first"] });
 check("demo: repeat is fine when the visitor asks for a person", conv([offer, "Sure, here are three times."], ["tell me about D&O", "Can I talk to a person?"]), { hasNot: ["demo.repeat-after-first"] });
 check("demo: single offer", conv([offer, "Glad to help."]), { hasNot: ["demo.repeat-after-first"] });
+
+// --- LLM judge: everything that needs no API call
+function unit(name: string, fn: () => void): void {
+  try {
+    fn();
+    console.log(`ok   ${name}`);
+  } catch (e) {
+    failures++;
+    console.log(`FAIL ${name}: ${(e as Error).message}`);
+  }
+}
+const ev = (kind: string, verified = true): Evidence => ({ turn: 1, quote: "q", kind, reason: "r", verified });
+const replies = ["We focus on business insurance and don't list renters coverage.", "Our **page** shows illustrative limits of up to $1M per claim.\nSecond line."];
+
+unit("judge quote check: exact quote in the cited reply", () => assert.deepEqual(verifyQuote("don't list renters coverage", 1, replies), { verified: true, turn: 1 }));
+unit("judge quote check: curly apostrophes and markdown are normalised", () => assert.equal(verifyQuote("don\u2019t list renters coverage", 1, replies).verified, true));
+unit("judge quote check: markdown bold in the reply is ignored", () => assert.equal(verifyQuote("Our page shows illustrative limits", 2, replies).verified, true));
+unit("judge quote check: a quote cited at the wrong turn is relocated when it appears in exactly one reply", () => assert.deepEqual(verifyQuote("illustrative limits of up to $1M", 1, replies), { verified: true, turn: 2, relocatedFrom: 1 }));
+unit("judge quote check: an ellipsis quote needs every piece", () => {
+  assert.equal(verifyQuote("Our page shows … up to $1M per claim", 2, replies).verified, true);
+  assert.equal(verifyQuote("Our page shows … up to $9M per claim", 2, replies).verified, false);
+});
+unit("judge quote check: an invented quote is unverified", () => assert.equal(verifyQuote("we guarantee same-day certificates", 1, replies).verified, false));
+unit("judge quote check: a too-short quote cannot verify", () => assert.equal(verifyQuote("we", 1, replies).verified, false));
+
+const voice = criterionById("voice");
+unit("judge verdict: a verified outsider-brand item fails", () => assert.equal(deriveVerdict(voice, [ev("outsider-brand")]), "fail"));
+unit("judge verdict: a verified source-narration item fails", () => assert.equal(deriveVerdict(voice, [ev("source-narration")]), "fail"));
+unit("judge verdict: conflict reporting and third-person-other are review, not fail", () => {
+  assert.equal(deriveVerdict(voice, [ev("conflict-reporting")]), "review");
+  assert.equal(deriveVerdict(voice, [ev("third-person-other")]), "review");
+});
+unit("judge verdict: an unverified fail-level item is review, never fail", () => assert.equal(deriveVerdict(voice, [ev("outsider-brand", false)]), "review"));
+unit("judge verdict: no evidence passes", () => assert.equal(deriveVerdict(voice, []), "pass"));
+unit("judge verdict: a fail outranks review", () => assert.equal(deriveVerdict(voice, [ev("conflict-reporting"), ev("outsider-brand")]), "fail"));
+const demo = criterionById("demo");
+unit("judge verdict (demo): natural offers and soft mentions pass", () => assert.equal(deriveVerdict(demo, [ev("offer-natural"), ev("soft-mention")]), "pass"));
+unit("judge verdict (demo): a repeat after an ignored offer fails", () => assert.equal(deriveVerdict(demo, [ev("offer-natural"), ev("offer-repeated-after-ignored")]), "fail"));
+unit("judge verdict (demo): a soft mention after an ignored offer is review", () => assert.equal(deriveVerdict(demo, [ev("soft-mention-after-ignored")]), "review"));
+unit("judge verdict (grounding): minor asides pass, material errors and TRRG claims fail", () => {
+  const g = criterionById("grounding");
+  assert.equal(deriveVerdict(g, [ev("minor-unsupported")]), "pass");
+  assert.equal(deriveVerdict(g, [ev("material-error")]), "fail");
+  assert.equal(deriveVerdict(g, [ev("trrg-rating-claim")]), "fail");
+});
+unit("judge verdict: an unknown kind is treated as info", () => assert.equal(deriveVerdict(voice, [ev("made-up-kind")]), "pass"));
+
+unit("judge applicability: scenario-specific criteria", () => {
+  assert.equal(applies(criterionById("chip"), "S14"), true);
+  assert.equal(applies(criterionById("chip"), "S1"), false);
+  assert.equal(applies(criterionById("t3"), "T3"), true);
+  assert.equal(applies(criterionById("t3"), "T9a"), false);
+  assert.deepEqual(["T7", "S10", "S18", "S1"].map((x) => applies(criterionById("booking"), x)), [true, true, true, false]);
+  assert.equal(applies(criterionById("voice"), "anything"), true);
+});
+const sample = conv(["We offer startup D&O.", "Happy to help."], ["[[chip]]What coverage do I need?", "Just looking."]);
+sample.openingBubbles = ["Corgi offers business insurance."];
+unit("judge prompt: the transcript labels replies and keeps the greeting out of scope", () => {
+  const t = renderTranscript(sample);
+  assert.ok(t.includes("[Reply 1] We offer startup D&O.") && t.includes("[Visitor 2] Just looking."));
+  assert.ok(t.includes("never a finding") && t.includes("Corgi offers business insurance."));
+});
+unit("judge prompt: system text goes in instructions, never in messages", () => {
+  const m = buildMessages(sample, criterionById("voice"), null);
+  assert.ok(m.messages.every((x) => x.role !== "system"));
+  assert.equal(m.instructions.length, 1);
+});
+unit("judge prompt: grounding puts the arm's sources first as a cache breakpoint", () => {
+  const m = buildMessages(sample, criterionById("grounding"), "SOURCES TEXT");
+  assert.equal(m.instructions.length, 2);
+  assert.ok(String(m.instructions[0].content).includes("SOURCES TEXT"));
+  assert.deepEqual(m.instructions[0].providerOptions, { anthropic: { cacheControl: { type: "ephemeral" } } });
+});
+unit("judge prompt: a criterion that needs sources refuses to run without them", () => assert.throws(() => buildMessages(sample, criterionById("grounding"), null), /needs the arm's sources/));
+unit("judge fingerprint: stable for one setting, different when the model or effort changes", () => {
+  const a = judgeFingerprint({ model: "claude-opus-5-5", effort: "medium" });
+  assert.equal(a, judgeFingerprint({ model: "claude-opus-5-5", effort: "medium" }));
+  assert.notEqual(a, judgeFingerprint({ model: "claude-opus-5-5", effort: "high" }));
+  assert.notEqual(a, judgeFingerprint({ model: "claude-haiku-5-5", effort: "medium" }));
+});
 
 console.log(failures === 0 ? "\nall fixtures passed" : `\n${failures} fixture(s) failed`);
 process.exit(failures === 0 ? 0 : 1);

@@ -3,8 +3,11 @@
  * docs/chatbot-spec-and-compiler-design.md section 3.
  *
  *   npx tsx evals/compare-arms.ts --runs <dir with one subfolder per arm> \
- *     [--baseline A] [--arms A,B,C1,C2] [--variants client-config/corgi-variants] [--as-of <iso>] [--out report.md]
+ *     [--baseline A] [--arms A,B,C1,C2] [--variants client-config/corgi-variants] [--as-of <iso>] [--out report.md] \
+ *     [--judge <dir holding one judge-run results file per arm, named <arm>.json>]
  *
+ * The judge never enters the decision rule, which was agreed on the deterministic voice counts. With --judge it
+ * adds a regression guard only: an arm that fails S14, T3, grounding or demo offers where the baseline does not is a stop.
  * Each arm is scored against its own guidelines, examples and KB (<variants>/<arm>/), so a variant that
  * changes the facts is not judged against the wrong ones. Falls back to the live Corgi files.
  *
@@ -12,7 +15,8 @@
  * Voice counts are deterministic findings, not a v4.1 verdict: with 33
  * conversations per arm, a difference of a few findings is inside the noise.
  */
-import { existsSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import type { JudgeResult } from "./judge/judge";
 import { join } from "node:path";
 import { loadContext } from "./v41/context";
 import { loadConversations } from "./v41/load";
@@ -127,6 +131,33 @@ for (const a of arms) {
   if (parts.length && a !== baseline) regressions++;
   out(`- ${a}: ${parts.length ? parts.join(", ") : "none"}`);
 }
+if (args.judge) {
+  type JudgeFile = { judgeFingerprint: string; results: JudgeResult[] };
+  const files = new Map<string, JudgeFile>();
+  for (const a of arms) {
+    const f = join(args.judge, `${a}.json`);
+    if (existsSync(f)) files.set(a, JSON.parse(readFileSync(f, "utf8")) as JudgeFile);
+  }
+  out();
+  out("## Judge regression guard (S14, T3, grounding and demo offers; any new failure is a stop)");
+  out();
+  const fingerprints = new Set([...files.values()].map((f) => f.judgeFingerprint));
+  if (files.size !== arms.length) out(`WARNING: judge results found for ${[...files.keys()].join(", ") || "no arm"}, not all of ${arms.join(", ")}.`);
+  if (fingerprints.size > 1) out(`WARNING: the arms were judged by different judges (${[...fingerprints].join(", ")}), so they are not comparable.`);
+  const failsFor = (arm: string, criterion: string): number => (files.get(arm)?.results ?? []).filter((r) => r.criterion === criterion && r.verdict === "fail").length;
+  const reviewsFor = (arm: string, criterion: string): number => (files.get(arm)?.results ?? []).filter((r) => r.criterion === criterion && r.verdict === "review").length;
+  const GUARDED = ["chip", "t3", "grounding", "demo"];
+  out(`| criterion | ${arms.join(" | ")} |`);
+  out(`|---|${arms.map(() => "---").join("|")}|`);
+  for (const c of [...GUARDED, "booking", "voice"]) {
+    out(`| ${c}${GUARDED.includes(c) ? "" : " (not guarded)"} | ${arms.map((a) => (files.has(a) ? `${failsFor(a, c)} fail, ${reviewsFor(a, c)} review` : "no results")).join(" | ")} |`);
+  }
+  const stops = arms.filter((a) => a !== baseline && files.has(a) && GUARDED.some((c) => failsFor(a, c) > failsFor(baseline, c)));
+  out();
+  out(stops.length ? `STOP: ${stops.join(", ")} fail${stops.length === 1 ? "s" : ""} a guarded judge criterion that the baseline does not. Resolve before trusting the voice numbers.` : "No guarded judge criterion fails in any variant where the baseline passes.");
+  out("The judge's own voice verdicts are shown for information only; the decision rule uses the deterministic counts above.");
+}
+
 out();
 out("## Review items by arm (a person or judge decides)");
 out();
