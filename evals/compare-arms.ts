@@ -8,7 +8,7 @@
  * Each arm is scored against its own guidelines, examples and KB (<variants>/<arm>/), so a variant that
  * changes the facts is not judged against the wrong ones. Falls back to the live Corgi files.
  *
- * The thresholds are proposals, to be agreed before the first live run.
+ * The thresholds were agreed by Matt on 2026-11-04, before any live run.
  * Voice counts are deterministic findings, not a v4.1 verdict: with 33
  * conversations per arm, a difference of a few findings is inside the noise.
  */

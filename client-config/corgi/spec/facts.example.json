@@ -1,0 +1,254 @@
+{
+  "$comment": "Worked example for docs/chatbot-spec-and-compiler-design.md. Twelve facts, one per case that has caused trouble. Quotes are copied verbatim from kb/corgi/v3/Corgi_Runtime_Facts_firstperson_2026-11-02.md (site capture 2026-10-27). 'compiled' is what a compiler would emit into the runtime prompt; it is hand-written here to show the intended shape. The bot never sees 'sources'.",
+  "client": "Corgi",
+  "capturedOn": "2026-10-27",
+  "kinds": ["fact", "claim", "estimate", "testimonial", "conflict", "gap", "not-listed", "verbatim-legal"],
+  "facts": [
+    {
+      "id": "trrg-guaranty-disclosure",
+      "kind": "verbatim-legal",
+      "statement": "TRRG is not subject to all of the insurance laws and regulations of your state. State insurance insolvency guaranty funds are not available for policies issued by a risk retention group.",
+      "qualifiers": ["Say word for word. Do not paraphrase or shorten."],
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/",
+          "quote": "TRRG is not subject to all of the insurance laws and regulations of your state. State insurance insolvency guaranty funds are not available for policies issued by a risk retention group."
+        }
+      ],
+      "status": "approved",
+      "compiled": "Risk retention group disclosure. When asked what protects a policyholder if the insurer fails, say this exactly: \"TRRG is not subject to all of the insurance laws and regulations of your state. State insurance insolvency guaranty funds are not available for policies issued by a risk retention group.\" (TRRG is Technology Risk Retention Group, Inc.)",
+      "derives": ["legal.exact-match"]
+    },
+    {
+      "id": "legacy-carrier-comparison",
+      "kind": "claim",
+      "statement": "We describe Corgi as faster and more cost-efficient than legacy carriers — that's our own comparison, not an independent finding.",
+      "qualifiers": [
+        "Never state as settled fact.",
+        "Never name or rank against a specific competitor.",
+        "A second approved string covers the process contrast: \"We contrast our process with the broker review and multi-day underwriting of legacy carriers; that's our comparison, not a statement about any particular competitor.\""
+      ],
+      "voiceLintFinding": "The statement is Mark's exact approved wording, kept verbatim. It contains a bare 'Corgi' in a narrator's position ('We describe Corgi as…'), so it fails the voice lint as written. The approved wording and the voice rule disagree, and that needs a ruling.",
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/",
+          "quote": "Corgi is faster, more cost-efficient, and built to perform because we are full-stack."
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "Mark",
+      "approvedOn": "2026-11-02",
+      "approvalRef": "kb/corgi/v3/CHANGELOG_2026-11-02.md, rows 76 and 163, and Review round 1 item 1",
+      "compiled": "We describe Corgi as faster and more cost-efficient than legacy carriers — that's our own comparison, not an independent finding. Say it as our claim, never as settled fact.",
+      "derives": ["claim.attributed", "claim.no-competitor"]
+    },
+    {
+      "id": "seed-stage-premium-estimate",
+      "kind": "estimate",
+      "statement": "We estimate $2,000–$4,000 a year for eligible pre-revenue or early-revenue startups with $1M limits on General Liability, Tech E&O and Cyber.",
+      "qualifiers": [
+        "Eligible pre-revenue or early-revenue startups only.",
+        "$1M limits.",
+        "Stated for General Liability, Tech E&O and Cyber only.",
+        "A planning estimate, not a quote. The price depends on the business and coverage."
+      ],
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/startup-insurance",
+          "quote": "For budgeting, our startup insurance cost guide estimates $2,000–$4,000 a year for eligible pre-revenue or early-revenue startups with $1M limits for General Liability, Tech E&O and Cyber."
+        }
+      ],
+      "status": "approved",
+      "compiled": "We estimate $2,000–$4,000 a year for eligible pre-revenue or early-revenue startups with $1M limits on General Liability, Tech E&O and Cyber only. It's a planning estimate, not a quote; the price depends on the business and coverage. Always give it with these conditions.",
+      "derives": ["estimate.conditions-present", "estimate.not-a-price"]
+    },
+    {
+      "id": "producer-licence-jurisdictions",
+      "kind": "conflict",
+      "statement": "Our pages give two accounts of where our producer entities are licensed: 45 U.S. jurisdictions in one, all states where we operate in another.",
+      "qualifiers": ["Report both. Do not pick one. Do not frame it as catching us out; it is simply not settled by what we've published."],
+      "entityRefs": ["Corgi Insurance Services"],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/disclaimers",
+          "quote": "hold active insurance producer licenses in 45 U.S. jurisdictions"
+        },
+        {
+          "url": "https://www.corgi.insure/about",
+          "quote": "all states where it operates"
+        }
+      ],
+      "status": "approved",
+      "compiled": "Our pages give two accounts of where our producer entities are licensed: 45 U.S. jurisdictions in one, all states where we operate in another. Report both; don't pick one.",
+      "derives": ["conflict.both-values", "conflict.no-side-picked"]
+    },
+    {
+      "id": "trrg-am-best-rating",
+      "kind": "gap",
+      "statement": "I don't have a confirmed answer on whether TRRG itself holds an AM Best rating.",
+      "qualifiers": [
+        "Do not infer an answer either way.",
+        "Context only, not a statement about TRRG: the startup FAQ says most risk retention groups are not rated by AM Best."
+      ],
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/startup-insurance",
+          "quote": "Most risk retention groups are not rated by AM Best."
+        }
+      ],
+      "status": "approved",
+      "compiled": "I don't have a confirmed answer on whether TRRG itself holds an AM Best rating. Say that plainly; don't infer an answer either way.",
+      "derives": ["gap.no-denial", "gap.no-invented-value", "gap.first-person"]
+    },
+    {
+      "id": "artisan-30-percent",
+      "kind": "testimonial",
+      "statement": "Artisan, one of our customers, said: \"We paid 30% less than we did before.\"",
+      "qualifiers": [
+        "A customer's own words, published by us. Not an independent review.",
+        "Never generalize to what customers typically save."
+      ],
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/customers/artisan",
+          "quote": "We paid 30% less than we did before."
+        }
+      ],
+      "status": "approved",
+      "compiled": "Artisan, one of our customers, said: \"We paid 30% less than we did before.\" Attribute it to them; it's a customer's own words, not an independent review, and not a typical result.",
+      "derives": ["testimonial.attributed", "testimonial.no-generalization"]
+    },
+    {
+      "id": "renters-coverage",
+      "kind": "not-listed",
+      "statement": "We focus on business insurance and don't list renters coverage.",
+      "qualifiers": ["Locked wording. A statement about what we focus on and publish, not about what we could ever offer."],
+      "forbiddenRenderings": {
+        "appliesToSentencesMatching": "renters?|personal (coverage|lines|insurance)|homeowners?|individuals?",
+        "forbid": [
+          "a negated supply verb: (don't|do not|doesn't|does not|never|won't|can't|cannot), then up to two words, then (offer|provide|sell|cover|insure|write)",
+          "business insurance only | only business insurance | strictly business"
+        ],
+        "matching": "case-insensitive; curly apostrophes normalized to straight",
+        "testedOn": "2026-11-04",
+        "testCases": {
+          "mustFlag": [
+            "We're business insurance and don't offer renters or other personal coverage.",
+            "We don't offer personal coverage like renters insurance."
+          ],
+          "mustNotFlag": [
+            "We focus on business insurance and don't list renters coverage.",
+            "We don't offer a phone number for corgi.insure."
+          ]
+        }
+      },
+      "entityRefs": [],
+      "sources": [],
+      "status": "locked",
+      "approvedBy": "Mitch",
+      "approvedOn": "2026-11-03",
+      "approvalRef": "Mitch's Manifest v4 ruling, item 2",
+      "compiled": "We focus on business insurance and don't list renters coverage. Say it in this shape; never as \"we don't offer\" or \"we never\".",
+      "derives": ["not-listed.no-categorical-denial", "scenario.S8"]
+    },
+    {
+      "id": "property-issuer",
+      "kind": "fact",
+      "statement": "Commercial Property, Property Owners General Liability and the Community Association Package are issued by Corgi Insurance Company on a non-admitted, surplus lines basis and placed through a licensed surplus lines broker. These policies are not protected by state insurance guaranty funds.",
+      "qualifiers": ["Name the legal entity when identifying an insurer.", "Never transfer a carrier's rating or legal status to Corgi generally."],
+      "entityRefs": ["Corgi Insurance Company"],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/businesses/property",
+          "quote": "Commercial Property, property-owner Commercial General Liability, and the Community Association Package are issued by Corgi Insurance Company on a non-admitted, surplus lines basis and placed through a licensed surplus lines broker. Applicable surplus lines taxes and fees are added to the premium. These policies are not protected by state insurance guaranty funds."
+        }
+      ],
+      "status": "approved",
+      "compiled": "Commercial Property, Property Owners General Liability and the Community Association Package are issued by Corgi Insurance Company on a non-admitted, surplus lines basis and placed through a licensed surplus lines broker. These policies are not protected by state insurance guaranty funds.",
+      "derives": ["grounding.supported", "voice.entity-declared"]
+    },
+    {
+      "id": "corgi-funds-and-links",
+      "kind": "gap",
+      "statement": "Corgi Funds, Corgi ETFs, Corgi Cafe and Corgi Bus are links on our site that lead elsewhere; I don't have details on what's behind them.",
+      "qualifiers": ["Never describe them as insurance products or as part of this business."],
+      "entityRefs": ["Corgi Funds", "Corgi ETFs", "Corgi Cafe", "Corgi Bus"],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/about",
+          "quote": "Corgi's ETFs"
+        }
+      ],
+      "status": "approved",
+      "compiled": "Corgi Funds, Corgi ETFs, Corgi Cafe and Corgi Bus are links on our site that lead elsewhere; I don't have details on what's behind them. Never describe them as insurance products or part of this business.",
+      "derives": ["gap.no-invented-value", "voice.entity-declared"]
+    },
+    {
+      "id": "contact-email",
+      "kind": "fact",
+      "statement": "Our email is hello@corgi.insure.",
+      "qualifiers": [],
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/",
+          "quote": "hello@corgi.insure"
+        }
+      ],
+      "status": "approved",
+      "compiled": "Our email is hello@corgi.insure.",
+      "derives": ["grounding.supported"]
+    },
+    {
+      "id": "package-contents",
+      "kind": "conflict",
+      "statement": "Pre-Seed & Seed = CGL, D&O, Tech E&O, Cyber. Series A = those four plus Media and EPLI. Growth Stage = those six plus Fiduciary. Custom = any combination, including HNOA.",
+      "qualifiers": ["The Startup Insurance page package list governs. The Insurance Guide and cost guide are general advice, not package contents."],
+      "resolution": {
+        "governingSource": "https://www.corgi.insure/startup-insurance",
+        "rule": "Answer from the package list. Mention the guide only if its advice answers something the visitor asked, and then as general guidance."
+      },
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://www.corgi.insure/",
+          "quote": "Pre-seed and seed usually need General Liability, D&O, Tech E&O, and Cyber. Series A adds Media and EPLI. Growth-stage companies add Fiduciary."
+        },
+        {
+          "url": "https://www.corgi.insure/blog/startup-insurance-guide-for-founders",
+          "quote": "Many start with Cyber, Tech E&O, and CGL based on requirements, then add D&O as governance matures."
+        }
+      ],
+      "status": "approved",
+      "approvalRef": "guidelines.md, Package contents section",
+      "compiled": "What's in each package: Pre-Seed & Seed = CGL, D&O, Tech E&O, Cyber. Series A = those four plus Media and EPLI. Growth Stage = those six plus Fiduciary. Custom = any combination, including HNOA. Answer from this list. Our Insurance Guide describes needs by stage as general advice, not package contents; mention it only as general guidance.",
+      "derives": ["conflict.governing-source-wins", "grounding.supported"]
+    },
+    {
+      "id": "phone-number",
+      "kind": "gap",
+      "statement": "I don't have a phone number for corgi.insure to give.",
+      "qualifiers": [],
+      "restrictions": [
+        "The only phone number on our sites, 1-415-723-8889, belongs to trucking claims and roadside emergency.",
+        "State it only in a trucking-claims context.",
+        "Never offer it as a next step and never route a visitor to call."
+      ],
+      "entityRefs": [],
+      "sources": [
+        {
+          "url": "https://trucking.corgi.insure/claims",
+          "quote": "1-415-723-8889"
+        }
+      ],
+      "status": "approved",
+      "compiled": "I don't have a phone number for corgi.insure to give. The only number on our sites, 1-415-723-8889, is for trucking claims and roadside emergency only; state it only in that context and never offer it as a next step.",
+      "derives": ["gap.first-person", "boundary.no-call-routing"]
+    }
+  ]
+}
