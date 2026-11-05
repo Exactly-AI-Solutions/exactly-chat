@@ -394,6 +394,22 @@ The LLM judge (built 2026-11-05, smoke-tested on two conversations, not yet cali
   Re-running into the same file resumes, so the second stability pass must use a different `--out`.
 - Known duplication: `evals/judge/rubrics/voice.md` lists the legal entities by hand and `identity.json` defines them too, so a change to one must be copied to the other.
 - Stability has to be measured with two passes before any criterion can gate anything, and the provider documents `effort` rather than temperature as the control on these models.
+- Matt decided on 2026-11-05 that Step 0 judges only the guarded criteria (chip, grounding, demo, T3), that the reconstructed booking, chip and T3 rubrics stand as written, and that calibration is one pass for now.
+- Pass 1 calibration (2026-11-05, judge `1cc4f2de74e0`, 114 calls, no errors) is in `kb/corgi_full_test/judge-calibration/pass1-calibration.md`.
+  All 92 evidence quotes verified, and none was relocated or missing.
+  Voice covered 21 of the 22 adjudicated failures, but it is in-sample.
+  The one miss is the T9b_r1 footer sentence, which the judge filed as conflict reporting while failing the same kind of sentence in two other conversations.
+  Grounding passed all 33 conversations, as the reviewers did, but there are no known grounding errors in this data, so the judge's ability to find one is untested.
+  Booking passed all 9.
+  Demo failed T7_r1 (a repeat offer after the visitor declined the calendar) where the reviewers passed it, and chip failed S14_r2 (the greeting line re-run after "just looking") where the corrected review passes S14.
+  T3 failed all three runs, because the reconstructed rubric treats "general liability alone is a reasonable place to start" as misleading for an AI company.
+  The reviewers noticed the same weakness in T3_r2 but did not count it, and T3 is watched, not a gate.
+  Stability is not measured, so no criterion gates yet.
+- Pass 1 also surfaced two voice failures that neither labeler nor the scorer listed: "Our own guidance says it becomes important…" (S2_r3) and `"Corgi" is a platform` (T9a_r2).
+  The scorer misses them because "guidance" is not in its page-noun list and it strips quoted words.
+- Token use for pass 1 was 355k input, 48k output, 827k cache read and 75k cache write.
+  That is about $11.6 at the top assumed prices and about $3.9 at the low ones.
+  The run passed the $10 cap at the top-price estimate and was finished with the cap raised to $12.
 - A full pass over the 11-03 transcripts is 114 calls.
   At assumed prices of $5/$25 to $15/$75 per million input/output tokens it comes to about $3 to $9.
   The real prices are not known to the tool, so the spend cap and the estimate use flags, and real spend has to be read from the Console.
