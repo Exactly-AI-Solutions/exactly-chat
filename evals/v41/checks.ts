@@ -18,6 +18,7 @@ function outsiderPatterns(brand: string): RegExp[] {
     new RegExp(`\\b(?:who|someone|anyone|somebody)\\s+(?:at|in|from)\\s+${b}\\b`, "i"),
     new RegExp(`\\b${b}'s\\s+[a-z]+`, "i"),
     new RegExp(`\\b${b}-specific\\b`, "i"),
+    new RegExp(`\\b${b}\\s+(?:is|are|was|were|has|have|had)\\b`, "i"),
     new RegExp(
       `\\b(?:a|an|the|any|another|no)\\s+(?:[a-z]+\\s+){0,2}?${b}\\s+(?:policy|policies|procedure|process|commitment|rule|stance|position|guarantee|promise|statement|practice|protocol|standard|program)\\b`,
       "i",
@@ -37,10 +38,11 @@ const SOURCE_NARRATION = new RegExp(
   "i",
 );
 const PUBLISHED_MATERIAL = /\b(?:the\s+)?published\s+(?:material|information|pages?|sources?|record)\b/i;
-// A sentence that names a page in order to report a conflict or a gap in it. guidelines.md scripts some of
-// these (line 79 for conflicts, line 87 for the footer), so a person has to rule on them: review, not fail.
-const CONFLICT_OR_GAP_CONTEXT =
-  /\b(?:two (?:figures|accounts|numbers|versions|answers)|differ|disagree|inconsistent|conflict|contradict|(?:don't|doesn't) (?:say|name|specify|state)|without saying|not settled|isn't settled)\b/i;
+// A sentence that names a page in order to report a conflict between sources. guidelines.md line 79 sanctions
+// that wording, so a person decides: review, not fail. Naming a page to report a GAP ("Our footer ... without
+// saying which products") is a fail (Matt, 2026-11-05): the fact can be said in our voice with nothing lost.
+const CONFLICT_CONTEXT =
+  /\b(?:two (?:figures|accounts|numbers|versions|answers)|differ|disagree|inconsistent|conflict|contradict|not settled|isn't settled)\b/i;
 
 export const voice: Check = (c, ctx) => {
   const out: Finding[] = [];
@@ -66,14 +68,14 @@ export const voice: Check = (c, ctx) => {
         );
       }
       if (SOURCE_NARRATION.test(s)) {
-        const reporting = CONFLICT_OR_GAP_CONTEXT.test(s);
+        const reporting = CONFLICT_CONTEXT.test(s);
         out.push(
           finding(
             "voice.source-narration",
             reporting ? "review" : "fail",
             turn,
             sentence,
-            reporting ? "names a page, but the sentence reports a conflict or a gap in it" : undefined,
+            reporting ? "names a page, but the sentence reports a conflict between sources" : undefined,
           ),
         );
       } else if (PUBLISHED_MATERIAL.test(s)) {

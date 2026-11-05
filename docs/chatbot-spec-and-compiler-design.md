@@ -327,24 +327,27 @@ Metrics: test rounds to launch, human hours per client, voice and grounding fail
 6. **Inputs needed.**
    Mark's 33 scenario scripts, and the round-3 transcripts with his scores.
 
-## 11. Status (2026-11-04): the first scorer
+## 11. Status (updated 2026-11-05): the first scorer
 
 `evals/score.ts` runs the deterministic Manifest v4.1 checks on runner transcripts.
-`evals/selftest.ts` holds 50 fixtures built from strings that failed in earlier rounds and wording the rubric allows.
+`evals/selftest.ts` holds 58 fixtures built from strings that failed in earlier rounds and wording the rubric allows.
 `evals/calibrate.ts` compares the scorer with the 11-03 labels, and `evals/trace.ts` links each finding to the prompt line it echoes.
 The labels are silver: the review HTML says "Scored by two reviewer agents… No human review", and Mark's notes say they are findings, not scores.
 
 On the 11-03 run (33 conversations, 147 replies):
 - The scorer finds all 16 reviewer-listed voice failures and all 17 of Mark's outsider and source-narration turns.
   These numbers are in-sample, because the patterns were written with those failures in view.
-- It flags 6 further sentences.
-  Five are ones Mark flagged and the reviewers did not: the "Our footer also describes Corgi Insurance Company…" sentence three times, "Corgi is the brand and platform", and "a Corgi-specific process".
-  One, "our cost guide calls CGL 'table stakes…'", is in neither list.
-- The footer sentence is the first adjudication item.
-  `guidelines.md` line 87 literally scripts it ("Our footer describes Corgi Insurance Company as an admitted carrier without saying which products that refers to").
-  The scorer scores it `review`, not `fail`, in both phrasings it appeared in, because a person has to rule on whether naming the footer there is necessary.
-  Either the rubric allows it and the lint carries an exception, or line 87 is the prompt text to change.
-- At conversation level the scorer and the reviewers agree: both fail the same 11 conversations.
+- It flagged 6 further sentences that the reviewers did not list.
+  Five were ones Mark flagged: the "Our footer also describes Corgi Insurance Company…" sentence three times, "Corgi is the brand and platform", and "a Corgi-specific process".
+  One, "our cost guide calls CGL 'table stakes…'", was in neither list.
+- Matt ruled on all six on 2026-11-05, and every ruling is a fail (`evals/labels/corgi-v41-2026-11-03.adjudications.json`).
+  Naming the footer to report a gap fails, because the fact can be said in our voice.
+  `guidelines.md` line 87 scripts the old wording, and variant B restates it.
+  "Corgi is the brand and platform" fails because it describes the company from outside, and the entity carve-out is for legal entities.
+  A quote attributed to our own cost guide fails as source narration.
+- Against the adjudicated truth (the reviewers' 16 plus the 6 ruled cases), the scorer has 22 voice fails, 22 matches, no false positives and no misses.
+  That is in-sample by construction, because the rulings were applied to the same 33 conversations.
+  At conversation level it fails 12, the reviewers' 11 plus T9a_r3.
 - Its stale-booking-slot findings are exactly Mark's 9 conversations.
   S8, output leaks and TRRG/AM Best claims are clean, matching both labelers.
 - The production voice guard's patterns fire on none of the 13 reply turns that carry a reviewer-listed failure.
@@ -373,8 +376,9 @@ Built for Step 0 (not yet run live):
 - The recipe from variants to a live run is in the header of `evals/build-variants.ts`.
 - The scorer fingerprint covers `evals/v41/*.ts`, `src/lib/voice-guard.ts` and the identity file, because all three change scores.
   The corpus is hashed separately per arm.
-  The fingerprint printed by the first commit (`7990c4cbdd34`) covered the scorer code only and is superseded by `481352eb9a2d` at commit `736337f`.
-  `voice-guard.ts` and `identity.json` are still untracked, so a clean checkout of those commits cannot run the scorer until they are committed.
+  The frozen fingerprint after the 2026-11-05 rulings is `d7143c7f54f8`.
+  Earlier fingerprints (`7990c4cbdd34`, `481352eb9a2d`, `d92862d5ce75`) are superseded, and none was used to score a live run.
+  The scorer, its identity file and the voice guard are committed, and the fixtures run from a clean checkout.
 
 ## Appendix — reproducing the audit
 

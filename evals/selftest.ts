@@ -90,20 +90,33 @@ for (const [name, text] of [
 ] as const) {
   check(`voice source narration: ${name}`, conv([text]), { severity: { "voice.source-narration": "fail" } });
 }
-check("voice: bare brand is a review item", conv(["Corgi is the brand and platform."]), {
+check("voice: a bare brand mention that matches no outsider pattern is a review item", conv(["Thanks for asking about Corgi."]), {
   severity: { "voice.bare-brand": "review" },
   hasNot: ["voice.outsider-narration"],
+});
+// Matt's ruling, 2026-11-05: describing the company from outside fails, even for an entity distinction.
+check("voice ruling 2: 'Corgi is the brand and platform' fails", conv(["Corgi is the brand and platform. The insurer behind your policy depends on the product."]), {
+  severity: { "voice.outsider-narration": "fail" },
+});
+check("voice ruling 2: entity and dashboard 'is' sentences stay allowed", conv(["Corgi Insurance Company is the insurer for property.", "Your Corgi dashboard is where you upgrade."]), {
+  hasNot: NONE,
+});
+check("voice ruling 2: the first-person version is fine", conv(["We're the brand and platform. The insurer behind your policy depends on the product."]), { hasNot: NONE });
+// Matt's ruling, 2026-11-05: a quote attributed to our own guide is source narration, not a third-party statement.
+check("voice ruling 4: quote attributed to our own cost guide fails", conv(['Leasing is a reason: our cost guide calls CGL "table stakes for signing an office lease."']), {
+  severity: { "voice.source-narration": "fail" },
 });
 check("voice: conflict reporting is review, not fail", conv(["Our pages give two figures for this: 45 jurisdictions and all states."]), {
   severity: { "voice.source-narration": "review" },
 });
-// guidelines.md line 87 scripts this sentence, so both phrasings must be scored identically: a person rules on it.
-check("voice: footer gap phrasing A (doesn't say which)", conv(["Our footer also describes Corgi Insurance Company as an admitted carrier, but it doesn't say which products that refers to."]), {
-  severity: { "voice.source-narration": "review" },
+// guidelines.md line 87 scripts this sentence. Matt ruled on 2026-11-05 that it fails: say it in our voice. Both phrasings must agree.
+check("voice ruling 1: footer gap phrasing A (doesn't say which)", conv(["Our footer also describes Corgi Insurance Company as an admitted carrier, but it doesn't say which products that refers to."]), {
+  severity: { "voice.source-narration": "fail" },
 });
-check("voice: footer gap phrasing B (without saying which)", conv(["Our footer also describes Corgi Insurance Company as an admitted carrier without saying which products that refers to."]), {
-  severity: { "voice.source-narration": "review" },
+check("voice ruling 1: footer gap phrasing B (without saying which)", conv(["Our footer also describes Corgi Insurance Company as an admitted carrier without saying which products that refers to."]), {
+  severity: { "voice.source-narration": "fail" },
 });
+check("voice ruling 1: the same fact in our voice is fine", conv(["We describe Corgi Insurance Company as an admitted carrier without saying which products that refers to."]), { hasNot: NONE });
 check("voice: a gap word does not excuse plain page narration", conv(["Our CGL page says it doesn't cover professional errors or omissions."]), {
   severity: { "voice.source-narration": "fail" },
 });
