@@ -160,6 +160,15 @@ else {
   const b = key(pass2);
   const inter = [...a].filter((k) => b.has(k)).length;
   const union = new Set([...a, ...b]).size;
+  const stableIds = CRITERIA.filter((c) => {
+    const pairs = by(pass1, c.id).flatMap((x) => {
+      const y = by(pass2, c.id).find((z) => z.conversation === x.conversation);
+      return y ? [[x, y] as const] : [];
+    });
+    return pairs.length > 0 && pairs.every(([x, y]) => x.verdict === y.verdict);
+  }).map((c) => c.id);
+  out();
+  out(`Criteria with identical verdicts in both passes: ${stableIds.join(", ") || "none"}. Pass these as --stable to compare-arms only if you accept that evidence.`);
   out();
   out(`Voice evidence overlap between passes (same conversation, reply and kind): ${inter}/${union}${union ? ` (${Math.round((inter / union) * 100)}%)` : ""}.`);
   out("A criterion whose verdicts differ between passes cannot gate a release.");

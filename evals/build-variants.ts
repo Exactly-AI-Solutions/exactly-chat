@@ -22,7 +22,11 @@
  *        npm run mint-key -- --client <id>                     (prints the key once; export it as CORGI_VARIANT_KEY_$V)
  *   3. Live run, about $11 (needs all four keys and the explicit flag):
  *        python3 evals/runner/scripted_runner.py --confirm-live --out <dir outside the repo>
- *   4. npx tsx evals/compare-arms.ts --runs <that dir> --as-of <run start, ISO with offset>
+ *   4. Judge each arm. Drop --confirm-spend first to see the call count and estimate. --arm must match the arm,
+ *      because grounding is judged against that arm's own KB. Judging only the guarded criteria skips voice and booking:
+ *        npx tsx evals/judge-run.ts --transcripts <run dir>/$V --arm $V --criteria chip,grounding,demo,t3 \
+ *          --out <judge dir>/$V.json --max-usd <cap> --price-in <$/Mtok> --price-out <$/Mtok> --confirm-spend
+ *   5. npx tsx evals/compare-arms.ts --runs <run dir> --as-of <run start, ISO with offset> --judge <judge dir>
  * Record the scorer fingerprint (printed by score.ts and compare-arms.ts) and MANIFEST.json with the results.
  */
 import { createHash } from "node:crypto";

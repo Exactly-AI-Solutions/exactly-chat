@@ -1,15 +1,17 @@
 /**
  * Run the LLM judge over runner transcripts. Dry-run unless --confirm-spend is given.
  *
- *   npx tsx evals/judge-run.ts --transcripts <dir> --out <results.json> \
- *     [--arm A] [--criteria voice,grounding,demo,booking,chip,t3] [--scenarios S14,T3] [--conversations S14_r1,...] \
+ *   npx tsx evals/judge-run.ts --transcripts <dir> --arm <A|B|C1|C2> --out <results.json> \
+ *     [--criteria voice,grounding,demo,booking,chip,t3] [--scenarios S14,T3] [--conversations S14_r1,...] \
  *     [--model claude-opus-5-5] [--effort medium] [--concurrency 3] \
  *     [--max-usd 3] [--price-in 15] [--price-out 75] [--confirm-spend] [--force]
  *
  * Billing: calls use ANTHROPIC_API_KEY (the default key), not Corgi's second key.
  * Prices are per million tokens and are ASSUMPTIONS used only for the dry-run estimate and the cap; they are
  * not read from anywhere. Check real spend on the Console. Cache reads are priced at 10% and writes at 125%.
- * A results file belongs to one judge fingerprint: a different fingerprint is refused unless --force.
+ * A results file belongs to one judge fingerprint and one arm: a different fingerprint or arm is refused unless
+ * --force. Re-running into the same file RESUMES (skips calls already done), so a second calibration pass for the
+ * stability check must go to a DIFFERENT --out file.
  */
 import "dotenv/config";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -19,15 +21,16 @@ import { loadConversations } from "./v41/load";
 import { parseArgs } from "./v41/run";
 
 const args = parseArgs(process.argv.slice(2));
-if (!args.transcripts || !args.out) {
-  console.error("Usage: npx tsx evals/judge-run.ts --transcripts <dir> --out <results.json> [options; see file header]");
+if (!args.transcripts || !args.out || !args.arm) {
+  console.error("Usage: npx tsx evals/judge-run.ts --transcripts <dir> --arm <A|B|C1|C2> --out <results.json> [options; see file header]");
+  console.error("--arm is required: grounding and T3 are judged against that arm's own guidelines and KB.");
   process.exit(1);
 }
 const settings: JudgeSettings = {
   model: args.model ?? "claude-opus-5-5",
   effort: (args.effort ?? "medium") as JudgeSettings["effort"],
 };
-const arm = args.arm ?? "A";
+const arm = args.arm;
 const priceIn = Number(args["price-in"] ?? 15);
 const priceOut = Number(args["price-out"] ?? 75);
 const maxUsd = Number(args["max-usd"] ?? 3);
@@ -48,6 +51,10 @@ if (existsSync(args.out)) {
   const prev = JSON.parse(readFileSync(args.out, "utf8")) as OutFile;
   if (prev.judgeFingerprint !== fingerprint && args.force !== "true") {
     console.error(`REFUSING: ${args.out} holds results from judge ${prev.judgeFingerprint}, this is judge ${fingerprint}. Use a new file, or --force to overwrite.`);
+    process.exit(2);
+  }
+  if (prev.arm !== arm && args.force !== "true") {
+    console.error(`REFUSING: ${args.out} holds results for arm ${prev.arm}, this run is arm ${arm}. Use a different --out, or --force to overwrite.`);
     process.exit(2);
   }
   if (prev.judgeFingerprint === fingerprint && prev.arm === arm) out = prev;

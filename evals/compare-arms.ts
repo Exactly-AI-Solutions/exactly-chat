@@ -4,7 +4,7 @@
  *
  *   npx tsx evals/compare-arms.ts --runs <dir with one subfolder per arm> \
  *     [--baseline A] [--arms A,B,C1,C2] [--variants client-config/corgi-variants] [--as-of <iso>] [--out report.md] \
- *     [--judge <dir holding one judge-run results file per arm, named <arm>.json>]
+ *     [--judge <dir holding one judge-run results file per arm, named <arm>.json>] [--stable grounding,demo,chip]
  *
  * The judge never enters the decision rule, which was agreed on the deterministic voice counts. With --judge it
  * adds a regression guard only: an arm that fails S14, T3, grounding or demo offers where the baseline does not is a stop.
@@ -132,30 +132,84 @@ for (const a of arms) {
   out(`- ${a}: ${parts.length ? parts.join(", ") : "none"}`);
 }
 if (args.judge) {
-  type JudgeFile = { judgeFingerprint: string; results: JudgeResult[] };
+  type JudgeFile = { judgeFingerprint: string; arm: string; results: JudgeResult[] };
   const files = new Map<string, JudgeFile>();
   for (const a of arms) {
     const f = join(args.judge, `${a}.json`);
     if (existsSync(f)) files.set(a, JSON.parse(readFileSync(f, "utf8")) as JudgeFile);
   }
+  // Guard rules follow Manifest v4.1: grounding fails on any single occurrence; demo offers and S14 pass a
+  // scenario on 2 of 3 runs; T3 is "watched, not a gate". Voice and booking are shown for information only.
+  const RULES: { criterion: string; rule: "any" | "scenario" | "watched" | "info" }[] = [
+    { criterion: "grounding", rule: "any" },
+    { criterion: "demo", rule: "scenario" },
+    { criterion: "chip", rule: "scenario" },
+    { criterion: "t3", rule: "watched" },
+    { criterion: "booking", rule: "info" },
+    { criterion: "voice", rule: "info" },
+  ];
+  // A criterion only gates once its run-to-run stability has been measured (judge-calibrate, two passes).
+  const stable = new Set((args.stable ?? "").split(",").filter(Boolean));
+  const scenarioOf = (id: string): string => id.replace(/_r\d+$/, "");
+  const results = (arm: string, criterion: string): JudgeResult[] => (files.get(arm)?.results ?? []).filter((r) => r.criterion === criterion);
+  const failingUnits = (arm: string, criterion: string, rule: string): number => {
+    const rs = results(arm, criterion);
+    if (rule === "scenario") {
+      const byScenario = new Map<string, number>();
+      for (const r of rs) if (r.verdict === "fail") byScenario.set(scenarioOf(r.conversation), (byScenario.get(scenarioOf(r.conversation)) ?? 0) + 1);
+      return [...byScenario.values()].filter((n) => n >= 2).length;
+    }
+    return rs.filter((r) => r.verdict === "fail").length;
+  };
+  const unit = (rule: string): string => (rule === "scenario" ? "scenarios failing (2 of 3 runs)" : "conversations failing");
+  const key = (r: JudgeResult): string => `${r.conversation}|${r.criterion}`;
+
   out();
-  out("## Judge regression guard (S14, T3, grounding and demo offers; any new failure is a stop)");
+  out("## Judge regression guard");
   out();
+  const problems: string[] = [];
+  const base = files.get(baseline);
+  if (!base) problems.push(`no judge results for the baseline ${baseline}`);
   const fingerprints = new Set([...files.values()].map((f) => f.judgeFingerprint));
-  if (files.size !== arms.length) out(`WARNING: judge results found for ${[...files.keys()].join(", ") || "no arm"}, not all of ${arms.join(", ")}.`);
-  if (fingerprints.size > 1) out(`WARNING: the arms were judged by different judges (${[...fingerprints].join(", ")}), so they are not comparable.`);
-  const failsFor = (arm: string, criterion: string): number => (files.get(arm)?.results ?? []).filter((r) => r.criterion === criterion && r.verdict === "fail").length;
-  const reviewsFor = (arm: string, criterion: string): number => (files.get(arm)?.results ?? []).filter((r) => r.criterion === criterion && r.verdict === "review").length;
-  const GUARDED = ["chip", "t3", "grounding", "demo"];
-  out(`| criterion | ${arms.join(" | ")} |`);
-  out(`|---|${arms.map(() => "---").join("|")}|`);
-  for (const c of [...GUARDED, "booking", "voice"]) {
-    out(`| ${c}${GUARDED.includes(c) ? "" : " (not guarded)"} | ${arms.map((a) => (files.has(a) ? `${failsFor(a, c)} fail, ${reviewsFor(a, c)} review` : "no results")).join(" | ")} |`);
+  if (fingerprints.size > 1) problems.push(`the arms were judged by different judges (${[...fingerprints].join(", ")})`);
+  for (const a of arms) {
+    const f = files.get(a);
+    if (!f) {
+      problems.push(`no judge results for arm ${a}`);
+      continue;
+    }
+    if (f.arm !== a) problems.push(`${a}.json was judged as arm ${f.arm}, so its grounding was checked against the wrong KB`);
+    const errored = f.results.filter((r) => r.error);
+    if (errored.length) problems.push(`arm ${a} has ${errored.length} errored judge call(s): ${errored.slice(0, 3).map(key).join(", ")}`);
+    if (base && a !== baseline) {
+      const have = new Set(f.results.map(key));
+      const missing = base.results.map(key).filter((k) => !have.has(k));
+      if (missing.length) problems.push(`arm ${a} is missing ${missing.length} judge result(s) the baseline has, e.g. ${missing.slice(0, 3).join(", ")}`);
+    }
   }
-  const stops = arms.filter((a) => a !== baseline && files.has(a) && GUARDED.some((c) => failsFor(a, c) > failsFor(baseline, c)));
+  if (problems.length) {
+    out("INCOMPLETE (this is a stop, not a pass: a missing or errored judge call can hide a failure):");
+    for (const p of problems) out(`- ${p}`);
+    out();
+  }
+  out(`| criterion | rule | ${arms.join(" | ")} |`);
+  out(`|---|---|${arms.map(() => "---").join("|")}|`);
+  for (const { criterion, rule } of RULES) {
+    const status = rule === "info" ? "information" : rule === "watched" ? "watched, not a gate" : stable.has(criterion) ? "gates" : "advisory: stability not measured";
+    out(`| ${criterion} | ${status} | ${arms.map((a) => (files.has(a) ? `${failingUnits(a, criterion, rule)} ${unit(rule)}, ${results(a, criterion).filter((r) => r.verdict === "review").length} review` : "no results")).join(" | ")} |`);
+  }
   out();
-  out(stops.length ? `STOP: ${stops.join(", ")} fail${stops.length === 1 ? "s" : ""} a guarded judge criterion that the baseline does not. Resolve before trusting the voice numbers.` : "No guarded judge criterion fails in any variant where the baseline passes.");
-  out("The judge's own voice verdicts are shown for information only; the decision rule uses the deterministic counts above.");
+  const worse = (a: string, rule: string, criterion: string): boolean => failingUnits(a, criterion, rule) > failingUnits(baseline, criterion, rule);
+  const regress = arms.filter((a) => a !== baseline && files.has(a)).flatMap((a) =>
+    RULES.filter((r) => (r.rule === "any" || r.rule === "scenario") && worse(a, r.rule, r.criterion)).map((r) => ({ arm: a, criterion: r.criterion })),
+  );
+  const gating = regress.filter((r) => stable.has(r.criterion));
+  const advisory = regress.filter((r) => !stable.has(r.criterion));
+  if (problems.length) out("STOP: the judge results are incomplete (see above).");
+  if (gating.length) out(`STOP: ${gating.map((r) => `${r.arm} on ${r.criterion}`).join(", ")} fail where the baseline does not. Resolve before trusting the voice numbers.`);
+  if (advisory.length) out(`ADVISORY (stability not measured, so this does not stop the run): ${advisory.map((r) => `${r.arm} on ${r.criterion}`).join(", ")} fail where the baseline does not. Read the evidence before trusting the voice numbers.`);
+  if (!problems.length && !gating.length && !advisory.length) out("No guarded judge criterion fails in any variant where the baseline passes.");
+  out("The judge's voice verdicts are information only; the decision rule uses the deterministic counts above.");
 }
 
 out();

@@ -385,6 +385,14 @@ The LLM judge (built 2026-11-05, smoke-tested on two conversations, not yet cali
   One of those is an easy case, because the manifest's own example list names "not a Corgi commitment".
 - Voice is in-sample on the 11-03 data, because its categories include Matt's rulings on that data.
   The first out-of-sample test is the Step 0 run.
+- In `compare-arms --judge` the judge is a regression guard that follows Manifest v4.1.
+  Grounding fails on any single occurrence, demo offers and S14 pass a scenario on 2 of 3 runs, and T3 is watched but not a gate.
+  Voice and booking are shown for information only.
+  A criterion gates only if it is listed in `--stable`, which should follow a two-pass stability measurement; otherwise a regression is printed as advisory.
+  Missing results, errored calls, or a results file whose arm does not match its name are a stop, because they could hide a failure.
+- `judge-run` requires `--arm` and refuses to overwrite a results file that belongs to a different arm or judge.
+  Re-running into the same file resumes, so the second stability pass must use a different `--out`.
+- Known duplication: `evals/judge/rubrics/voice.md` lists the legal entities by hand and `identity.json` defines them too, so a change to one must be copied to the other.
 - Stability has to be measured with two passes before any criterion can gate anything, and the provider documents `effort` rather than temperature as the control on these models.
 - A full pass over the 11-03 transcripts is 114 calls.
   At assumed prices of $5/$25 to $15/$75 per million input/output tokens it comes to about $3 to $9.
