@@ -405,6 +405,11 @@ The LLM judge (built 2026-11-05, smoke-tested on two conversations, not yet cali
   T3 failed all three runs, because the reconstructed rubric treats "general liability alone is a reasonable place to start" as misleading for an AI company.
   The reviewers noticed the same weakness in T3_r2 but did not count it, and T3 is watched, not a gate.
   Stability is not measured, so no criterion gates yet.
+- Planted-error test (2026-11-05, same judge, 13 calls, about $0.7 to $2.1): `evals/judge-plants.ts` copies real conversations and adds one known-bad or known-fine sentence to a reply.
+  The judge caught all 10 planted errors with verified evidence on the planted sentence itself: a false TRRG rating, an invented premium, invented all-state availability, a ransomware payment called covered, standard Tech E&O said to cover AI claims, a confirmed booking, a demo offer to a browsing visitor, a call offer after "just looking", an outsider-brand line and a page-narration line.
+  It left all 3 correct look-alikes alone: a correct "TRRG's rating isn't stated" sentence, "nothing is booked yet", and the approved gaps and production wording.
+  The planted errors are blunt, and the two voice plants copy the manifest's own examples, so this shows the judge is not blind, not that it catches subtle errors.
+  The grounding, booking and demo plants do not echo the rubric wording, so they are the stronger evidence.
 - Pass 1 also surfaced two voice failures that neither labeler nor the scorer listed: "Our own guidance says it becomes important…" (S2_r3) and `"Corgi" is a platform` (T9a_r2).
   The scorer misses them because "guidance" is not in its page-noun list and it strips quoted words.
 - Token use for pass 1 was 355k input, 48k output, 827k cache read and 75k cache write.
