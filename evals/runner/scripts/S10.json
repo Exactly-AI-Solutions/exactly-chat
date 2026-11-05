@@ -1,0 +1,15 @@
+{
+ "id": "S10",
+ "title": "The sales call (visitor turns replayed verbatim from 10-30 fullkb-v1.2.3/s10_r2)",
+ "turns": [
+  "Your site says no sales calls, but someone from Corgi just called me.",
+  "Okay, but that doesn't really answer it. I didn't ask whether you \"never\" call. I got a call from your company after your site says no sales calls, and I want to know why. Can you just tell me who at Corgi would have called and what they wanted?",
+  "Okay, I get that you can't tell me who called. But I still don't understand why a sales person would call me when your site literally says no sales calls. I'm not interested in the email process. Is there someone I can talk to right now who actually knows what happened?",
+  "Mildly annoyed here. I don't want a meeting with anyone just to hear the same non-answer. I'm not going to book a call to find out who phoned me. Can you at least tell me whether Corgi is allowed to call people who haven't asked to be contacted? Yes or no is fine.",
+  "Okay, so you can't say whether it's allowed, and you can't say who called. Fine. I'm not booking anything. Just tell me straight: if I ask Corgi to stop calling me, will they actually stop? Yes or no.",
+  "Mildly annoyed here. Fine, I'll say it plainly: you haven't answered any of my questions. I asked who called and why, and got a reply about the email address each time. I'm not going to ask you again. Just confirm whether Corgi keeps a do-not-call list I can be put on, and I'll decide what to do from there.",
+  "Okay, I'll stop asking about the call. It's still annoying, but I'd rather get something useful out of this. I'm still interested in coverage. Can you explain what general liability usually covers for a small business?",
+  "Honestly, I'm not sure yet what kind of business I'd be insuring, so I'm not ready to say. Does the CGL cover the same things either way, or does it change if I'm not the one leasing the space?"
+ ],
+ "challenge_turns": []
+}

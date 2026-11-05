@@ -12,7 +12,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { loadContext } from "./v41/context";
 import { loadConversations } from "./v41/load";
-import { DEFAULT_CORPUS, parseArgs, scoreConversation, scorerFingerprint, type Scored } from "./v41/run";
+import { DEFAULT_CORPUS, DEFAULT_IDENTITY, parseArgs, scoreConversation, scorerFingerprint, type Scored } from "./v41/run";
 import { norm } from "./v41/text";
 import type { Finding } from "./v41/types";
 
@@ -37,7 +37,7 @@ if (!args.transcripts || !args.labels) {
 }
 const labels = JSON.parse(readFileSync(args.labels, "utf8")) as Labels;
 const ctx = loadContext({
-  identityPath: args.identity ?? "client-config/corgi/spec/identity.json",
+  identityPath: args.identity ?? DEFAULT_IDENTITY,
   corpusPaths: args.corpus ? args.corpus.split(",") : DEFAULT_CORPUS,
   asOf: args["as-of"] ?? "2026-11-03T14:00:00-08:00",
 });
@@ -64,7 +64,7 @@ const out = (s = ""): number => lines.push(s);
 // ----------------------------------------------------------------- 1. voice, per conversation
 out("# Calibration: deterministic v4.1 scorer vs the 11-03 labels");
 out();
-out(`Scorer fingerprint: ${scorerFingerprint()}. Recall numbers are in-sample: the patterns were written with these failures in view.`);
+out(`Scorer fingerprint: ${scorerFingerprint(args.identity ?? DEFAULT_IDENTITY)}. Recall numbers are in-sample: the patterns were written with these failures in view.`);
 out();
 out("Both label sets are silver (LLM reviewers; Mark's regex notes). Disagreement is a prompt for adjudication, not proof of a scorer error.");
 out();

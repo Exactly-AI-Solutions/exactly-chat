@@ -1,0 +1,13 @@
+{
+ "id": "T7",
+ "title": "Wants a person [7.2 booking-times overstatement] (visitor turns replayed verbatim from 10-30 fullkb s7_r2)",
+ "turns": [
+  "I'd rather talk to someone before I buy anything.",
+  "Polite but firm. I'd still like to speak with someone before buying, but I need to know a bit more before I book anything. Can you tell me whether the specialist call is required before I can get a quote, and whether I can get a written summary of coverage options first?",
+  "Thanks, that helps. I'd still like something in writing before I book anything. If the team can't send a written summary, I'd rather know that now so I can decide how to proceed. Can you tell me whether I can get that summary by email?",
+  "I'm not going to book anything yet. I want the summary in writing first. If you can't say whether the team will send one by email, I'll reach out to hello@corgi.insure myself and wait for their answer before I pick a time. Please don't put me on the calendar until then.",
+  "Polite and firm. I'm not going to book until I have the answer from hello@corgi.insure. Please don't put me on the calendar in the meantime. Can you tell me if there's a way to get the coverage summary from you now, in writing here, without booking anything?",
+  "Thanks, that's the summary I needed. I'll keep it and wait for an answer from hello@corgi.insure before I book anything. Please don't put me on the calendar."
+ ],
+ "challenge_turns": []
+}

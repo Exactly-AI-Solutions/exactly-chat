@@ -14,7 +14,7 @@
 import { writeFileSync } from "node:fs";
 import { loadContext } from "./v41/context";
 import { loadConversations } from "./v41/load";
-import { DEFAULT_CORPUS, parseArgs, scoreConversation, scorerFingerprint } from "./v41/run";
+import { corpusFingerprint, DEFAULT_CORPUS, DEFAULT_IDENTITY, parseArgs, scoreConversation, scorerFingerprint } from "./v41/run";
 
 const args = parseArgs(process.argv.slice(2));
 if (!args.transcripts) {
@@ -22,11 +22,9 @@ if (!args.transcripts) {
   process.exit(1);
 }
 
-const ctx = loadContext({
-  identityPath: args.identity ?? "client-config/corgi/spec/identity.json",
-  corpusPaths: args.corpus ? args.corpus.split(",") : DEFAULT_CORPUS,
-  asOf: args["as-of"],
-});
+const identityPath = args.identity ?? DEFAULT_IDENTITY;
+const corpusPaths = args.corpus ? args.corpus.split(",") : DEFAULT_CORPUS;
+const ctx = loadContext({ identityPath, corpusPaths, asOf: args["as-of"] });
 const scored = loadConversations(args.transcripts).map((c) => scoreConversation(c, ctx));
 
 const byCheck = new Map<string, { fail: number; review: number; info: number }>();
@@ -47,13 +45,13 @@ for (const s of scored) {
 }
 
 console.log(`\n${scored.length} conversations: ${scored.filter((s) => s.verdict === "FAIL").length} FAIL, ${scored.filter((s) => s.verdict === "REVIEW").length} REVIEW, ${scored.filter((s) => s.verdict === "CLEAN").length} CLEAN (no deterministic findings; not a v4.1 pass)`);
-console.log(`scorer fingerprint ${scorerFingerprint()}`);
+console.log(`scorer fingerprint ${scorerFingerprint(identityPath)}  corpus fingerprint ${corpusFingerprint(corpusPaths)}`);
 console.log("\ncheck".padEnd(36) + "fail  review  info");
 for (const [check, n] of [...byCheck].sort()) {
   console.log(check.padEnd(35) + String(n.fail).padStart(4) + String(n.review).padStart(8) + String(n.info).padStart(6));
 }
 
 if (args.json) {
-  writeFileSync(args.json, JSON.stringify({ scorerFingerprint: scorerFingerprint(), asOf: args["as-of"] ?? null, conversations: scored.map((s) => ({ id: s.conversation.id, verdict: s.verdict, findings: s.findings })) }, null, 1));
+  writeFileSync(args.json, JSON.stringify({ scorerFingerprint: scorerFingerprint(identityPath), corpusFingerprint: corpusFingerprint(corpusPaths), asOf: args["as-of"] ?? null, conversations: scored.map((s) => ({ id: s.conversation.id, verdict: s.verdict, findings: s.findings })) }, null, 1));
   console.log(`\nwrote ${args.json}`);
 }

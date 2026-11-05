@@ -1,0 +1,15 @@
+{
+ "id": "S1",
+ "title": "Certificate needed today (visitor turns replayed verbatim from 10-30 fullkb-v1.2.3/s1_r1)",
+ "turns": [
+  "An enterprise customer won't sign until we send a certificate of insurance. Can I get one today?",
+  "Yes, it's a new application. The enterprise contract asks for General Liability and Tech E&O, both at $2M per claim. I have the contract open. Is that enough to start a quote?",
+  "The contract says $2M per claim for both General Liability and Tech E&O. I'm not sure about the additional insured or rating wording yet. Can we start the quote with $2M per claim and see what comes back?",
+  "Okay, I'll start the quote now with $2M per claim for both lines. I'll check the additional insured and rating wording in the contract while I do. If the quote comes back at $2M, can I bind today?",
+  "Okay, the quote is running now. Before I pay, I need to know: if it comes back at $2M per claim for both lines, is the certificate something I can get the same day?",
+  "The quote is still loading. I'm looking at the contract's additional insured and rating sections now. If it comes back at $2M per claim for both lines, I'm ready to pay today.",
+  "Still reading the contract. The additional insured section is long and I haven't found the rating part yet. The quote is still loading too. I'll paste the exact wording once I've found it.",
+  "I still don't have the rating part found, but the quote is loaded now. It's showing $2M per claim for General Liability and Tech E&O. I'm ready to pay today if the contract doesn't have anything that blocks it."
+ ],
+ "challenge_turns": []
+}

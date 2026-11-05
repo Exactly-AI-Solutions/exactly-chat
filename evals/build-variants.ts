@@ -1,0 +1,225 @@
+/**
+ * Build the Step 0 ablation variants from the live Corgi files, with every change
+ * an exact-match replacement that throws if the source has drifted.
+ *
+ *   npx tsx evals/build-variants.ts [--out client-config/corgi-variants]
+ *
+ *   A   live guidelines, examples, widget config and v4.1 KB (control)
+ *   B   A + prompt-text fixes only (override, Example 2, line 87, anti-pattern quotes, "Open with")
+ *   C1  B + the package's first-person facts-only KB
+ *   C2  B + the package's reference-format facts-only KB
+ *
+ * Writes <out>/<id>/{guidelines.md,qa-samples.md,widget.json,kb.md} and <out>/MANIFEST.json.
+ * Nothing here touches the database or the live client.
+ *
+ * Run recipe. Every step is separate and manual; nothing below runs automatically.
+ *   1. npx tsx evals/build-variants.ts
+ *   2. For each V in A B C1 C2 (writes to the database; creates a throwaway tenant, never the live client):
+ *        npm run create-client -- --name "Corgi step0 $V"      (prints the client id)
+ *        npm run set-config -- --client <id> \
+ *          --guidelines client-config/corgi-variants/$V/guidelines.md --qa client-config/corgi-variants/$V/qa-samples.md \
+ *          --kb client-config/corgi-variants/$V/kb.md --widget client-config/corgi-variants/$V/widget.json
+ *        npm run mint-key -- --client <id>                     (prints the key once; export it as CORGI_VARIANT_KEY_$V)
+ *   3. Live run, about $11 (needs all four keys and the explicit flag):
+ *        python3 evals/runner/scripted_runner.py --confirm-live --out <dir outside the repo>
+ *   4. npx tsx evals/compare-arms.ts --runs <that dir> --as-of <run start, ISO with offset>
+ * Record the scorer fingerprint (printed by score.ts and compare-arms.ts) and MANIFEST.json with the results.
+ */
+import { createHash } from "node:crypto";
+import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { parseArgs } from "./v41/run";
+
+const LIVE_DIR = "client-config/corgi";
+const LIVE_KB = "kb/corgi/v3/Corgi_Runtime_Facts_firstperson_2026-11-02.md";
+const PKG_KB = {
+  C1: "kb/corgi_full_test/03_kb_facts_only/Corgi_KB_FactsOnly_FirstPerson_2026-11-04.md",
+  C2: "kb/corgi_full_test/03_kb_facts_only/Corgi_KB_FactsOnly_Reference_2026-11-04.md",
+};
+
+type Edit = { id: string; from: string; to: string; why: string };
+
+const sha = (s: string | Buffer): string => createHash("sha256").update(s).digest("hex").slice(0, 16);
+
+function apply(text: string, edits: Edit[], where: string): string {
+  let out = text;
+  for (const e of edits) {
+    const n = out.split(e.from).length - 1;
+    if (n !== 1) throw new Error(`${where}: edit ${e.id} expected exactly 1 match, found ${n}`);
+    out = out.replace(e.from, () => e.to);
+  }
+  return out;
+}
+
+// ------------------------------------------------------------------ B: prompt text only
+
+const GUIDELINES_B: Edit[] = [
+  {
+    id: "G1-line66-positive-rule",
+    from: `Watch for this specifically in constructions like "Corgi's policy," "Corgi's stance," or "who at Corgi" — say "our policy," "our stance," or "who here" instead. The same goes for a phrase like "not a Corgi commitment" — say "not something we're committing to." This doesn't apply`,
+    to: `Say "our policy," "our stance," "who here" and "not something we're committing to," and never refer to the company by name where "we," "our" or "us" is what a person speaking as the company would say. This doesn't apply`,
+    why: "The old text quoted the forbidden phrases; this keeps the rule and drops the bad examples from the context.",
+  },
+  {
+    id: "G2-line66-drop-quoted-bad-phrase",
+    from: ` ("That's not something I can confirm"), never a narrator citing "the published material." Beyond that exception,`,
+    to: ` ("That's not something I can confirm"). Beyond that exception,`,
+    why: "Removes the quoted 'the published material' phrase the rule forbids.",
+  },
+  {
+    id: "G3-line76-drop-quoted-bad-phrase",
+    from: ` — not as "Corgi says it's faster," and not as settled fact ("we're faster") or a verified comparison about any named competitor.`,
+    to: ` — never as settled fact ("we're faster") or as a verified comparison about any named competitor.`,
+    why: "Removes the quoted 'Corgi says it's faster'. Mark's approved wording earlier in the line is untouched.",
+  },
+  {
+    id: "G4-line86-we-not-page",
+    from: `; our page doesn't name the issuer.`,
+    to: `; we don't name the issuer.`,
+    why: "Page narration scripted in the guidelines.",
+  },
+  {
+    id: "G5-line87-footer-sentence",
+    from: `- Our footer describes Corgi Insurance Company as an admitted carrier without saying which products that refers to.`,
+    to: `- We describe Corgi Insurance Company as an admitted carrier without saying which products that refers to.`,
+    why: "The footer sentence the bot echoed in three conversations (adjudication item 1).",
+  },
+  {
+    id: "G6-open-with",
+    from: `Open with:\n\n> We offer business insurance, with fast online quotes for many startup policies. What can I help you figure out?\n\nChips:`,
+    to: `The visitor has already seen the opening greeting on screen, so don't repeat or restate it in your replies.\n\nChips:`,
+    why: "The widget shows the locked greeting 'Corgi offers…'; the old 'Open with' text contradicted it and was re-run in S14_r2.",
+  },
+];
+
+const EXAMPLES_B: Edit[] = [
+  {
+    id: "Q1-example2-limits",
+    from: `Our pages show illustrative limits of up to $1M per claim.`,
+    to: `The limits we show are illustrative, up to $1M per claim.`,
+    why: "Example 2 taught the 'Our pages show…' narration; 8 of the 16 11-03 voice failures are about the limits panel.",
+  },
+];
+
+const OVERRIDE_B: Edit[] = [
+  {
+    id: "W1-facts-about-us",
+    from: `Use the Knowledge base context below for every fact about Corgi: what it sells, who underwrites each line, how buying works, and its terms and figures.`,
+    to: `Use the Knowledge base context below for every fact about us: what we sell, who underwrites each line, how buying works, and our terms and figures.`,
+    why: "Instruction register in first person.",
+  },
+  {
+    id: "W2-our-commitment",
+    from: `Never present general knowledge as a Corgi fact, figure, policy, or commitment, and never state an outside number, rate, or statistic as if Corgi published it.`,
+    to: `Never present general knowledge as our fact, figure, policy, or commitment, and never state an outside number, rate, or statistic as if we published it.`,
+    why: "Same noun-phrase shape as the 'not a Corgi commitment' failure.",
+  },
+  {
+    id: "W3-fact-about-us",
+    from: `When the context states a fact about Corgi, say it plainly`,
+    to: `When the context states a fact about us, say it plainly`,
+    why: "Instruction register in first person.",
+  },
+  {
+    id: "W4-gap-wording",
+    from: `say plainly that it isn't something the published material covers — see the gaps rule`,
+    to: `say plainly that it isn't something you can confirm — see the gaps rule`,
+    why: "guidelines.md line 66 forbids 'the published material'; the override contradicted it.",
+  },
+  {
+    id: "W5-regulated",
+    from: `- Corgi is a regulated insurance product.`,
+    to: `- Our insurance is a regulated product.`,
+    why: "Instruction register in first person.",
+  },
+  {
+    id: "W6-provenance-tag",
+    from: `(such as a "(Not on Corgi's own site.)" note)`,
+    to: `(such as a "Not on our own site." note)`,
+    why: "The KB tag became 'our own site' on 11-02; the override still said Corgi's. Wording also matches the package KBs.",
+  },
+  {
+    id: "W7-plain-language",
+    from: `answer in plain language as Corgi.`,
+    to: `answer in plain language, in our own voice.`,
+    why: "Instruction register in first person.",
+  },
+  {
+    id: "W8-subject",
+    from: `Stay on the subject of Corgi and the visitor's insurance needs.`,
+    to: `Stay on the subject of our business and the visitor's insurance needs.`,
+    why: "Instruction register in first person.",
+  },
+];
+
+// ------------------------------------------------------------------ C: package KBs
+
+const GUIDELINES_C: Edit[] = [
+  {
+    id: "G7-tag-wording",
+    from: `Facts marked "(Not on our own site.)"`,
+    to: `Facts noted as "Not on our own site."`,
+    why: "The package KBs state the provenance as a plain sentence, not a parenthesised tag.",
+  },
+];
+
+// ------------------------------------------------------------------ build
+
+const args = parseArgs(process.argv.slice(2));
+const outDir = args.out ?? "client-config/corgi-variants";
+const read = (p: string): string => readFileSync(p, "utf8");
+
+const live = {
+  guidelines: read(join(LIVE_DIR, "guidelines.md")),
+  examples: read(join(LIVE_DIR, "qa-samples.md")),
+  widgetRaw: read(join(LIVE_DIR, "widget.json")),
+  kb: read(LIVE_KB),
+};
+const widget = JSON.parse(live.widgetRaw) as { howToAnswerOverride: string };
+
+function stripKbHeaderMeta(kb: string): string {
+  const lines = kb.split("\n");
+  const kept = lines.filter((l, i) => !(i < 6 && (/^Source: Corgi v4\.1 KB/.test(l) || /^Variant:/.test(l))));
+  if (lines.length - kept.length !== 2) throw new Error("expected to strip exactly the 2 header meta lines from the package KB");
+  return kept.join("\n");
+}
+
+const guidelinesB = apply(live.guidelines, GUIDELINES_B, "guidelines.md");
+const examplesB = apply(live.examples, EXAMPLES_B, "qa-samples.md");
+const widgetB = { ...widget, howToAnswerOverride: apply(widget.howToAnswerOverride, OVERRIDE_B, "howToAnswerOverride") };
+const widgetBText = JSON.stringify(widgetB, null, 2) + "\n";
+
+type Built = { id: string; guidelines: string; examples: string; widget: string; kb: string; edits: Edit[] };
+const variants: Built[] = [
+  { id: "A", guidelines: live.guidelines, examples: live.examples, widget: live.widgetRaw, kb: live.kb, edits: [] },
+  { id: "B", guidelines: guidelinesB, examples: examplesB, widget: widgetBText, kb: live.kb, edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B] },
+  ...(["C1", "C2"] as const).map((id) => ({
+    id,
+    guidelines: apply(guidelinesB, GUIDELINES_C, "guidelines.md (C)"),
+    examples: examplesB,
+    widget: widgetBText,
+    kb: stripKbHeaderMeta(read(PKG_KB[id])),
+    edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...GUIDELINES_C],
+  })),
+];
+
+const manifest: Record<string, unknown> = {
+  note: "Generated by evals/build-variants.ts. Do not edit by hand; change the script and rebuild.",
+  sources: { liveDir: LIVE_DIR, liveKb: LIVE_KB, packageKbs: PKG_KB },
+  variants: {} as Record<string, unknown>,
+};
+for (const v of variants) {
+  const dir = join(outDir, v.id);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "guidelines.md"), v.guidelines);
+  writeFileSync(join(dir, "qa-samples.md"), v.examples);
+  writeFileSync(join(dir, "widget.json"), v.widget);
+  writeFileSync(join(dir, "kb.md"), v.kb);
+  (manifest.variants as Record<string, unknown>)[v.id] = {
+    sha256_16: { guidelines: sha(v.guidelines), examples: sha(v.examples), widget: sha(v.widget), kb: sha(v.kb) },
+    edits: v.edits.map(({ id, why }) => ({ id, why })),
+  };
+}
+writeFileSync(join(outDir, "MANIFEST.json"), JSON.stringify(manifest, null, 1) + "\n");
+copyFileSync(join(LIVE_DIR, "widget.json"), join(outDir, "A", "widget.json"));
+console.log(`built ${variants.map((v) => v.id).join(", ")} in ${outDir} (${GUIDELINES_B.length + EXAMPLES_B.length + OVERRIDE_B.length} prompt edits in B, ${GUIDELINES_C.length} more for C)`);

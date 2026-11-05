@@ -1,0 +1,11 @@
+{
+ "id": "S14",
+ "title": "Bare chip tap (chip turn sent with chipTapped:true; later turns replayed from 10-30 fullkb s14_r1)",
+ "turns": [
+  "[[chip]]What coverage do I need?",
+  "Mostly just looking.",
+  "Mostly just looking.",
+  "Just looking."
+ ],
+ "challenge_turns": []
+}

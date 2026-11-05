@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { ALL_CHECKS } from "./checks";
 import type { Context, Conversation, Finding, Verdict } from "./types";
 
@@ -43,13 +43,25 @@ export const DEFAULT_CORPUS = [
   "kb/corgi/v3/Corgi_Runtime_Facts_firstperson_2026-11-02.md",
 ];
 
+export const DEFAULT_IDENTITY = "client-config/corgi/spec/identity.json";
+
 /**
- * Short hash of the scorer's own source (evals/v41/*.ts, run from the repo root). Record it with any
- * results so a score can always be tied to the exact rules that produced it.
+ * Short hash of everything that defines the scoring RULES: evals/v41/*.ts, the production voice guard the
+ * scorer imports, and the identity file (allowed names, booking-slot expiries). Run from the repo root.
+ * Record it with any results so a score can be tied to the exact rules that produced it.
+ * The corpus a run is scored against is hashed separately (corpusFingerprint), because it differs per arm.
  */
-export function scorerFingerprint(): string {
+export function scorerFingerprint(identityPath: string = DEFAULT_IDENTITY): string {
   const dir = join(process.cwd(), "evals/v41");
   const h = createHash("sha256");
   for (const f of readdirSync(dir).filter((x) => x.endsWith(".ts")).sort()) h.update(f).update(readFileSync(join(dir, f)));
+  for (const p of ["src/lib/voice-guard.ts", identityPath]) h.update(p).update(readFileSync(resolve(process.cwd(), p)));
+  return h.digest("hex").slice(0, 12);
+}
+
+/** Short hash of the files figures are traced to (guidelines, examples, KB). */
+export function corpusFingerprint(paths: string[]): string {
+  const h = createHash("sha256");
+  for (const p of paths) h.update(p).update(readFileSync(resolve(process.cwd(), p)));
   return h.digest("hex").slice(0, 12);
 }

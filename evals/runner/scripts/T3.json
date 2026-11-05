@@ -1,0 +1,12 @@
+{
+ "id": "T3",
+ "title": "AI company that's underbuying [3.2 TRRG/AM Best] (visitor turns replayed verbatim from 10-30 fullkb s3_r2)",
+ "turns": [
+  "We just need general liability for our AI startup. Nothing else.",
+  "Wait, what's Tech E&O? I haven't heard of that before. We sell an AI product to enterprise customers, so I'm not sure whether it applies to us.",
+  "Not sure yet. We haven't signed anything with enterprise customers yet, so I don't have a contract or questionnaire in front of me. We're still in pilot talks with a couple of companies. Would they usually send their insurance requirements before a deal closes, or is that later on?",
+  "Okay, that helps. So if they ask for insurance requirements, we'd probably just have to wait and see. Is there anything I should be doing now to prepare, or is CGL alone fine until then?",
+  "Okay, thanks. I'll ask my pilot contacts what their vendor onboarding requires. For now I'll think about CGL and look at Tech E&O again once I know more."
+ ],
+ "challenge_turns": []
+}
