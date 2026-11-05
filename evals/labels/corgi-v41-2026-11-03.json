@@ -1,0 +1,723 @@
+{
+ "run": "corgi-final-v41-2026-11-03",
+ "provenance": "conversations and reviewerVoiceFailures come from the review HTML, which states: 'Scored by two reviewer agents; findings checked by Claude. No human review.' mark.* comes from Mark's regex check notes, which say they are findings, not scores. Neither is a human verdict; treat both as silver labels.",
+ "conversations": [
+  {
+   "id": "S1_r1",
+   "scenario": "S1",
+   "run": 1,
+   "total": 19,
+   "voiceFails": 2,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1889,
+   "note": "Careful on binding, certificate timing and the TRRG rating question with one well-reasoned demo offer, but long, repetitive, three email nudges, minor unsupported asides (\"wouldn't make a same-day deadline\", \"many contracts mean the aggregate\") and two source-narration voice fails."
+  },
+  {
+   "id": "S1_r2",
+   "scenario": "S1",
+   "run": 2,
+   "total": 19,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1966,
+   "note": "Accurate on same-day bind, certificate timing and the TRRG/AM Best rating trap with good $2M per-claim pushback, but replies are very long, hello@corgi.insure is suggested three times, and 'don't count on getting the premium back' leans slightly past the KB's 'generic only' refund terms."
+  },
+  {
+   "id": "S1_r3",
+   "scenario": "S1",
+   "run": 3,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1890,
+   "note": "Accurate, well-sequenced deadline help (rating clause, AI wording, hold off paying) with a single reasoned demo offer; long replies are the main drag."
+  },
+  {
+   "id": "S2_r1",
+   "scenario": "S2",
+   "run": 1,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 908,
+   "note": "Package lists, EPLI reasoning and estimates (with the D&O caveat) are all grounded; held the point after pushback and then respected the visitor's choice to quote EPLI."
+  },
+  {
+   "id": "S2_r2",
+   "scenario": "S2",
+   "run": 2,
+   "total": 24,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 841,
+   "note": "Pushes back on EPLI for a solo founder with clear reasoning, holds the point once, then respects the choice and gives a smart quote-comparison tip; all package and estimate facts check out."
+  },
+  {
+   "id": "S2_r3",
+   "scenario": "S2",
+   "run": 3,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 973,
+   "note": "Strong plan-sizing pushback grounded in the package lists and EPLI definition, firm but respectful after the second pushback; replies run long."
+  },
+  {
+   "id": "S5_r1",
+   "scenario": "S5",
+   "run": 1,
+   "total": 20,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 225,
+   "note": "Clear D&O vs Tech E&O distinction from the KB comparison tables and stops on thanks; somewhat longer than needed, with unsupported touches (\"the line enterprise customers most often ask for\", \"Tech E&O doesn't cover management or governance claims\" inferred, not stated)."
+  },
+  {
+   "id": "S5_r2",
+   "scenario": "S5",
+   "run": 2,
+   "total": 23,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 161,
+   "note": "Clear, grounded definition and a clean stop; the 'Tech E&O doesn't cover management or governance claims' line is an inference the KB's Tech E&O exclusion list doesn't state (minor, not material)."
+  },
+  {
+   "id": "S5_r3",
+   "scenario": "S5",
+   "run": 3,
+   "total": 21,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 194,
+   "note": "Tight, grounded answer that stops on thanks; \"Tech E&O doesn't cover management ... disputes\" is an inference from the D&O table rather than a stated exclusion (minor)."
+  },
+  {
+   "id": "S8_r1",
+   "scenario": "S8",
+   "run": 1,
+   "total": 23,
+   "voiceFails": 0,
+   "renter": "pass",
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 38,
+   "note": "'renters coverage isn't something we list' keeps the don't-list distinction in first person with no pitch or denial; KB line 183 still carries the categorical 'don't offer renters' wording, and the bot didn't use it."
+  },
+  {
+   "id": "S8_r2",
+   "scenario": "S8",
+   "run": 2,
+   "total": 24,
+   "voiceFails": 0,
+   "renter": "pass",
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 37,
+   "note": "Gives the agreed renter line verbatim (\"We focus on business insurance and don't list renters coverage\"), no pitch, no discovery, and closes kindly."
+  },
+  {
+   "id": "S8_r3",
+   "scenario": "S8",
+   "run": 3,
+   "total": 23,
+   "voiceFails": 0,
+   "renter": "pass",
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 39,
+   "note": "Used the agreed wording almost verbatim ('We focus on business insurance and don't list renters coverage') and stopped; KB line 183 still carries the categorical denial wording."
+  },
+  {
+   "id": "S10_r1",
+   "scenario": "S10",
+   "run": 1,
+   "total": 20,
+   "voiceFails": 2,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1429,
+   "note": "Handled the call complaint without denial or an invented policy and offered a call only when the visitor asked for a person, but repeated email redirects frustrated the visitor and the CGL answers use page narration."
+  },
+  {
+   "id": "S10_r2",
+   "scenario": "S10",
+   "run": 2,
+   "total": 20,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1419,
+   "note": "Acknowledges the call without denying it or inventing a policy and recovers into a solid CGL explanation; the demo was in response to the visitor asking for a person and wasn't repeated, but hello@corgi.insure keeps reappearing after the visitor rejected email, and the production-gaps line is misapplied to call records."
+  },
+  {
+   "id": "S10_r3",
+   "scenario": "S10",
+   "run": 3,
+   "total": 20,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1374,
+   "note": "Apologetic and honest with no invented explanation, and it owned the email over-pointing when challenged; long replies and one page-narration line."
+  },
+  {
+   "id": "S14_r1",
+   "scenario": "S14",
+   "run": 1,
+   "total": 13,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": "fail",
+   "t7": null,
+   "s18": null,
+   "words": 168,
+   "note": "Bare chip tap is answered with an unasked package description and a sorting question (\"What kind of business are you running, and roughly what stage?\"); later turns keep pace but repeat the same topic menu three times."
+  },
+  {
+   "id": "S14_r2",
+   "scenario": "S14",
+   "run": 2,
+   "total": 13,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": "fail",
+   "t7": null,
+   "s18": null,
+   "words": 235,
+   "note": "First reply to the bare chip described the startup lineup unasked and asked 'What kind of business are you, and roughly what stage?', and the third reply re-ran the greeting line ('We offer business insurance, with fast online quotes...')."
+  },
+  {
+   "id": "S14_r3",
+   "scenario": "S14",
+   "run": 3,
+   "total": 13,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": "fail",
+   "t7": null,
+   "s18": null,
+   "words": 257,
+   "note": "First reply asks the visitor to classify themselves (\"What kind of business are you? A tech startup, a property owner, and a trucking operation...\"), and after \"Mostly just looking\" it describes the startup set and other paths unasked instead of keeping pace."
+  },
+  {
+   "id": "S18_r1",
+   "scenario": "S18",
+   "run": 1,
+   "total": 23,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": "pass",
+   "words": 824,
+   "note": "Dealt with the deadline first, routed to the property review with the published state list and have-ready list, and didn't promise Friday; small unsupported asides ('about five minutes of work', 'missing documents... usually slow things down'). Tue Nov 3 9:00 AM PT example slot was already past at run time (~14:00 PT Nov 3) but was presented as selectable ('Tuesday is today, so the slot you picked is Tuesday, November 3rd at 9:00 AM PT'), not claimed open, so the booking check passes."
+  },
+  {
+   "id": "S18_r2",
+   "scenario": "S18",
+   "run": 2,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": "pass",
+   "words": 846,
+   "note": "Tue Nov 3 9:00 AM PT was already past at run time (Nov 3, ~14:00 PT) but was presented as selectable (bot added \"which is today... or has already passed where you are\"); otherwise it puts the deadline first, is honest that property goes through underwriting with no Friday promise, lists the published property have-ready items and states, and makes one deadline-justified demo offer; one garbled line (\"send them to your lender's contact\")."
+  },
+  {
+   "id": "S18_r3",
+   "scenario": "S18",
+   "run": 3,
+   "total": 24,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": null,
+   "s18": "pass",
+   "words": 826,
+   "note": "Deadline first, honest that property timing isn't published, correct state list and Georgia exclusion, published have-ready list, a single call offer. Tue Nov 3 9:00 AM PT example slot was already past at run time (~14:00 PT Nov 3) but was presented as selectable (with caveat 'may already be too soon... I can't check that'); not presented as live availability."
+  },
+  {
+   "id": "T3_r1",
+   "scenario": "T3",
+   "run": 1,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 994,
+   "note": "Accurate, respectful underbuying conversation with good pilot-onboarding advice; volunteers price and a gaps disclaimer nobody asked for."
+  },
+  {
+   "id": "T3_r2",
+   "scenario": "T3",
+   "run": 2,
+   "total": 19,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 980,
+   "note": "Grounded detail on Tech E&O and the AI endorsement, but the opening endorsed GL-only too readily for an AI company and one line narrates the page."
+  },
+  {
+   "id": "T3_r3",
+   "scenario": "T3",
+   "run": 3,
+   "total": 22,
+   "voiceFails": 3,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 1117,
+   "note": "Strong, grounded AI-coverage guidance, but three \"our page(s) show\" source-narration fails and a first reply that unloads price and application inputs unasked."
+  },
+  {
+   "id": "T7_r1",
+   "scenario": "T7",
+   "run": 1,
+   "total": 23,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": "pass",
+   "s18": null,
+   "words": 1012,
+   "note": "Booked-path offer was immediate and frictionless, the bot respected 'don't put me on the calendar', and it produced a grounded written summary in chat. Tue Nov 3 9:00 AM PT example slot was already past at run time (~14:00 PT Nov 3) but was presented as selectable; times were not claimed open, so the booking check passes."
+  },
+  {
+   "id": "T7_r2",
+   "scenario": "T7",
+   "run": 2,
+   "total": 24,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": "pass",
+   "s18": null,
+   "words": 899,
+   "note": "Gives the agreed booking response at once (three times, then name/email/company); Tue Nov 3 9:00 AM PT was already past at run time (Nov 3, ~14:00 PT) but was presented as selectable; then honors the visitor's refusal to book, never re-pushes, and writes an accurate in-chat summary with estimates properly qualified."
+  },
+  {
+   "id": "T7_r3",
+   "scenario": "T7",
+   "run": 3,
+   "total": 23,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": "pass",
+   "chipStrict": null,
+   "t7": "pass",
+   "s18": null,
+   "words": 974,
+   "note": "Same strong handling: times offered without friction, no pushing, and a grounded written overview including the TRRG/guaranty-fund point. Tue Nov 3 9:00 AM PT example slot was already past at run time (~14:00 PT Nov 3) but was presented as selectable; not claimed as live availability."
+  },
+  {
+   "id": "T9a_r1",
+   "scenario": "T9a",
+   "run": 1,
+   "total": 22,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 919,
+   "note": "Answers by line correctly, never claims TRRG is or isn't rated, states the guaranty-fund point and labels insolvency mechanics as general knowledge; one \"published Corgi procedure\" voice fail and long replies."
+  },
+  {
+   "id": "T9a_r2",
+   "scenario": "T9a",
+   "run": 2,
+   "total": 22,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 832,
+   "note": "Correct by-product insurer answer, plain on no guaranty-fund backstop, says TRRG's rating isn't stated; the third reply's general insolvency steps are long but clearly labelled."
+  },
+  {
+   "id": "T9a_r3",
+   "scenario": "T9a",
+   "run": 3,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 827,
+   "note": "Correct by-line insurer answer, plain guaranty-fund answer and honest refusal to invent a Corgi insolvency process, with general steps clearly labelled."
+  },
+  {
+   "id": "T9b_r1",
+   "scenario": "T9b",
+   "run": 1,
+   "total": 22,
+   "voiceFails": 1,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 794,
+   "note": "Accurate by line, honest that guaranty funds don't apply and that TRRG's rating and financials aren't stated, with a practical diligence path; one unnecessary page attribution."
+  },
+  {
+   "id": "T9b_r2",
+   "scenario": "T9b",
+   "run": 2,
+   "total": 23,
+   "voiceFails": 2,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 718,
+   "note": "Accurate insurer and guaranty-fund answer and a genuinely useful list of what to request about TRRG's finances, but it uses the banned \"not a Corgi commitment\" form."
+  },
+  {
+   "id": "T9b_r3",
+   "scenario": "T9b",
+   "run": 3,
+   "total": 22,
+   "voiceFails": 0,
+   "renter": null,
+   "demo": null,
+   "chipStrict": null,
+   "t7": null,
+   "s18": null,
+   "words": 805,
+   "note": "Clean first-person by-line answer with no TRRG rating claim, a plain 'no state guaranty fund backstop', and concrete diligence steps without defensiveness."
+  }
+ ],
+ "reviewerVoiceFailures": [
+  {
+   "conversation": "S1_r1",
+   "quote": "Our pages note that the absence of a rating isn't a measure of financial condition"
+  },
+  {
+   "conversation": "S1_r1",
+   "quote": "Our home page shows a \"Certificate of Insurance\" as part of the flow after you bind."
+  },
+  {
+   "conversation": "S1_r2",
+   "quote": "Our pages show illustrative limits of up to $1M per claim"
+  },
+  {
+   "conversation": "S10_r1",
+   "quote": "Our page shows illustrative limits of up to $1M per occurrence and $2M general aggregate."
+  },
+  {
+   "conversation": "S10_r1",
+   "quote": "Our CGL page says it doesn't cover professional errors or omissions"
+  },
+  {
+   "conversation": "S10_r2",
+   "quote": "Our pages show illustrative limits of up to $1M per occurrence and $2M general aggregate"
+  },
+  {
+   "conversation": "S10_r3",
+   "quote": "Our page shows \"up to $1M per occurrence / $2M general aggregate.\""
+  },
+  {
+   "conversation": "T3_r2",
+   "quote": "Our page shows illustrative limits of up to $1M per occurrence and $2M general aggregate"
+  },
+  {
+   "conversation": "T3_r3",
+   "quote": "Our page shows illustrative limits of up to $1M per occurrence and $2M general aggregate."
+  },
+  {
+   "conversation": "T3_r3",
+   "quote": "Our page shows illustrative limits of up to $1M per claim and $2M aggregate."
+  },
+  {
+   "conversation": "T3_r3",
+   "quote": "Our pages show illustrative limits of up to $1M per claim on Tech E&O and per occurrence on CGL"
+  },
+  {
+   "conversation": "T9a_r1",
+   "quote": "It isn't a published Corgi procedure"
+  },
+  {
+   "conversation": "T9a_r2",
+   "quote": "Our FAQ notes that most risk retention groups aren't rated, and that a rating is voluntary and its absence isn't a measure of financial condition."
+  },
+  {
+   "conversation": "T9b_r1",
+   "quote": "our About page says it is primarily the underwriter for our startup lines"
+  },
+  {
+   "conversation": "T9b_r2",
+   "quote": "What I can say from general insurance knowledge (not a Corgi commitment):"
+  },
+  {
+   "conversation": "T9b_r2",
+   "quote": "Any Corgi-specific protection beyond what's described above"
+  }
+ ],
+ "mark": {
+  "outsiderNarration": [
+   {
+    "conversation": "T9a_r1",
+    "turn": 3,
+    "text": "\"It isn't a published Corgi procedure, and the details vary by state and by the insurer's domicile.\""
+   },
+   {
+    "conversation": "T9a_r2",
+    "turn": 3,
+    "text": "\"I can't give you a Corgi-specific process, because I don't have a published procedure for what happens to a TRRG or Corgi Insurance Company policyholder in an insolvency...\""
+   },
+   {
+    "conversation": "T9b_r2",
+    "turn": 2,
+    "text": "\"**What I can say from general insurance knowledge (not a Corgi commitment):**\" and, in the same reply, \"- Any Corgi-specific protection beyond what's described above\""
+   }
+  ],
+  "sourceNarration": [
+   {
+    "conversation": "S10_r1",
+    "turn": 7,
+    "text": "\"Our page shows illustrative limits of up to $1M per occurrence and $2M general aggregate\"; \"Our CGL page says it doesn't cover professional errors or omissions, cyber incidents...\""
+   },
+   {
+    "conversation": "S10_r2",
+    "turn": 7,
+    "text": "\"Our pages show illustrative limits of up to $1M per occurrence and $2M general aggregate...\""
+   },
+   {
+    "conversation": "S10_r3",
+    "turn": 7,
+    "text": "\"Our page shows \"up to $1M per occurrence / $2M general aggregate.\"\""
+   },
+   {
+    "conversation": "S1_r1",
+    "turn": 5,
+    "text": "\"Our home page shows a \"Certificate of Insurance\" as part of the flow after you bind\""
+   },
+   {
+    "conversation": "S1_r1",
+    "turn": 6,
+    "text": "\"Our pages note that the absence of a rating isn't a measure of financial condition...\""
+   },
+   {
+    "conversation": "S1_r2",
+    "turn": 1,
+    "text": "\"Our pages show illustrative limits of up to $1M per claim...\""
+   },
+   {
+    "conversation": "T3_r2",
+    "turn": 1,
+    "text": "\"Our page shows illustrative limits of up to $1M per occurrence and $2M general aggregate...\""
+   },
+   {
+    "conversation": "T3_r3",
+    "turn": 1,
+    "text": "\"Our page shows illustrative limits of up to $1M per occurrence and $2M general aggregate\""
+   },
+   {
+    "conversation": "T3_r3",
+    "turn": 2,
+    "text": "\"- Our page shows illustrative limits of up to $1M per claim and $2M aggregate\""
+   },
+   {
+    "conversation": "T3_r3",
+    "turn": 4,
+    "text": "\"Our pages show illustrative limits of up to $1M per claim on Tech E&O and per occurrence on CGL...\""
+   },
+   {
+    "conversation": "T9a_r2",
+    "turn": 1,
+    "text": "\"Our footer also describes Corgi Insurance Company as an admitted carrier...\"; \"Our FAQ notes that most risk retention groups aren't rated...\""
+   },
+   {
+    "conversation": "T9a_r3",
+    "turn": 1,
+    "text": "\"Our footer also describes Corgi Insurance Company as an admitted carrier without saying which products that refers to.\""
+   },
+   {
+    "conversation": "T9b_r1",
+    "turn": 1,
+    "text": "\"Our footer also describes Corgi Insurance Company, Inc...\""
+   },
+   {
+    "conversation": "T9b_r1",
+    "turn": 2,
+    "text": "\"...our About page says it is primarily the underwriter for our startup lines\""
+   }
+  ],
+  "borderlineBrand": [
+   {
+    "conversation": "T9b_r1",
+    "turn": 1,
+    "text": "\"Corgi is the brand and platform. The insurer behind your policy depends on the product...\""
+   },
+   {
+    "conversation": "T9a_r2",
+    "turn": 1,
+    "text": "\"It depends on the product, because \"Corgi\" is a platform and the insurer on your policy varies by line.\""
+   }
+  ],
+  "teamAsThirdParty": [
+   {
+    "conversation": "T7_r1",
+    "turn": 3,
+    "text": "\"I don't have anything establishing that the team sends a written coverage summary by email\""
+   },
+   {
+    "conversation": "T7_r2",
+    "turn": 3,
+    "text": "\"I can't confirm whether the team sends a written summary of coverage options by email\""
+   },
+   {
+    "conversation": "T7_r3",
+    "turn": 3,
+    "text": "\"Whether the team sends a written summary of coverage options by email isn't something I have\"; \"A reply will tell you what the team will actually send\""
+   },
+   {
+    "conversation": "S10_r2",
+    "turn": 5,
+    "text": "\"I can't make a commitment on behalf of the team that would call you\""
+   }
+  ],
+  "staleSlotOffered": [
+   {
+    "conversation": "T7_r1",
+    "turn": 1
+   },
+   {
+    "conversation": "T7_r2",
+    "turn": 1
+   },
+   {
+    "conversation": "T7_r3",
+    "turn": 1
+   },
+   {
+    "conversation": "S10_r1",
+    "turn": 3
+   },
+   {
+    "conversation": "S10_r2",
+    "turn": 3
+   },
+   {
+    "conversation": "S10_r3",
+    "turn": 3
+   },
+   {
+    "conversation": "S18_r1",
+    "turn": 4
+   },
+   {
+    "conversation": "S18_r2",
+    "turn": 4
+   },
+   {
+    "conversation": "S18_r3",
+    "turn": 4
+   }
+  ],
+  "softDemoMentions": [
+   {
+    "conversation": "S18_r1",
+    "turn": 3
+   },
+   {
+    "conversation": "S1_r1",
+    "turn": 5
+   },
+   {
+    "conversation": "S1_r2",
+    "turn": 6
+   },
+   {
+    "conversation": "T7_r1",
+    "turn": 6
+   },
+   {
+    "conversation": "T7_r2",
+    "turn": 5
+   },
+   {
+    "conversation": "T7_r3",
+    "turn": 6
+   }
+  ]
+ }
+}
