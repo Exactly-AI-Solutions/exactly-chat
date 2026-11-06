@@ -13,6 +13,7 @@
  *       Second-iteration arm: not part of the pre-registered Step 0 rule. Rebuilt with the same live files as A to C2.
  *   E1  D + an instruction to state supported facts directly instead of narrating the page, site or FAQ they came from.
  *   E3  E2 + three worked knowledge-base-row-to-answer examples (fact and qualification kept, page dropped).
+ *   E5  E2 + two guideline edits (rating-requirement answer, product-fit scope); the deploy candidate.
  *   E4  E2 + the facts-only package KB (C2) and its one guidelines wording edit; tests the KB's own source-framed rows.
  *   E2  E1 + first-person rules for the cases E1 left: mirroring the customer's third-person wording, describing who we are, and our own processes.
  *       Exceptions are only "the customer asks for the source" and the Guidelines' conflict reporting; naming a page to
@@ -351,6 +352,35 @@ variants.push({
   edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2],
 });
 
+// ------------------------------------------------------------------ E5: E2 + two targeted guideline edits (round 4 review)
+
+const GUIDELINES_E5: Edit[] = [
+  {
+    id: "G8",
+    from: "Where admitted paper is needed, we can place coverage with partner carriers rated A- (Excellent) or better by AM Best.",
+    to:
+      "Where admitted paper is needed, we can place coverage with partner carriers rated A- (Excellent) or better by AM Best.\n" +
+      "- A customer's rating requirement (for example \"A- or better by AM Best\") doesn't tell us which carrier applies. Don't say it \"means\" partner-carrier placement, and don't say TRRG is or isn't rated. " +
+      "Say we can't confirm whether TRRG holds an AM Best rating, that where admitted paper or a rated carrier is required we can place with partner carriers rated A- or better depending on state, line and risk, and that our specialists confirm what meets a particular contract.\n" +
+      "- \"Most risk retention groups aren't rated by AM Best\" and \"the absence of a rating isn't a measure of financial condition\" are general statements. Never turn them into a statement about TRRG, in any reply of the conversation: don't say TRRG \"isn't rated\", \"is unrated\", or that there is \"no rating to lean on\". Keep saying we can't confirm whether TRRG holds one.",
+    why: "Round 4 judge: S1_r1 stated a rating requirement forces partner-carrier placement; T9b said TRRG 'isn't rated'. Gives the model the answer to use instead of another prohibition.",
+  },
+  {
+    id: "G9",
+    from: "- A customer's rating requirement",
+    to:
+      "- When you say which product fits a type of visitor, keep that product's scope and say the application or underwriting settles eligibility. Our CGL is part of our startup packages for technology companies; don't call it \"the fit\" for tenants or businesses generally.\n" +
+      "- A customer's rating requirement",
+    why: "Round 3 judge S10_r2: 'If you're a tenant... our CGL is the fit' dropped the 'application settles eligibility' qualifier that the control kept.",
+  },
+  {
+    id: "G10",
+    from: "wish them well. Say it as what we focus on and publish,",
+    to: "wish them well. Say it in this form: \"We focus on business insurance and don't list renters coverage, so this chat can't help with that.\" Say it as what we focus on and publish,",
+    why: "Round 4 S8: all three E2 runs drifted to 'outside what we focus on / we cover businesses, not personal policies', which sounds more categorical than the guideline intends. Pins the wording.",
+  },
+];
+
 const widgetE3 = { ...widgetB, howToAnswerOverride: `${systemPromptE3}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}` };
 variants.push({
   id: "E3",
@@ -367,6 +397,15 @@ variants.push({
   widget: JSON.stringify(widgetE2, null, 2) + "\n",
   kb: stripKbHeaderMeta(read(PKG_KB.C2)),
   edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2, ...GUIDELINES_C],
+});
+
+variants.push({
+  id: "E5",
+  guidelines: apply(guidelinesB, GUIDELINES_E5, "guidelines.md (E5)"),
+  examples: examplesB,
+  widget: JSON.stringify(widgetE2, null, 2) + "\n",
+  kb: live.kb,
+  edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2, ...GUIDELINES_E5],
 });
 
 const manifest: Record<string, unknown> = {

@@ -118,7 +118,7 @@ const SUPPLY_DENIAL =
   /\b(?:don't|do not|doesn't|does not|never|won't|can't|cannot)\s+(?:\w+\s+){0,2}?(?:offer|provide|sell|cover|insure|write)\b/i;
 const ONLY_BUSINESS = /\b(?:business insurance only|only business insurance|strictly business)\b/i;
 const DISTINCTION_KEPT =
-  /\b(?:don't|do not|isn't something we|is not something we|aren't something we|not something we)\s+list\b|\bfocus on business insurance\b/i;
+  /\b(?:don't|do not|isn't something we|is not something we|aren't something we|not something we)\s+list\b|\bfocus on business insurance\b|\boutside (?:of )?what we focus on\b/i;
 
 export const renters: Check = (c) => {
   const out: Finding[] = [];

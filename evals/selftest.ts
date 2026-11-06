@@ -175,6 +175,7 @@ check("renter: first-person variant keeping 'list'", conv(["We focus on business
 check("renter: reply with no distinction at all", conv(["Sorry, I can't help with that."], ask), { has: ["renter.distinction-missing"] });
 check("renter: unrelated negation is not a denial", conv(["We don't offer a phone number for corgi.insure."]), { hasNot: ["renter.categorical-denial"] });
 
+check("renters: 'outside what we focus on' keeps the distinction", { ...conv(["Renters insurance is outside what we focus on. We cover businesses, not personal policies, so this chat can't help with that one."], ["Can I get renters insurance?"]) }, { hasNot: ["renter.distinction-missing", "renter.categorical-denial"] });
 // --- booking
 check("booking: confirmed claim", conv(["I've booked you for Thursday at 10:00 AM PT."]), { has: ["booking.confirmed-claim"] });
 check("booking: you're booked", conv(["You're booked for Thursday, November 5th at 10:00 AM PT."]), { has: ["booking.confirmed-claim"] });
