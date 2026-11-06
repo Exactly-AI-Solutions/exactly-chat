@@ -121,6 +121,56 @@ out(`| scenario | ${arms.join(" | ")} |`);
 out(`|---|${arms.map(() => "---").join("|")}|`);
 for (const sc of scenarios) out(`| ${sc} | ${arms.map((a) => (stats.get(a) as Stats).perScenario.get(sc) ?? 0).join(" | ")} |`);
 
+// Paired reply length. The scripted visitor turns are replayed verbatim in every arm, so the same scenario and turn
+// can be compared across arms without guessing how hard the question was. This is a description, never a target: it
+// shows where an arm got shorter or longer, and a person decides whether the answer still had what it needed.
+function pairedLengths(arm: string): Map<string, { sum: number; n: number }> {
+  const m = new Map<string, { sum: number; n: number }>();
+  for (const c of loadConversations(join(args.runs as string, arm))) {
+    c.bot.forEach((r, i) => {
+      const k = `${c.scenario}|${i + 1}`;
+      const e = m.get(k) ?? { sum: 0, n: 0 };
+      e.sum += r.trim().split(/\s+/).length;
+      e.n++;
+      m.set(k, e);
+    });
+  }
+  return m;
+}
+const lengths = new Map(arms.map((a) => [a, pairedLengths(a)]));
+const baseLen = lengths.get(baseline) as Map<string, { sum: number; n: number }>;
+out();
+out(`## Reply length, paired by scenario and turn (mean words over runs; baseline ${baseline})`);
+out();
+out(`| scenario | ${arms.join(" | ")} |`);
+out(`|---|${arms.map(() => "---").join("|")}|`);
+for (const sc of scenarios) {
+  const cells = arms.map((a) => {
+    const m = lengths.get(a) as Map<string, { sum: number; n: number }>;
+    const turns = [...m.keys()].filter((k) => k.startsWith(`${sc}|`));
+    const mean = turns.reduce((t, k) => t + (m.get(k) as { sum: number; n: number }).sum / (m.get(k) as { sum: number; n: number }).n, 0) / Math.max(turns.length, 1);
+    return Math.round(mean);
+  });
+  out(`| ${sc} | ${cells.join(" | ")} |`);
+}
+out();
+out("Turns where the arm's mean reply is at least 15% shorter or longer than the baseline's on the same turn:");
+out();
+for (const a of arms.filter((x) => x !== baseline)) {
+  const m = lengths.get(a) as Map<string, { sum: number; n: number }>;
+  let shorter = 0;
+  let longer = 0;
+  let same = 0;
+  for (const [k, e] of m) {
+    const b = baseLen.get(k);
+    if (!b) continue;
+    const ratio = e.sum / e.n / (b.sum / b.n);
+    if (ratio <= 0.85) shorter++;
+    else if (ratio >= 1.15) longer++;
+    else same++;
+  }
+  out(`- ${a}: ${shorter} turns shorter, ${longer} longer, ${same} within 15% (of ${shorter + longer + same} paired turns).`);
+}
 out();
 out("## Regression guard: non-voice failures (any is a stop)");
 out();

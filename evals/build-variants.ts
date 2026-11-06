@@ -11,6 +11,9 @@
  *   D   B + Matt's role-definition system prompt (SOURCES/corgi_chatbot_system_prompt.md), placed first in the
  *       per-tenant "How to answer" slot (howToAnswerOverride), the only per-tenant spot ahead of the guidelines.
  *       Second-iteration arm: not part of the pre-registered Step 0 rule. Rebuilt with the same live files as A to C2.
+ *   E1  D + an instruction to state supported facts directly instead of narrating the page, site or FAQ they came from.
+ *       Exceptions are only "the customer asks for the source" and the Guidelines' conflict reporting; naming a page to
+ *       report a gap is not allowed (adjudication 1).
  *
  * Writes <out>/<id>/{guidelines.md,qa-samples.md,widget.json,kb.md} and <out>/MANIFEST.json.
  * Nothing here touches the database or the live client.
@@ -203,6 +206,17 @@ const SYSTEM_PROMPT_D: Edit[] = [
   },
 ];
 
+// E1: targets the 5 of 7 remaining source-attribution findings in D whose wording echoes KB rows (trace, 2026-11-05).
+// Placed at the end of "Using the Knowledge Base", just before its worked example.
+const SYSTEM_PROMPT_E1: Edit[] = [
+  {
+    id: "E1-saying-what-we-know",
+    from: `\n**Example**\n`,
+    to: `\n#### Saying what we know\n\nUse the knowledge base as the foundation for every factual answer, and state what it supports directly, as something we know about our own company.\n\n- State supported facts plainly. Do not say what our pages, site, FAQ, guide, footer or materials say, note, show or describe, and do not name a document or page to introduce a fact.\n- Name where something is published only when the customer asks for the source.\n- When we can't confirm something, say so in plain terms ("I can't confirm that"). Do not point at what a page leaves out.\n- Keep every qualification, condition and estimate label that a fact carries. Saying a fact directly must not make an uncertain or conditional fact sound definite.\n- When two figures in the knowledge base disagree, report the conflict as the Guidelines direct.\n\n**Principle:** ground answers in the knowledge base without narrating where they came from.\n\n**Example**\n`,
+    why: "Separates using the knowledge base as evidence from narrating it; no exception for naming a page to report uncertainty.",
+  },
+];
+
 /** Demote the source's headings one level so it nests under the scaffold's own "## How to answer", and drop its H1. */
 function nestUnderHowToAnswer(md: string): string {
   const out = md
@@ -252,7 +266,9 @@ const variants: Built[] = [
   })),
 ];
 
-const systemPromptD = nestUnderHowToAnswer(apply(read(SYSTEM_PROMPT_SRC), SYSTEM_PROMPT_D, SYSTEM_PROMPT_SRC));
+const systemPromptSrcD = apply(read(SYSTEM_PROMPT_SRC), SYSTEM_PROMPT_D, SYSTEM_PROMPT_SRC);
+const systemPromptD = nestUnderHowToAnswer(systemPromptSrcD);
+const systemPromptE1 = nestUnderHowToAnswer(apply(systemPromptSrcD, SYSTEM_PROMPT_E1, "system prompt (E1)"));
 const widgetD = {
   ...widgetB,
   howToAnswerOverride: `${systemPromptD}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}`,
@@ -264,6 +280,19 @@ variants.push({
   widget: JSON.stringify(widgetD, null, 2) + "\n",
   kb: live.kb,
   edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D],
+});
+
+const widgetE1 = {
+  ...widgetB,
+  howToAnswerOverride: `${systemPromptE1}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}`,
+};
+variants.push({
+  id: "E1",
+  guidelines: guidelinesB,
+  examples: examplesB,
+  widget: JSON.stringify(widgetE1, null, 2) + "\n",
+  kb: live.kb,
+  edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1],
 });
 
 const manifest: Record<string, unknown> = {
