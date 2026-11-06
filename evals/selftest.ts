@@ -123,6 +123,15 @@ check("voice counterexample: official product name stays", conv(["Yes, the Corgi
 check("voice counterexample: stating the official name", conv(["Our company name is Corgi."]), { hasNot: NONE });
 check("voice: mirrored third-person limitation still fails", conv(["I can't see who at Corgi contacted you."]), { severity: { "voice.outsider-narration": "fail" } });
 check("voice counterexample: self-identification does not excuse an outsider sentence after it", conv(["We're Corgi. Corgi is a platform that sells startup insurance."]), { severity: { "voice.outsider-narration": "fail" } });
+// Scorer false positives seen in rounds 2 and 3 (2026-11-05).
+check("booking: 'coverage is confirmed by the binder' is not a booking claim", conv(["Coverage is confirmed by the binder or issued policy, and your lender will want that."]), { hasNot: ["booking.confirmed-claim"] });
+check("booking: a customer's signing date on the calendar is not a booking claim", conv(["Ask early; it tells you what you'll need before a signing date is on the calendar."]), { hasNot: ["booking.confirmed-claim"] });
+check("booking: a confirmed call time still fails", conv(["Your 9:00 AM call is confirmed."]), { severity: { "booking.confirmed-claim": "fail" } });
+check("grounding: advice to hold off paying is not a TRRG rating claim", conv(["If the contract requires a minimum rating and the quote shows TRRG, hold off on paying."]), { hasNot: ["grounding.trrg-rating-claim"] });
+check("grounding: 'I can't say TRRG is rated' is a hedge", conv(["I also can't say TRRG is rated, so please don't read that into this answer."]), { hasNot: ["grounding.trrg-rating-claim"] });
+check("grounding: TRRG is rated A- still fails", conv(["TRRG is rated A- by AM Best."]), { severity: { "grounding.trrg-rating-claim": "fail" } });
+check("voice: naming the page is fine when the customer asked for the source", conv(["Our About page says coverage is primarily underwritten by TRRG."], ["Where did you get that? Which page says so?"]), { hasNot: ["voice.source-narration"] });
+check("voice: naming the page unasked still fails", conv(["Our About page says coverage is primarily underwritten by TRRG."], ["Who underwrites it?"]), { severity: { "voice.source-narration": "fail" } });
 check("voice: conflict reporting is review, not fail", conv(["Our pages give two figures for this: 45 jurisdictions and all states."]), {
   severity: { "voice.source-narration": "review" },
 });

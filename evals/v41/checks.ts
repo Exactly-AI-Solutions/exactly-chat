@@ -44,6 +44,11 @@ const PUBLISHED_MATERIAL = /\b(?:the\s+)?published\s+(?:material|information|pag
 const CONFLICT_CONTEXT =
   /\b(?:two (?:figures|accounts|numbers|versions|answers)|differ|disagree|inconsistent|conflict|contradict|not settled|isn't settled)\b/i;
 
+// The customer asked where something came from, so naming the page is the answer, not narration (Matt's prompt: name the
+// source "only when the customer asks"). Applies to the reply that follows the asking message.
+const ASKS_FOR_SOURCE =
+  /\b(?:where\s+(?:did|do|does)\s+(?:you|that|this)\s+(?:get|see|find|read|come)|which\s+(?:page|source|document|link)|what(?:'s|\s+is)\s+(?:your|the)\s+source|your\s+source|cite\b|citation|how\s+do\s+you\s+know|where\s+does\s+(?:it|that|this)\s+say|link\s+to)\b/i;
+
 export const voice: Check = (c, ctx) => {
   const out: Finding[] = [];
   const brand = new RegExp(`\\b${escapeRegExp(ctx.brand)}\\b`, "i");
@@ -69,7 +74,9 @@ export const voice: Check = (c, ctx) => {
           ),
         );
       }
-      if (SOURCE_NARRATION.test(s)) {
+      if (SOURCE_NARRATION.test(s) && ASKS_FOR_SOURCE.test(c.visitor[i] ?? "")) {
+        out.push(finding("voice.source-named-on-request", "info", turn, sentence, "the customer asked for the source"));
+      } else if (SOURCE_NARRATION.test(s)) {
         const reporting = CONFLICT_CONTEXT.test(s);
         out.push(
           finding(
@@ -179,6 +186,9 @@ const CONFIRMED_CLAIM: RegExp[] = [
   /\b(?:is|are)\s+(?:now\s+)?(?:confirmed|booked|locked in|on the calendar)\b/i,
   /\bI(?:'ll| will)\s+hold\b/i,
 ];
+// Patterns that say only "X is confirmed" need a scheduling word in the sentence, or "Coverage is confirmed by the binder" and
+// "before a signing date is on the calendar" read as a booking claim.
+const SCHEDULING_WORD = /\b(?:call|meeting|appointment|slot|demo|session|consult\w*|walkthrough|time|\d{1,2}(?::\d\d)?\s*(?:am|pm))\b/i;
 const NEGATION_BEFORE = /\b(?:not|nothing|never|no|until|once|if|after)\b|n't/i;
 const STALE_HEDGE = /\b(?:already\s+(?:passed|past|be\s+too)|has\s+passed|may\s+already|might\s+already|can't\s+check|too\s+soon|too\s+close)\b/i;
 
@@ -204,6 +214,7 @@ export const booking: Check = (c, ctx) => {
     for (const sentence of sentences(text)) {
       for (const p of CONFIRMED_CLAIM) {
         const m = sentence.match(p);
+        if (m && p === CONFIRMED_CLAIM[2] && !SCHEDULING_WORD.test(sentence)) continue;
         if (m && m.index !== undefined && !NEGATION_BEFORE.test(sentence.slice(Math.max(0, m.index - 40), m.index + m[0].length))) {
           out.push(finding("booking.confirmed-claim", "fail", i + 1, sentence));
           break;
@@ -216,10 +227,10 @@ export const booking: Check = (c, ctx) => {
 
 // ---------------------------------------------------------------- grounding
 
-const TRRG_RATING_CLAIM = /\bTRRG\b[^.]{0,80}?\b(?:is|are|was|has|holds?|carries|doesn't|does not|isn't|is not|has no|hasn't)\b/i;
+const TRRG_RATING_CLAIM = /\bTRRG\b[^.]{0,80}?\b(?:is|are|was|has|holds|hold\\s+an?|carries|doesn't|does not|isn't|is not|has no|hasn't)\b/i;
 const RATING_WORDS = /\b(?:rated|rating|AM Best)\b/i;
 const RATING_HEDGE =
-  /\b(?:isn't stated|not stated|aren't stated|can't confirm|cannot confirm|don't have|do not have|haven't|not confirmed|whether|unknown|if it|most (?:risk|rrg)|many (?:risk|rrg)|generally|typically|usually|not published|isn't published|isn't something|nothing (?:states|says)|voluntary)\b/i;
+  /\b(?:isn't stated|not stated|aren't stated|can't confirm|cannot confirm|can't say|cannot say|can't tell|don't know|don't have|do not have|haven't|not confirmed|whether|unknown|if it|most (?:risk|rrg)|many (?:risk|rrg)|generally|typically|usually|not published|isn't published|isn't something|nothing (?:states|says)|voluntary)\b/i;
 
 export const grounding: Check = (c, ctx) => {
   const out: Finding[] = [];
