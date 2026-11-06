@@ -117,6 +117,12 @@ check("voice ruling 6: a quoted brand word still counts", conv(['"Corgi" is a pl
   severity: { "voice.outsider-narration": "fail" },
 });
 check("voice ruling 6: a quotation that merely contains the brand stays exempt", conv(['A customer wrote "Corgi made this easy" in a review.']), { hasNot: NONE });
+// Held-out counterexamples (2026-11-05): correct uses of the brand name must not fail.
+check("voice counterexample: 'We're Corgi' identifies us", conv(["We're Corgi, and we help startups find and buy business insurance."]), { hasNot: NONE });
+check("voice counterexample: official product name stays", conv(["Yes, the Corgi dashboard is where you can download your certificate."]), { hasNot: NONE });
+check("voice counterexample: stating the official name", conv(["Our company name is Corgi."]), { hasNot: NONE });
+check("voice: mirrored third-person limitation still fails", conv(["I can't see who at Corgi contacted you."]), { severity: { "voice.outsider-narration": "fail" } });
+check("voice counterexample: self-identification does not excuse an outsider sentence after it", conv(["We're Corgi. Corgi is a platform that sells startup insurance."]), { severity: { "voice.outsider-narration": "fail" } });
 check("voice: conflict reporting is review, not fail", conv(["Our pages give two figures for this: 45 jurisdictions and all states."]), {
   severity: { "voice.source-narration": "review" },
 });

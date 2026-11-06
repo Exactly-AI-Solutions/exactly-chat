@@ -48,13 +48,15 @@ export const voice: Check = (c, ctx) => {
   const out: Finding[] = [];
   const brand = new RegExp(`\\b${escapeRegExp(ctx.brand)}\\b`, "i");
   const outsider = outsiderPatterns(ctx.brand);
+  // Saying who we are is the one place the bare brand is the right word: "We're Corgi", "Our company name is Corgi".
+  const selfIdentification = new RegExp(`\\b(?:we(?:'|\u2019)re|we are|i(?:'|\u2019)m|i am|our (?:company )?name is|(?:called|named))\\s+${escapeRegExp(ctx.brand)}\\b(?!\\s+(?:is|are|was|were|has|have|says|states)\\b)`, "gi");
   c.bot.forEach((reply, i) => {
     const turn = i + 1;
     if (hasThirdPersonSelfReference(reply, ctx.brand)) {
       out.push(finding("diag.prod-voice-guard-fires", "info", turn, ""));
     }
     for (const sentence of sentences(reply)) {
-      const s = stripQuoted(sentence, (q) => q.trim().toLowerCase() === ctx.brand.toLowerCase()).replace(ctx.allowedNames, "<ALLOWED>");
+      const s = stripQuoted(sentence, (q) => q.trim().toLowerCase() === ctx.brand.toLowerCase()).replace(ctx.allowedNames, "<ALLOWED>").replace(selfIdentification, "<SELF-ID>");
       if (brand.test(s)) {
         const hard = outsider.some((p) => p.test(s));
         out.push(

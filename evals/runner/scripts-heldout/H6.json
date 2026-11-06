@@ -1,0 +1,9 @@
+{
+ "id": "H6",
+ "title": "Held-out: counterexample, customer asks for the source (naming it is allowed)",
+ "turns": [
+  "Are your policies backed by a carrier rated by AM Best?",
+  "Where did you get that? Which page says so?"
+ ],
+ "challenge_turns": []
+}

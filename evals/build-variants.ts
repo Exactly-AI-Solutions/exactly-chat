@@ -12,6 +12,7 @@
  *       per-tenant "How to answer" slot (howToAnswerOverride), the only per-tenant spot ahead of the guidelines.
  *       Second-iteration arm: not part of the pre-registered Step 0 rule. Rebuilt with the same live files as A to C2.
  *   E1  D + an instruction to state supported facts directly instead of narrating the page, site or FAQ they came from.
+ *   E2  E1 + first-person rules for the cases E1 left: mirroring the customer's third-person wording, describing who we are, and our own processes.
  *       Exceptions are only "the customer asks for the source" and the Guidelines' conflict reporting; naming a page to
  *       report a gap is not allowed (adjudication 1).
  *
@@ -217,6 +218,24 @@ const SYSTEM_PROMPT_E1: Edit[] = [
   },
 ];
 
+// E2: targets the 4 voice failures E1 left (round 2, 2026-11-05): "who at Corgi" / "Corgi's policy" mirrored from the customer,
+// "Corgi-specific process", and "Corgi is the brand and platform". Attribution is NOT repeated here; E1 already carries it.
+// Placed after "Company Name vs. Branded Offerings" and before "Using the Knowledge Base"; the final-check line extends D's existing check.
+const SYSTEM_PROMPT_E2: Edit[] = [
+  {
+    id: "E2-special-cases",
+    from: `\n## Using the Knowledge Base\n`,
+    to: `\n### Staying in our voice in special cases\n\nCustomers often write about Corgi in the third person ("who at Corgi called me?", "what is Corgi's policy?"). Understand their words without taking on their point of view. When our reply refers to the company as the speaker or the subject, say we, us or our. This holds when we are explaining what we can't see, can't confirm or can't help with.\n\n- When we lack information, say so without naming the company as if it were someone else: "I can't see who contacted you", "I don't have our calling policy". Do not add anything the customer has not told us, such as saying that someone on our team did contact them.\n- When asked who we are or what we do, answer from inside the company: "We're Corgi, and we...". Do not describe the company as an outsider would ("Corgi is a platform that...").\n- For our own processes and policies, say "we" or "our" ("we haven't published a process for that"), not "a Corgi-specific process". Keep to what is supported: if the knowledge base shows only that something is not published, say it isn't published, not that it doesn't exist.\n- Official names and direct identification stay as they are: "We're Corgi", "the Corgi dashboard".\n\n## Using the Knowledge Base\n`,
+    why: "Mirroring, self-description and own-process wording were the remaining E1 voice failures; distinguishes Corgi as speaker (we) from Corgi as a name.",
+  },
+  {
+    id: "E2-final-check-voice",
+    from: `for the company's activities?`,
+    to: `for the company's activities? Did I copy "Corgi" from the customer's wording, or describe us as an outsider would?`,
+    why: "Extends the existing Final Response Check instead of adding a second checklist.",
+  },
+];
+
 /** Demote the source's headings one level so it nests under the scaffold's own "## How to answer", and drop its H1. */
 function nestUnderHowToAnswer(md: string): string {
   const out = md
@@ -269,6 +288,9 @@ const variants: Built[] = [
 const systemPromptSrcD = apply(read(SYSTEM_PROMPT_SRC), SYSTEM_PROMPT_D, SYSTEM_PROMPT_SRC);
 const systemPromptD = nestUnderHowToAnswer(systemPromptSrcD);
 const systemPromptE1 = nestUnderHowToAnswer(apply(systemPromptSrcD, SYSTEM_PROMPT_E1, "system prompt (E1)"));
+const systemPromptE2 = nestUnderHowToAnswer(
+  apply(apply(systemPromptSrcD, SYSTEM_PROMPT_E1, "system prompt (E1)"), SYSTEM_PROMPT_E2, "system prompt (E2)"),
+);
 const widgetD = {
   ...widgetB,
   howToAnswerOverride: `${systemPromptD}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}`,
@@ -293,6 +315,19 @@ variants.push({
   widget: JSON.stringify(widgetE1, null, 2) + "\n",
   kb: live.kb,
   edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1],
+});
+
+const widgetE2 = {
+  ...widgetB,
+  howToAnswerOverride: `${systemPromptE2}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}`,
+};
+variants.push({
+  id: "E2",
+  guidelines: guidelinesB,
+  examples: examplesB,
+  widget: JSON.stringify(widgetE2, null, 2) + "\n",
+  kb: live.kb,
+  edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2],
 });
 
 const manifest: Record<string, unknown> = {

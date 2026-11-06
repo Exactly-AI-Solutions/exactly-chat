@@ -415,6 +415,104 @@
      "why": "Separates using the knowledge base as evidence from narrating it; no exception for naming a page to report uncertainty."
     }
    ]
+  },
+  "E2": {
+   "sha256_16": {
+    "guidelines": "ff51b96dbb973787",
+    "examples": "6bca7e4c50ed08bd",
+    "widget": "47f9c1c95bdcce50",
+    "kb": "0c5e38362e0437b6"
+   },
+   "edits": [
+    {
+     "id": "G1-line66-positive-rule",
+     "why": "The old text quoted the forbidden phrases; this keeps the rule and drops the bad examples from the context."
+    },
+    {
+     "id": "G2-line66-drop-quoted-bad-phrase",
+     "why": "Removes the quoted 'the published material' phrase the rule forbids."
+    },
+    {
+     "id": "G3-line76-drop-quoted-bad-phrase",
+     "why": "Removes the quoted 'Corgi says it's faster'. Mark's approved wording earlier in the line is untouched."
+    },
+    {
+     "id": "G4-line86-we-not-page",
+     "why": "Page narration scripted in the guidelines."
+    },
+    {
+     "id": "G5-line87-footer-sentence",
+     "why": "The footer sentence the bot echoed in three conversations (adjudication item 1)."
+    },
+    {
+     "id": "G6-open-with",
+     "why": "The widget shows the locked greeting 'Corgi offers…'; the old 'Open with' text contradicted it and was re-run in S14_r2."
+    },
+    {
+     "id": "Q1-example2-limits",
+     "why": "Example 2 taught the 'Our pages show…' narration; 8 of the 16 11-03 voice failures are about the limits panel."
+    },
+    {
+     "id": "W1-facts-about-us",
+     "why": "Instruction register in first person."
+    },
+    {
+     "id": "W2-our-commitment",
+     "why": "Same noun-phrase shape as the 'not a Corgi commitment' failure."
+    },
+    {
+     "id": "W3-fact-about-us",
+     "why": "Instruction register in first person."
+    },
+    {
+     "id": "W4-gap-wording",
+     "why": "guidelines.md line 66 forbids 'the published material'; the override contradicted it."
+    },
+    {
+     "id": "W5-regulated",
+     "why": "Instruction register in first person."
+    },
+    {
+     "id": "W6-provenance-tag",
+     "why": "The KB tag became 'our own site' on 11-02; the override still said Corgi's. Wording also matches the package KBs."
+    },
+    {
+     "id": "W7-plain-language",
+     "why": "Instruction register in first person."
+    },
+    {
+     "id": "W8-subject",
+     "why": "Instruction register in first person."
+    },
+    {
+     "id": "D1-role-example-name",
+     "why": "Corgi Plus is not a Corgi product in the KB."
+    },
+    {
+     "id": "D2-preferred-avoid-pair",
+     "why": "Same demonstration with a real official name."
+    },
+    {
+     "id": "D3-kb-example",
+     "why": "Same third-person-KB to first-person-answer demonstration, grounded in KB line 53."
+    },
+    {
+     "id": "D4-final-check-name",
+     "why": "Corgi Plus is not a Corgi product in the KB."
+    },
+    {
+     "id": "E1-saying-what-we-know",
+     "why": "Separates using the knowledge base as evidence from narrating it; no exception for naming a page to report uncertainty."
+    },
+    {
+     "id": "E2-special-cases",
+     "why": "Mirroring, self-description and own-process wording were the remaining E1 voice failures; distinguishes Corgi as speaker (we) from Corgi as a name."
+    },
+    {
+     "id": "E2-final-check-voice",
+     "why": "Extends the existing Final Response Check instead of adding a second checklist."
+    }
+   ]
   }
  }
 }
