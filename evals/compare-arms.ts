@@ -238,6 +238,19 @@ if (base.voiceFail === 0) {
 } else {
   out("Partial effect: neither threshold is met. Read the per-scenario table and the findings before deciding.");
 }
+// Arms added after the pre-registered rule (for example D, B plus Matt's system prompt). They are reported, not decided on.
+const later = arms.filter((a) => !["A", "B", "C1", "C2"].includes(a));
+if (later.length) {
+  out("\n## Later arms (outside the pre-registered rule)");
+  const rate = (st: Stats): number => st.voiceFail / Math.max(st.n, 1);
+  const bs = stats.get("B");
+  for (const a of later) {
+    const st = stats.get(a) as Stats;
+    const vsBase = reduction(st);
+    const vsB = bs && rate(bs) > 0 ? 1 - rate(st) / rate(bs) : null;
+    out(`- ${a}: ${st.voiceFail} voice fail findings in ${st.convsWithVoiceFail} of ${st.n} conversations; ${vsBase === null ? "n/a" : pct(vsBase)} fewer than ${baseline} per conversation${vsB === null ? "" : `, ${pct(vsB)} ${vsB >= 0 ? "fewer" : "more"} than B`}.`);
+  }
+}
 if (regressions) out(`\nWARNING: ${regressions} variant arm(s) have non-voice failures the baseline does not. Resolve these before trusting the voice numbers.`);
 
 const report = lines.join("\n");

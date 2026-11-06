@@ -1,5 +1,5 @@
 {
- "_comment": "Step 0 ablation (docs/chatbot-spec-and-compiler-design.md, section 3). Same runner and scenarios as the 11-03 v4.1 run; four arms, one per variant tenant. Env var NAMES only, no keys. The key resolves the tenant, so no client id is sent.",
+ "_comment": "Step 0 ablation (docs/chatbot-spec-and-compiler-design.md, section 3). Same runner and scenarios as the 11-03 v4.1 run; arms A, B, C1, C2 (Step 0) plus D (second iteration, run with --arms D), one per variant tenant. Env var NAMES only, no keys. The key resolves the tenant, so no client id is sent.",
  "endpoint": "https://exactly-chat.vercel.app",
  "chat_path": "/api/chat",
  "auth_scheme": "Bearer",
@@ -45,6 +45,14 @@
    "enabled": true,
    "endpoint": null,
    "auth_env": "CORGI_VARIANT_KEY_C2",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "D",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_D",
    "thinking": "high",
    "extra_body": {}
   }
