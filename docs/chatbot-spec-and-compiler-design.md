@@ -435,6 +435,20 @@ Built for Step 0 (not yet run live):
   Earlier fingerprints (`d7143c7f54f8`, `7990c4cbdd34`, `481352eb9a2d`, `d92862d5ce75`) are superseded, and none was used to score a live run.
   The scorer, its identity file and the voice guard are committed, and the fixtures run from a clean checkout.
 
+Step 0 live run (2026-11-05, 14:00 to about 14:30 -08:00, scorer `4d3f7960a47c`, 132 conversations, 3 runs per scenario per arm):
+- Voice fail findings per arm: A 29 (14 of 33 conversations), B 15 (9), C1 17 (6), C2 21 (9).
+  Per-conversation reduction against A: B 48%, C1 41%, C2 28%.
+- The pre-registered rule gives "partial effect": B is below 80% and above 30%, and neither KB variant beats B.
+- No non-voice regression in any arm. `x-voice-corrected` was 0 in every arm, so the production voice guard corrected nothing.
+- B removed most limits-panel narration (S1 6 to 2, T9b 7 to 1).
+  What remains in B is footer and FAQ attribution (T9a, S1) and "who at Corgi" (S10).
+- S10 is worse in C1 and C2 (13 findings each against 7 in A).
+  The visitor's own question names Corgi ("who at Corgi called me"), so that scenario may be answered in the visitor's wording whatever the prompt says.
+- The deterministic scorer is the only instrument applied so far.
+  The judge guard has not been run on these arms, and every judge criterion is still advisory.
+- Three runs per scenario is a small sample.
+  The A arm reproduces the 11-03 rate (29 findings in 14 conversations, against 24 failing sentences in 12 conversations), which is consistent but not a noise estimate.
+
 ## Appendix — reproducing the audit
 
 ```

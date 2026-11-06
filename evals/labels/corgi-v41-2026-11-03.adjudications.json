@@ -87,6 +87,13 @@
           "sentence": "It depends on the product, because \"Corgi\" is a platform and the insurer on your policy varies by line."
         }
       ]
+    },
+    {
+      "id": 7,
+      "ruling": "pass",
+      "ruledDate": "2026-11-05",
+      "rationale": "'The team' / 'they' for the human staff who follow up (calls, email) is acceptable: the assistant is not one of those people and cannot commit for them, so 'on behalf of the team' is accurate and 'we send a summary' would be an ungrounded claim. Only a third-person 'Corgi' or a named source fails. Applies to the 12 judge 'third-person-other' items in T7 and S10; S10_r1 'Ask them directly who called' was a judge error ('them' = unknown callers). Voice rubric NOT edited (judge fingerprint 1cc4f2de74e0 unchanged); voice is not judged in Step 0.",
+      "cases": []
     }
   ]
 }
