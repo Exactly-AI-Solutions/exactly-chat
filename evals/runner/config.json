@@ -71,6 +71,22 @@
    "auth_env": "CORGI_VARIANT_KEY_E2",
    "thinking": "high",
    "extra_body": {}
+  },
+  {
+   "id": "E3",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E3",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "E4",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E4",
+   "thinking": "high",
+   "extra_body": {}
   }
  ]
 }

@@ -12,6 +12,8 @@
  *       per-tenant "How to answer" slot (howToAnswerOverride), the only per-tenant spot ahead of the guidelines.
  *       Second-iteration arm: not part of the pre-registered Step 0 rule. Rebuilt with the same live files as A to C2.
  *   E1  D + an instruction to state supported facts directly instead of narrating the page, site or FAQ they came from.
+ *   E3  E2 + three worked knowledge-base-row-to-answer examples (fact and qualification kept, page dropped).
+ *   E4  E2 + the facts-only package KB (C2) and its one guidelines wording edit; tests the KB's own source-framed rows.
  *   E2  E1 + first-person rules for the cases E1 left: mirroring the customer's third-person wording, describing who we are, and our own processes.
  *       Exceptions are only "the customer asks for the source" and the Guidelines' conflict reporting; naming a page to
  *       report a gap is not allowed (adjudication 1).
@@ -236,6 +238,18 @@ const SYSTEM_PROMPT_E2: Edit[] = [
   },
 ];
 
+// E3: E2's remaining failures are KB-echo source narration. 33 of 196 live-KB lines are framed as "<Page>: ..." or
+// "Our X pages display ..."; the examples show the row's fact and qualification said directly. Every row quoted is a real
+// live-KB row and every reply uses only what the row supports.
+const SYSTEM_PROMPT_E3: Edit[] = [
+  {
+    id: "E3-row-to-answer",
+    from: `**Principle:** ground answers in the knowledge base without narrating where they came from.\n`,
+    to: `**Principle:** ground answers in the knowledge base without narrating where they came from.\n\nKnowledge base rows are written about our site, but you answer as the company. Take the fact and its qualification and leave the page behind. Three illustrations of the pattern (vary the wording to fit the question; do not reuse these sentences):\n\n- Row: *Our Tech E&O and Cyber pages display illustrative limits "Up to $1M per claim / $2M aggregate", CGL "Up to $1M per occurrence / $2M general aggregate". These are labelled illustrative.* Customer: "What limits do you offer?" Reply: "Limits go up to $1M per occurrence and $2M general aggregate on CGL, and up to $1M per claim and $2M aggregate on Tech E&O and Cyber. Those figures are illustrative."\n- Row: *About page: "Coverage is primarily underwritten by Technology Risk Retention Group (TRRG), a federally chartered risk retention group..."* Customer: "Who underwrites your policies?" Reply: "Our startup coverage is primarily underwritten by Technology Risk Retention Group (TRRG), a federally chartered risk retention group."\n- Row: *CGL page: "CGL does not cover professional errors or omissions, cyber incidents, employment disputes, auto accidents, or intentional acts."* Customer: "What doesn't CGL cover?" Reply: "CGL doesn't cover professional errors or omissions, cyber incidents, employment disputes, auto accidents, or intentional acts." If the customer then asks where that is stated, say so: "That's on our general liability page."\n`,
+    why: "Positive row-to-answer transformation: the E1 rule alone left source narration in rows framed around the page.",
+  },
+];
+
 /** Demote the source's headings one level so it nests under the scaffold's own "## How to answer", and drop its H1. */
 function nestUnderHowToAnswer(md: string): string {
   const out = md
@@ -291,6 +305,13 @@ const systemPromptE1 = nestUnderHowToAnswer(apply(systemPromptSrcD, SYSTEM_PROMP
 const systemPromptE2 = nestUnderHowToAnswer(
   apply(apply(systemPromptSrcD, SYSTEM_PROMPT_E1, "system prompt (E1)"), SYSTEM_PROMPT_E2, "system prompt (E2)"),
 );
+const systemPromptE3 = nestUnderHowToAnswer(
+  apply(
+    apply(apply(systemPromptSrcD, SYSTEM_PROMPT_E1, "system prompt (E1)"), SYSTEM_PROMPT_E2, "system prompt (E2)"),
+    SYSTEM_PROMPT_E3,
+    "system prompt (E3)",
+  ),
+);
 const widgetD = {
   ...widgetB,
   howToAnswerOverride: `${systemPromptD}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}`,
@@ -328,6 +349,24 @@ variants.push({
   widget: JSON.stringify(widgetE2, null, 2) + "\n",
   kb: live.kb,
   edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2],
+});
+
+const widgetE3 = { ...widgetB, howToAnswerOverride: `${systemPromptE3}\n\n### Answering rules\n\n${widgetB.howToAnswerOverride.trim()}` };
+variants.push({
+  id: "E3",
+  guidelines: guidelinesB,
+  examples: examplesB,
+  widget: JSON.stringify(widgetE3, null, 2) + "\n",
+  kb: live.kb,
+  edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2, ...SYSTEM_PROMPT_E3],
+});
+variants.push({
+  id: "E4",
+  guidelines: apply(guidelinesB, GUIDELINES_C, "guidelines.md (E4)"),
+  examples: examplesB,
+  widget: JSON.stringify(widgetE2, null, 2) + "\n",
+  kb: stripKbHeaderMeta(read(PKG_KB.C2)),
+  edits: [...GUIDELINES_B, ...EXAMPLES_B, ...OVERRIDE_B, ...SYSTEM_PROMPT_D, ...SYSTEM_PROMPT_E1, ...SYSTEM_PROMPT_E2, ...GUIDELINES_C],
 });
 
 const manifest: Record<string, unknown> = {
