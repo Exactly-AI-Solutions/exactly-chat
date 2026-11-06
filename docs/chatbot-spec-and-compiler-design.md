@@ -449,6 +449,18 @@ Step 0 live run (2026-11-05, 14:00 to about 14:30 -08:00, scorer `4d3f7960a47c`,
 - Three runs per scenario is a small sample.
   The A arm reproduces the 11-03 rate (29 findings in 14 conversations, against 24 failing sentences in 12 conversations), which is consistent but not a noise estimate.
 
+Second iteration, arm D (2026-11-05 16:22 -08:00, scorer `4d3f7960a47c`, 33 conversations, run on its own tenant after the Step 0 run):
+- D is B plus Matt's role-definition system prompt, placed first in the per-tenant `howToAnswerOverride` slot.
+- Voice fail findings: A 29 (14 of 33 conversations), B 15 (9), D 9 (7).
+  Per-conversation reduction against A: B 48%, D 69%. Against B: D 40% fewer.
+- Words per reply fell from 188 (A, B) to 161 (D), and response-tier overruns from 68 and 67 to 49.
+  The prompt gives principles for proportionality, not length targets, by Matt's decision.
+- No non-voice regression. The judge guard has not been run on D, so grounding, demo, chip and T3 are unchecked beyond the scorer.
+- None of the prompt's quoted "Avoid" phrases appeared in D's replies.
+- What remains in D: "our pages/site/materials note" attribution (5 findings), "who at Corgi" in S10 (2), and "Corgi-specific" (1).
+- The run sits outside the pre-registered rule.
+  D ran at a different time from A and B, with 33 conversations, so a difference of a few findings is inside the noise.
+
 ## Appendix — reproducing the audit
 
 ```
