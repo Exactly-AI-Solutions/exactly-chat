@@ -217,7 +217,7 @@ Not deployed, not pushed, no origins beyond localhost; no API key is recorded he
   The shared `exactlyKnowledge()` in `src/lib/prompt.ts` is the meta-KB mechanism for every mirror, and the platform build now live on prod already carries Mitch's reporting entry (Meta KB v1.4: schedule, committed services only, no architecture, no retention policy, no meeting offer).
   The committed `comm-fit-rag-migration` source in git predates v1.4; the v1.4 text exists only in the main checkout's uncommitted `src/lib/prompt.ts`.
   The v1.4 runtime file marks itself as not yet cleared under its own release gate.
-- **State:** configured, ingested, key minted, verified live (local dev server on the prod-equivalent working tree, and a spot check against prod).
+- **State:** configured, key minted, verified live (local dev server on the prod-equivalent working tree, and a spot check against prod).
   Transcripts are in the build report.
 - **TOP OPEN ITEM — platform dependency.**
   This tenant depends on features that exist in **no committed branch**, including the branch this work is committed on.
@@ -226,4 +226,4 @@ Not deployed, not pushed, no origins beyond localhost; no API key is recorded he
   A `vercel --prod` from any committed checkout would silently degrade this tenant: embeddings retrieval at the 0.5 floor (empty context on the grounding probes), the default Sonnet 4.6, no override rules, no reporting entry, no chip-tap handling.
   Commit and review that platform work before the next deploy.
 - **Branch note:** `ao/reunited-v2-bot/root` was fast-forwarded to `comm-fit-rag-migration` (35 commits that are not part of this work) so the tenant could be built against the code prod runs; the Reunited v2 commit sits on top of them.
-- **Other open items:** see the build report — the empty illustrative layer, KB hygiene (preamble chunks; no knit, cut-and-sew or print fact; "Founded: 2011" vs the About page's "20 years"), real origins, the 5.5 model choice vs Mark's same-model eval assumption, and the disclosure wording ("public press" vs "public sources").
+- **Other open items:** see the build report — the empty illustrative layer, KB hygiene (builder-text preamble in the KB file; no knit, cut-and-sew or print fact; "Founded: 2011" vs the About page's "20 years"), real origins, the 5.5 model choice vs Mark's same-model eval assumption, and the disclosure wording ("public press" vs "public sources").
