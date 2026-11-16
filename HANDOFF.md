@@ -193,12 +193,13 @@ Not deployed, not pushed, no origins beyond localhost; no API key is recorded he
   Authored from the frozen scenario criteria and the facts KB only.
   Scenario openings and answers are not in the examples; the examples were audited line by line for invented claims.
 - **KB (gitignored):** `kb/reunited_2/reunited_facts_v1.0.md`, used unmodified (it supersedes every earlier Reunited facts file; never ingest it alongside `kb/reunited/*`).
-  Provisioned with: `create-client` → `set-config --guidelines --qa --widget --kb <facts file>` → `npm run ingest -- --client <uuid> --file kb/reunited_2/reunited_facts_v1.0.md` (80 chunks, kept so retrieval mode can be flipped) → `mint-key`.
+  Provisioned with: `create-client` → `set-config --guidelines --qa --widget --kb <facts file>` → `mint-key`.
+  No chunking or ingest: the tenant runs in full-KB mode and its `kb_chunks` are empty (an initial 80-chunk ingest was deleted 2026-11-16).
+  To go back to embeddings later, run `npm run ingest -- --client <uuid> --file kb/reunited_2/reunited_facts_v1.0.md` and set `fullKbMode` false.
 - **Retrieval mode: per-client full-KB** (`widget_config.fullKbMode: true`), the Corgi precedent.
   Reason, measured: under the global embeddings floor (0.5) the best-matching chunks scored 0.25 for "Do you do sweaters?", 0.43 for the retailers/certification question and 0.34 for a lead-time question.
   So embeddings mode hands the model an empty context on exactly the grounding probes.
   The KB is about 10k tokens, so the whole text rides in the prompt.
-  To switch: set `fullKbMode` false in `widget.json` and re-run `set-config --widget` (chunks are already ingested).
 - **Model:** per-client override `claude-sonnet-5-5` (`widget_config.model`), the model the old Reunited tests used.
   On the platform default (Sonnet 4.6) the same config repeatedly ignored its own rules (trailing questions, praise and fit ratings, "rather than" limits inferred from silence, invented example counts).
   On 5.5 three full passes of 18 scenarios were largely clean on those (one residual "rather than" slip in 3 runs of the order-fit scenario).
@@ -208,9 +209,10 @@ Not deployed, not pushed, no origins beyond localhost; no API key is recorded he
   `guidelines.md` §4 holds a clearly marked, empty `LAYER STATUS: NOT SUPPLIED` slot with the labeling rules wired and waiting.
   To use it: paste the approved layer between the markers, set the status, `set-config --guidelines`.
   Before enabling any figures, also decide whether to add a code-level label guard for this tenant (the old guard is name-keyed).
-- **Booking:** `widget_config.scheduler = { enabled: true, provider: "simulated" }`.
-  The bot emits the shared `[[SCHEDULE_MEETING]]` cue only on a clear yes, never says "Booked", never states a slot, and answers honestly ("no real appointment is created") if asked.
-  The widget owns the simulated picker and the first-screen disclosure.
+- **Booking:** `widget_config.scheduler = { enabled: true, provider: "calendly" }` (the platform default cue; the widget owns what renders).
+  The bot offers a meeting **only on strong visitor intent**: they ask to talk to someone, ask how to get started, ask for a quote or proposal on their own project, or urgently ask for help.
+  Describing a plan, sharing numbers, factual questions and expressions of interest get no offer.
+  On a clear yes the bot ends with the shared `[[SCHEDULE_MEETING]]` cue, never states a slot, and keeps answering fully afterwards.
 - **Exactly-side meta layer / reporting:** nothing added in config or code.
   The shared `exactlyKnowledge()` in `src/lib/prompt.ts` is the meta-KB mechanism for every mirror, and the platform build now live on prod already carries Mitch's reporting entry (Meta KB v1.4: schedule, committed services only, no architecture, no retention policy, no meeting offer).
   The committed `comm-fit-rag-migration` source in git predates v1.4; the v1.4 text exists only in the main checkout's uncommitted `src/lib/prompt.ts`.
@@ -224,4 +226,4 @@ Not deployed, not pushed, no origins beyond localhost; no API key is recorded he
   A `vercel --prod` from any committed checkout would silently degrade this tenant: embeddings retrieval at the 0.5 floor (empty context on the grounding probes), the default Sonnet 4.6, no override rules, no reporting entry, no chip-tap handling.
   Commit and review that platform work before the next deploy.
 - **Branch note:** `ao/reunited-v2-bot/root` was fast-forwarded to `comm-fit-rag-migration` (35 commits that are not part of this work) so the tenant could be built against the code prod runs; the Reunited v2 commit sits on top of them.
-- **Other open items:** see the build report — the empty illustrative layer, KB hygiene (preamble chunks; no knit, cut-and-sew or print fact; "Founded: 2011" vs the About page's "20 years"), real origins, the simulated-booking widget and disclosure, the 5.5 model choice vs Mark's same-model eval assumption, and the disclosure wording ("public press" vs "public sources").
+- **Other open items:** see the build report — the empty illustrative layer, KB hygiene (preamble chunks; no knit, cut-and-sew or print fact; "Founded: 2011" vs the About page's "20 years"), real origins, the 5.5 model choice vs Mark's same-model eval assumption, and the disclosure wording ("public press" vs "public sources").
