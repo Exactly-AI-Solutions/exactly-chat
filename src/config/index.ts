@@ -11,6 +11,14 @@
 
 export const env = {
   anthropicApiKey: process.env.ANTHROPIC_API_KEY,
+  // Second Anthropic key, opt-in per client via widget_config.model.apiKey
+  // ("secondary") — e.g. Corgi (2026-10-28), to keep its usage/billing off
+  // the default key. Absent = every other client keeps using the default.
+  anthropicApiKey2: process.env.ANTHROPIC_API_KEY_2,
+  // Bedrock API key (bearer-token auth, not AWS SigV4 — AI SDK's recommended
+  // path). bedrockRegion defaults to us-east-1 at point of use if unset.
+  bedrockApiKey: process.env.BEDROCK_API_KEY,
+  bedrockRegion: process.env.AWS_REGION,
   openaiApiKey: process.env.OPENAI_API_KEY,
   supabaseUrl: process.env.NEXT_PUBLIC_SUPABASE_URL,
   supabasePublishableKey: process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY,
@@ -45,8 +53,13 @@ export type RetrievalMode = "full-kb" | "embeddings";
 
 export const config = {
   chat: {
-    // ADR: Sonnet 4.6, thinking disabled, low effort, streaming.
-    model: "claude-sonnet-4-6",
+    // 2026-10-26: the model/provider moved to a per-client override
+    // (ModelConfig in src/lib/data.ts, parsed from widget_config.model,
+    // resolved via src/lib/model.ts) so one client's test run can switch
+    // providers without moving everyone else's live traffic. The production
+    // default (Bedrock, Sonnet 4.6) now lives there, not here — this `model`
+    // field is unused; thinking/effort are not yet wired into the streamText/
+    // generateText calls in route.ts (pre-existing, not part of this change).
     thinking: "disabled",
     effort: "low",
   },

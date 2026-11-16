@@ -79,7 +79,7 @@ export function corsHeaders(origin: string | null): Record<string, string> {
   const headers: Record<string, string> = {
     "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
     "Access-Control-Allow-Headers": "Authorization, Content-Type, x-debug-retrieval",
-    "Access-Control-Expose-Headers": "x-conversation-id, x-retrieval-debug",
+    "Access-Control-Expose-Headers": "x-conversation-id, x-retrieval-debug, x-thinking-effort, x-demo-offer-count, x-demo-offer-limit-active, x-established-facts-count, x-corrected-facts, x-response-tier, x-response-tier-overrun, x-response-tier-corrected, x-voice-corrected",
     "Access-Control-Max-Age": "86400",
     Vary: "Origin",
   };

@@ -82,7 +82,6 @@ const REUNITED_BANNED_PHRASES: RegExp[] = [
   /\bRCI\b/gi,
   /\bsimulat(?:ed|ion)\b/gi,
   /\bdemo\b/gi,
-  /\bmirror\b/gi,
 ];
 
 function reunitedMinimalRewrite(text: string): string {
@@ -99,7 +98,6 @@ function reunitedMinimalRewrite(text: string): string {
     .replace(/\bsimulation\b/gi, "process")
     .replace(/\bthis demo\b/gi, "this")
     .replace(/\bdemo\b/gi, "")
-    .replace(/\bmirror\b/gi, "")
     .replace(/[ \t]{2,}/g, " ")
     .replace(/[ \t]+([.,!?])/g, "$1")
     .replace(/\n[ \t]+/g, "\n")
