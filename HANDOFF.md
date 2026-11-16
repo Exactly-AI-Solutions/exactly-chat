@@ -219,11 +219,11 @@ Not deployed, not pushed, no origins beyond localhost; no API key is recorded he
   The v1.4 runtime file marks itself as not yet cleared under its own release gate.
 - **State:** configured, key minted, verified live (local dev server on the prod-equivalent working tree, and a spot check against prod).
   Transcripts are in the build report.
-- **TOP OPEN ITEM — platform dependency.**
-  This tenant depends on features that exist in **no committed branch**, including the branch this work is committed on.
-  They live only in the main checkout's uncommitted working tree, which is what prod appears to run today (prod `/api/health` reports Bedrock, and a spot check on prod behaved identically to the local build).
-  The features are: `widget_config.fullKbMode`, `howToAnswerOverride`, `model`, `examplesHeading`, the `chipTapped` request flag and its `[chip tap]` prefix, and Exactly Meta KB v1.4 (including the reporting entry).
-  A `vercel --prod` from any committed checkout would silently degrade this tenant: embeddings retrieval at the 0.5 floor (empty context on the grounding probes), the default Sonnet 4.6, no override rules, no reporting entry, no chip-tap handling.
-  Commit and review that platform work before the next deploy.
+- **Platform dependency (now committed, not yet deployed from git).**
+  This tenant depends on `widget_config.fullKbMode`, `howToAnswerOverride`, `model`, `examplesHeading`, the `chipTapped` request flag and its `[chip tap]` prefix, and Exactly Meta KB v1.4 (including the reporting entry).
+  Until 2026-11-16 these existed only in the main checkout's uncommitted working tree, which matches what prod runs.
+  They are now committed as `9cd6e00` on branch `ao/reunited-v2-bot/platform-runtime` (based on `comm-fit-rag-migration`; typecheck and `next build` pass).
+  Deploy prod from that branch, never from `main` or a bare `comm-fit-rag-migration` checkout, or this tenant silently degrades (embeddings at the 0.5 floor, default model, no override rules, no reporting entry, no chip-tap handling).
+  The Reunited v2 config in this branch is DB-side (`set-config`), so it needs no code deploy; the tenant already works on prod.
 - **Branch note:** `ao/reunited-v2-bot/root` was fast-forwarded to `comm-fit-rag-migration` (35 commits that are not part of this work) so the tenant could be built against the code prod runs; the Reunited v2 commit sits on top of them.
 - **Other open items:** see the build report — the empty illustrative layer, KB hygiene (builder-text preamble in the KB file; no knit, cut-and-sew or print fact; "Founded: 2011" vs the About page's "20 years"), real origins, the 5.5 model choice vs Mark's same-model eval assumption, and the disclosure wording ("public press" vs "public sources").
