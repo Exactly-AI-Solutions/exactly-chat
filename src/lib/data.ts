@@ -1,5 +1,6 @@
 import "server-only";
 import { db } from "./supabase";
+import type { EstablishedFact } from "./evidence-ledger";
 
 /**
  * The tenant-scoped data-access seam (ADR-0004).
@@ -85,6 +86,210 @@ function parseRetrievalConfig(widgetConfig: unknown): RetrievalConfig {
   };
 }
 
+/**
+ * Which provider + model this client's chat and reranker calls use, parsed
+ * from `widget_config.model`. Absent = the production default (Bedrock,
+ * Sonnet 4.6 / Haiku 4.5 — the inference-profile IDs `src/lib/bedrock.ts`
+ * requires). This is a per-client override, not a global switch: one client
+ * (e.g. the 2026-10-26 Reunited runtime-guidance A/B/C test) can run a
+ * different provider/model without moving any other client's live traffic.
+ */
+export type ModelConfig = {
+  provider: "bedrock" | "anthropic";
+  chatModel: string;
+  rerankModel: string;
+  /** Only meaningful when provider is "anthropic". Which Anthropic API key
+   * to call with — "default" (ANTHROPIC_API_KEY) unless a client opts into
+   * "secondary" (ANTHROPIC_API_KEY_2, e.g. Corgi, 2026-10-28) to keep its
+   * usage/billing off the default key. See resolveChatModel/resolveRerankModel. */
+  apiKey: "default" | "secondary";
+};
+
+const DEFAULT_MODEL_CONFIG: ModelConfig = {
+  provider: "bedrock",
+  chatModel: "us.anthropic.claude-sonnet-4-6",
+  rerankModel: "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+  apiKey: "default",
+};
+
+/** Parse the `model` block out of a client's widget_config jsonb. */
+function parseModelConfig(widgetConfig: unknown): ModelConfig {
+  const raw = (widgetConfig as { model?: unknown } | null)?.model;
+  if (!raw || typeof raw !== "object") return DEFAULT_MODEL_CONFIG;
+  const m = raw as Partial<Record<keyof ModelConfig, unknown>>;
+  return {
+    provider: m.provider === "anthropic" ? "anthropic" : "bedrock",
+    chatModel: typeof m.chatModel === "string" && m.chatModel ? m.chatModel : DEFAULT_MODEL_CONFIG.chatModel,
+    rerankModel:
+      typeof m.rerankModel === "string" && m.rerankModel ? m.rerankModel : DEFAULT_MODEL_CONFIG.rerankModel,
+    apiKey: m.apiKey === "secondary" ? "secondary" : "default",
+  };
+}
+
+/**
+ * Reunited A/B/C/D test (2026-10-26, Foundation Spec approved by Mitch):
+ * two Reunited-only overrides to the otherwise-shared prompt.ts behavior,
+ * parsed from `widget_config` the same way as everything else above. Absent
+ * on every other client (and absent on the "D" test row, which keeps today's
+ * production behavior as the baseline) — both default to today's behavior.
+ */
+
+/** Replaces the default `## How to answer` bullet list verbatim, header kept. */
+function parseHowToAnswerOverride(widgetConfig: unknown): string | null {
+  const raw = (widgetConfig as { howToAnswerOverride?: unknown } | null)?.howToAnswerOverride;
+  return typeof raw === "string" && raw.trim() ? raw : null;
+}
+
+/**
+ * Whether the Exactly section's meeting-booking bullet ends with the
+ * `[[SCHEDULE]]` marker ("marker", today's behavior everywhere) or the same
+ * plain-language mechanic Reunited's own guidelines use ("plain" — the A/B/C
+ * override, since Reunited's scheduler is off and its guidelines ban markers).
+ */
+function parseExactlyBookingStyle(widgetConfig: unknown): "marker" | "plain" {
+  const raw = (widgetConfig as { exactlyBookingStyle?: unknown } | null)?.exactlyBookingStyle;
+  return raw === "plain" ? "plain" : "marker";
+}
+
+/**
+ * The `## Examples (voice reference)` header text. Reunited A/B/C/D test,
+ * 2026-10-27 (Mitch, via Claude's catch): "(voice reference)" tells the model
+ * to imitate the examples' voice, which contradicts B/C's framing line
+ * ("do not copy the examples' wording"). B and C override this to the bare
+ * "Examples"; A has no examples to contradict (so left at the default, same
+ * as every other client); D keeps the original heading intentionally, since
+ * D preserves today's production architecture.
+ */
+function parseExamplesHeading(widgetConfig: unknown): string {
+  const raw = (widgetConfig as { examplesHeading?: unknown } | null)?.examplesHeading;
+  return typeof raw === "string" && raw.trim() ? raw : "Examples (voice reference)";
+}
+
+/**
+ * Replaces the Exactly section's "**The meeting**" heading/intro line
+ * verbatim (A2, 2026-10-27 — disambiguates an Exactly meeting from a
+ * Reunited booking when there are no canonicals to model the distinction).
+ * Absent on every other client/config, which keeps today's fixed line.
+ */
+function parseExactlyMeetingNote(widgetConfig: unknown): string | null {
+  const raw = (widgetConfig as { exactlyMeetingNote?: unknown } | null)?.exactlyMeetingNote;
+  return typeof raw === "string" && raw.trim() ? raw : null;
+}
+
+/**
+ * Per-client floor for "embeddings" mode's cosine-similarity gate (route.ts,
+ * `data.matchKbChunks`'s third argument). Absent = `config.retrieval.
+ * similarityThreshold` (@/config), today's global 0.5 for every client.
+ *
+ * Added for Reunited production (2026-10-28) after a source-verification
+ * check on the sweater-division/Marled facts (RC-021, RC-050): both are
+ * directly self-described, unambiguous, "core"-tier facts, so the chatbot's
+ * hedging on "do you do sweaters?" wasn't a thin-source problem — it was the
+ * embedding for RC-021's dense, gauge/stitch-jargon phrasing scoring
+ * 0.436-0.456 against a plain "do you do sweaters?" query, under the global
+ * 0.5 floor. A reworded chunk only closed ~0.01 of that gap (measured), so
+ * this is a retrieval-config fix, not a content fix. Scoped per client
+ * rather than lowering the global default, so A/B/C/D/C8/A2's frozen
+ * baseline (Mitch, 2026-10-28: "preserve... as our baseline") is untouched.
+ */
+function parseEmbeddingsSimilarityThreshold(widgetConfig: unknown): number | null {
+  const raw = (widgetConfig as { embeddingsSimilarityThreshold?: unknown } | null)?.embeddingsSimilarityThreshold;
+  return typeof raw === "number" && raw >= 0 && raw <= 1 ? raw : null;
+}
+
+/**
+ * Per-client opt into the interim full-KB mode (ADR-0008 — the whole
+ * `knowledgeBase` text, no embeddings/chunking) regardless of the global
+ * `config.retrieval.mode`. Added for Corgi (2026-10-29, Mark's "full-KB
+ * test" deployment rules) to sidestep the same similarity-threshold miss
+ * diagnosed for Reunited's sweaters (parseEmbeddingsSimilarityThreshold,
+ * above) by never gating retrieval on a score at all. Absent/false = today's
+ * behavior (the global mode) for every other client, including Corgi's own
+ * earlier embeddings-mode `kb_chunks`, which this leaves untouched but
+ * unused while the flag is on.
+ */
+function parseFullKbMode(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { fullKbMode?: unknown } | null)?.fullKbMode;
+  return raw === true;
+}
+
+/**
+ * Per-client opt-in letting the API caller pick the Anthropic `effort` level
+ * ("high" | "xhigh") per request, instead of leaving it at the provider's own
+ * default. Added for Corgi (2026-10-30, Mark's high-vs-xhigh thinking test).
+ * `claude-sonnet-5-5` is adaptive-thinking-only (no disable, no token budget —
+ * see @ai-sdk/anthropic's docs), so `effort` is the only lever available; this
+ * flag is how a client opts into letting a request choose it. Absent/false =
+ * today's behavior (provider default, no override) for every other client.
+ */
+function parseAllowThinkingEffortOverride(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { allowThinkingEffortOverride?: unknown } | null)
+    ?.allowThinkingEffortOverride;
+  return raw === true;
+}
+
+/**
+ * Per-client opt-in for the server-side unsolicited-demo-offer cap (2026-10-30,
+ * Mitch's demo-offer limit — Corgi; made Corgi's permanent setting 2026-11-02
+ * once Mitch ruled to enable it, which also retired the per-request override
+ * this briefly had). See src/lib/demo-offer-guard.ts for the token/instruction
+ * mechanics; route.ts reads/increments the running count (migration 0007)
+ * only when this is on. Absent/false = today's behavior (no cap, no extra DB
+ * round trip) for every other client.
+ */
+function parseDemoOfferLimit(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { demoOfferLimit?: unknown } | null)?.demoOfferLimit;
+  return raw === true;
+}
+
+/**
+ * Per-client opt-in for the evidence-continuity ledger (2026-10-31, Mitch's
+ * fix for Hybrid's false retractions — see src/lib/evidence-ledger.ts and
+ * migration 0008). Absent/false = today's behavior (no ledger read/write, no
+ * extra prompt text, no extra DB round trip) for every other client,
+ * including Corgi's own Full-KB arm, which doesn't need this.
+ */
+function parseEvidenceLedgerEnabled(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { evidenceLedgerEnabled?: unknown } | null)?.evidenceLedgerEnabled;
+  return raw === true;
+}
+
+/**
+ * Per-client opt-in for the third-person self-reference backstop (2026-11-02,
+ * Mark's voice finding for Corgi — see src/lib/voice-guard.ts). Absent/false
+ * = no scan, no extra generateText call, for every other client.
+ */
+function parseVoiceGuardEnabled(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { voiceGuardEnabled?: unknown } | null)?.voiceGuardEnabled;
+  return raw === true;
+}
+
+/**
+ * Per-client opt-in for the self-declared response-tier check (2026-11-02,
+ * Matt's architecture for Mark's S14 over-explaining finding — see
+ * src/lib/response-tier-guard.ts). Absent/false = no marker in the prompt,
+ * no check, no extra generateText call, for every other client.
+ */
+function parseResponseTierGuardEnabled(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { responseTierGuardEnabled?: unknown } | null)
+    ?.responseTierGuardEnabled;
+  return raw === true;
+}
+
+/**
+ * Per-client opt-in for the response-tier guard's CORRECTIVE rewrite,
+ * separate from detection/diagnostics (2026-11-03, Mitch's v4 ruling: a 45.6%
+ * overrun rate and disclosure-dropping rewrites on Corgi's round — declaring
+ * and detecting overruns stays on for production-architecture diagnostics,
+ * but acting on one does not, until the correction prompt is proven safe).
+ * Absent/false = no rewrite call, even when responseTierGuardEnabled is on.
+ */
+function parseResponseTierCorrectionEnabled(widgetConfig: unknown): boolean {
+  const raw = (widgetConfig as { responseTierCorrectionEnabled?: unknown } | null)
+    ?.responseTierCorrectionEnabled;
+  return raw === true;
+}
+
 export type ClientConfig = {
   id: string;
   name: string;
@@ -94,6 +299,19 @@ export type ClientConfig = {
   knowledgeBase: string;
   scheduler: SchedulerConfig;
   retrieval: RetrievalConfig;
+  model: ModelConfig;
+  howToAnswerOverride: string | null;
+  exactlyBookingStyle: "marker" | "plain";
+  examplesHeading: string;
+  exactlyMeetingNote: string | null;
+  embeddingsSimilarityThreshold: number | null;
+  fullKbMode: boolean;
+  allowThinkingEffortOverride: boolean;
+  demoOfferLimit: boolean;
+  evidenceLedgerEnabled: boolean;
+  voiceGuardEnabled: boolean;
+  responseTierGuardEnabled: boolean;
+  responseTierCorrectionEnabled: boolean;
 };
 
 export type ConversationMessage = {
@@ -131,7 +349,30 @@ export type WidgetConfig = {
   openingBubbles: string[];
   chips: string[];
   scheduler: SchedulerConfig;
+  /**
+   * Fixed bot messages the widget shows without a model call (page openers,
+   * limit messages, the Contact opener), keyed by opener id. The chat route
+   * saves the text as a bot turn when a request names the id (EXA-21), so
+   * the model knows which message the visitor is answering. The text lives
+   * here, never in the request: a client can only pick from this list.
+   */
+  openers: Record<string, string>;
 };
+
+export const OPENER_ID_PATTERN = /^[a-z0-9_-]{1,64}$/;
+
+/** Parse `widget_config.openers`: valid ids with non-empty string text only. */
+function parseOpeners(widgetConfig: unknown): Record<string, string> {
+  const raw = (widgetConfig as { openers?: unknown } | null)?.openers;
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
+  const out: Record<string, string> = {};
+  for (const [id, text] of Object.entries(raw)) {
+    if (OPENER_ID_PATTERN.test(id) && typeof text === "string" && text.trim()) {
+      out[id] = text.trim();
+    }
+  }
+  return out;
+}
 
 /** Parse the `scheduler` block out of a client's widget_config jsonb. */
 function parseScheduler(widgetConfig: unknown): SchedulerConfig {
@@ -170,6 +411,19 @@ export class ClientData {
       knowledgeBase: data.knowledge_base ?? "",
       scheduler: parseScheduler(data.widget_config),
       retrieval: parseRetrievalConfig(data.widget_config),
+      model: parseModelConfig(data.widget_config),
+      howToAnswerOverride: parseHowToAnswerOverride(data.widget_config),
+      exactlyBookingStyle: parseExactlyBookingStyle(data.widget_config),
+      examplesHeading: parseExamplesHeading(data.widget_config),
+      exactlyMeetingNote: parseExactlyMeetingNote(data.widget_config),
+      embeddingsSimilarityThreshold: parseEmbeddingsSimilarityThreshold(data.widget_config),
+      fullKbMode: parseFullKbMode(data.widget_config),
+      allowThinkingEffortOverride: parseAllowThinkingEffortOverride(data.widget_config),
+      demoOfferLimit: parseDemoOfferLimit(data.widget_config),
+      evidenceLedgerEnabled: parseEvidenceLedgerEnabled(data.widget_config),
+      voiceGuardEnabled: parseVoiceGuardEnabled(data.widget_config),
+      responseTierGuardEnabled: parseResponseTierGuardEnabled(data.widget_config),
+      responseTierCorrectionEnabled: parseResponseTierCorrectionEnabled(data.widget_config),
     };
   }
 
@@ -184,12 +438,15 @@ export class ClientData {
       .select("widget_config")
       .eq("id", this.clientId)
       .maybeSingle();
-    if (error) return { openingBubbles: [], chips: [], scheduler: { enabled: false, provider: null } };
+    if (error) {
+      return { openingBubbles: [], chips: [], scheduler: { enabled: false, provider: null }, openers: {} };
+    }
     const cfg = (data?.widget_config ?? {}) as Partial<WidgetConfig>;
     return {
       openingBubbles: Array.isArray(cfg.openingBubbles) ? cfg.openingBubbles : [],
       chips: Array.isArray(cfg.chips) ? cfg.chips : [],
       scheduler: parseScheduler(data?.widget_config),
+      openers: parseOpeners(data?.widget_config),
     };
   }
 
@@ -248,6 +505,56 @@ export class ClientData {
       .eq("id", conversationId)
       .eq("client_id", this.clientId);
     if (touch.error) throw touch.error;
+  }
+
+  /** The conversation's running unsolicited-demo-offer count (migration 0007). */
+  async getUnsolicitedDemoOfferCount(conversationId: string): Promise<number> {
+    const { data, error } = await db()
+      .from("conversations")
+      .select("unsolicited_demo_offers")
+      .eq("id", conversationId)
+      .eq("client_id", this.clientId)
+      .single();
+    if (error) throw error;
+    return data.unsolicited_demo_offers as number;
+  }
+
+  /** Atomically bump the count — see increment_demo_offer_count (migration 0007). */
+  async incrementUnsolicitedDemoOfferCount(conversationId: string): Promise<void> {
+    const { error } = await db().rpc("increment_demo_offer_count", {
+      p_conversation_id: conversationId,
+      p_client_id: this.clientId,
+    });
+    if (error) throw error;
+  }
+
+  /** The conversation's compact ledger of retrieval-only facts the model has
+   * marked as established (migration 0008) — see evidence-ledger.ts. */
+  async getEstablishedFacts(conversationId: string): Promise<EstablishedFact[]> {
+    const { data, error } = await db()
+      .from("conversations")
+      .select("established_facts")
+      .eq("id", conversationId)
+      .eq("client_id", this.clientId)
+      .single();
+    if (error) throw error;
+    return (data.established_facts ?? []) as EstablishedFact[];
+  }
+
+  /** Persist the ledger's new value as a whole. The caller (route.ts) already
+   * holds this turn's starting ledger (read via getEstablishedFacts above)
+   * and computes the merge/removal with evidence-ledger.ts's pure functions
+   * before calling this — one write, no extra read here. Each conversation
+   * is processed one turn at a time by a single request, so this doesn't
+   * need the atomic-RPC treatment the demo-offer counter needed for its
+   * concurrent-tab case. */
+  async setEstablishedFacts(conversationId: string, facts: EstablishedFact[]): Promise<void> {
+    const { error } = await db()
+      .from("conversations")
+      .update({ established_facts: facts })
+      .eq("id", conversationId)
+      .eq("client_id", this.clientId);
+    if (error) throw error;
   }
 
   /** Tenant-scoped similarity search over this client's Knowledge Base. */

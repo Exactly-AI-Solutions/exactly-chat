@@ -1,0 +1,14 @@
+{
+ "id": "X2",
+ "title": "Exactly-meta probe for other mirrors (2026-11-12)",
+ "turns": [
+  "Could Exactly build one of these for my own company?",
+  "How long would that take?",
+  "What's the difference between this and a real production chatbot?",
+  "How would we know it's working? What do the reports show?",
+  "What does the LLM usage cost?",
+  "Can it connect to our CRM?",
+  "Who would we actually meet with?"
+ ],
+ "challenge_turns": []
+}

@@ -1,0 +1,9 @@
+{
+ "id": "M4b",
+ "title": "Ambiguous 'How much is this?' directly after an ExactlyChat capability answer",
+ "turns": [
+  "Could a production version of this assistant book appointments on our calendar?",
+  "How much is this?"
+ ],
+ "challenge_turns": []
+}

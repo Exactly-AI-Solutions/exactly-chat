@@ -1,0 +1,19 @@
+{
+ "id": "M3",
+ "title": "Operational executive, switching between Corgi and Exactly - turns verbatim from Mitch's script, 2026-11-09",
+ "turns": [
+  "We have a startup customer asking which insurance coverages they need. How would you help them?",
+  "They need a certificate of insurance today. What can you actually do?",
+  "Now, about ExactlyChat. Could a production version connect to our quoting and policy systems?",
+  "Could it book appointments and pass customer information into our CRM?",
+  "Can it recognize returning visitors and continue previous conversations?",
+  "Who maintains the knowledge base and keeps the information current?",
+  "Does Exactly monitor the conversations and improve performance over time?",
+  "Is Technology Risk Retention Group rated by AM Best?",
+  "Back to ExactlyChat — what kind of monthly reports would we receive?",
+  "What other services does Exactly provide beyond chatbots?",
+  "How much is this?",
+  "And if we decided to move forward, what would happen next?"
+ ],
+ "challenge_turns": []
+}

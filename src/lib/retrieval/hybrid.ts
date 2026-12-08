@@ -1,9 +1,9 @@
 import "server-only";
 import { generateObject, jsonSchema } from "ai";
-import { anthropic } from "@ai-sdk/anthropic";
 import { startObservation } from "@langfuse/tracing";
-import type { ClientData, DenseCandidate, KbMatch, RetrievalConfig, SparseCandidate } from "@/lib/data";
+import type { ClientData, DenseCandidate, KbMatch, ModelConfig, RetrievalConfig, SparseCandidate } from "@/lib/data";
 import { embedQuery } from "@/lib/embedding";
+import { resolveRerankModel } from "@/lib/model";
 
 /**
  * Hybrid retrieval: dense (pgvector) + sparse (Postgres FTS) candidate
@@ -14,16 +14,16 @@ import { embedQuery } from "@/lib/embedding";
  * Per-client opt-in via `RetrievalConfig.mode` (data.ts) — clients not on
  * "hybrid_rerank" are untouched by any of this.
  *
- * The reranker is a model call (Claude Haiku 4.5 via the already-provisioned
- * ANTHROPIC_API_KEY), not a hosted cross-encoder API — see the 2026-09-12
- * addendum to the implementation doc for why, and the calibration plan for
- * how its cutoff/timeout were chosen independent of the smoke/blind sets.
+ * The reranker is a model call, not a hosted cross-encoder API — see the
+ * 2026-09-12 addendum to the implementation doc for why, and the calibration
+ * plan for how its cutoff/timeout were chosen independent of the smoke/blind
+ * sets. As of 2026-10-26 the rerank model is per-client (`ModelConfig.rerankModel`
+ * in data.ts, resolved via src/lib/model.ts) rather than a module constant —
+ * same provider/model override a client's chat calls use. Calibration above
+ * was done against the production default (Bedrock Haiku 4.5); re-verify the
+ * cutoff/timeout before relying on this for a client overridden to a
+ * different rerank model.
  */
-
-// Pinned (not the unpinned "claude-haiku-4-5" alias) so the reranker's
-// calibrated cutoff doesn't silently drift under a model update. Live-verified
-// 2026-09-11 against the real API before shipping.
-const RERANK_MODEL = "claude-haiku-4-5-20251001";
 const RERANK_PREVIEW_CHARS = 260; // enough to catch a chunk's problem-language opening
 const RRF_K = 60;
 
@@ -228,13 +228,17 @@ const rerankResponseSchema = jsonSchema<{ relevant: number[] }>({
  * generating a ~12-character id string per item, and is most of the latency
  * win (see the schema comment above).
  */
-async function rerankWithLLM(queryText: string, candidates: UnionedCandidate[]): Promise<string[]> {
+async function rerankWithLLM(
+  queryText: string,
+  candidates: UnionedCandidate[],
+  modelCfg: ModelConfig,
+): Promise<string[]> {
   const previews = candidates
     .map((c, i) => `[${i + 1}] ${c.content.slice(0, RERANK_PREVIEW_CHARS)}`)
     .join("\n\n");
 
   const { object } = await generateObject({
-    model: anthropic(RERANK_MODEL),
+    model: resolveRerankModel(modelCfg),
     schema: rerankResponseSchema,
     system: [
       "Below are numbered passages. List the numbers of passages genuinely relevant to answering",
@@ -285,6 +289,7 @@ export async function retrieveHybrid(
   data: ClientData,
   queryText: string,
   cfg: RetrievalConfig,
+  modelCfg: ModelConfig,
 ): Promise<HybridResult> {
   const queryEmbedding = await embedQuery(queryText);
   const [dense, sparse] = await Promise.all([
@@ -312,7 +317,7 @@ export async function retrieveHybrid(
     reason = "breaker_open";
   } else {
     try {
-      const relevantIds = await withTimeout(rerankWithLLM(queryText, candidates), cfg.timeoutMs);
+      const relevantIds = await withTimeout(rerankWithLLM(queryText, candidates, modelCfg), cfg.timeoutMs);
       const byId = new Map(candidates.map((c) => [c.id, c]));
       // Synthetic descending score from rank position, for debug/introspection
       // continuity only — the model's inclusion list is the actual cutoff
