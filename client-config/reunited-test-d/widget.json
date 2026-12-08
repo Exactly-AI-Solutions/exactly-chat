@@ -1,0 +1,19 @@
+{
+  "openingBubbles": [
+    "Reunited Clothing designs and manufactures private label apparel for retailers and brands, and builds collaborations with talent.",
+    "Where do you want to start?"
+  ],
+  "chips": [
+    "Private Label",
+    "Develop My Brand's Line",
+    "A Collaboration",
+    "Talent for a Brand",
+    "Something Else"
+  ],
+  "model": {
+    "provider": "anthropic",
+    "chatModel": "claude-sonnet-5-5",
+    "rerankModel": "claude-haiku-5-5"
+  },
+  "exactlyBookingStyle": "marker"
+}

@@ -1,0 +1,68 @@
+{
+ "_comment": "Reunited role-definition port: local dev server, throwaway tenants named 'Reunited Clothing'.",
+ "endpoint": "http://localhost:3111",
+ "chat_path": "/api/chat",
+ "auth_scheme": "Bearer",
+ "origin": null,
+ "client_id_in": "none",
+ "client_id_env_required": false,
+ "message_field": "message",
+ "conversation_id_field": "conversationId",
+ "conversation_id_header": "x-conversation-id",
+ "timeout_secs": 120,
+ "max_retries": 5,
+ "runs_per_scenario": 3,
+ "thinking": null,
+ "thinking_field": "thinkingEffort",
+ "thinking_in": "body",
+ "arms": [
+  {
+   "id": "RA",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_RA",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "RB",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_RB",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "RV",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_RV",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "RC",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_RC",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "RD",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_RD",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "RE",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_RE",
+   "thinking": null,
+   "extra_body": {}
+  }
+ ]
+}

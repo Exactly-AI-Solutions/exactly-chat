@@ -1,0 +1,100 @@
+{
+ "_comment": "Step 0 ablation (docs/chatbot-spec-and-compiler-design.md, section 3). Same runner and scenarios as the 11-03 v4.1 run; arms A, B, C1, C2 (Step 0) plus D, E1, E2 (second iteration, run with --arms D), one per variant tenant. Env var NAMES only, no keys. The key resolves the tenant, so no client id is sent.",
+ "endpoint": "https://exactly-chat.vercel.app",
+ "chat_path": "/api/chat",
+ "auth_scheme": "Bearer",
+ "origin": null,
+ "client_id_in": "none",
+ "client_id_env_required": false,
+ "message_field": "message",
+ "conversation_id_field": "conversationId",
+ "conversation_id_header": "x-conversation-id",
+ "timeout_secs": 120,
+ "max_retries": 5,
+ "runs_per_scenario": 3,
+ "thinking": "high",
+ "thinking_field": "thinkingEffort",
+ "thinking_in": "body",
+ "arms": [
+  {
+   "id": "A",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_A",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "B",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_B",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "C1",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_C1",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "C2",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_C2",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "D",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_D",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "E1",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E1",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "E2",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E2",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "E3",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E3",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "E4",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E4",
+   "thinking": "high",
+   "extra_body": {}
+  },
+  {
+   "id": "E5",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E5",
+   "thinking": "high",
+   "extra_body": {}
+  }
+ ]
+}

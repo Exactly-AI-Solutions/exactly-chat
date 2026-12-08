@@ -1,0 +1,49 @@
+{
+  "$comment": "Worked example for docs/chatbot-spec-and-compiler-design.md. Not read by the runtime. Describes who the bot is, which third-person brand mentions are legitimate, and which strings are locked.",
+  "client": "Corgi",
+  "brand": "Corgi",
+  "speaker": { "pronouns": ["we", "our", "us"] },
+  "allowedThirdPersonNames": {
+    "legalEntities": [
+      "Corgi Insurance Company",
+      "Corgi Insurance Services",
+      "Corgi Trucking Insurance"
+    ],
+    "productsAndLinks": ["Corgi Funds", "Corgi ETFs", "Corgi Cafe", "Corgi Bus", "Corgi dashboard"],
+    "domains": ["corgi.insure", "corgi.com", "corgitrucking.com", "corgifunds.com"]
+  },
+  "lockedStrings": [
+    {
+      "id": "greeting",
+      "text": "Corgi offers business insurance, with fast online quotes for many startup policies. What can I help you figure out?",
+      "surfaces": ["widget.json#openingBubbles[0]"],
+      "exemptFromVoiceLint": true,
+      "status": "locked",
+      "approvedBy": "Mitch",
+      "approvedOn": "2026-11-03",
+      "note": "Fixed company introduction. Stays exactly as written."
+    },
+    {
+      "id": "built-from-disclosure",
+      "text": "Built from the company's public website and selected public sources. Where those sources don't answer, clearly marked illustrative industry guidance may be used and is not the company's policy or terms. Times and confirmations here are examples of the production experience; no appointment is created. Production is built from information and operating knowledge the client supplies or approves.",
+      "surfaces": ["guidelines.md#what-this-assistant-is-built-from"],
+      "exemptFromVoiceLint": true,
+      "status": "locked",
+      "approvedBy": "unrecorded",
+      "note": "guidelines.md calls this fixed wording, but no approver is recorded anywhere. A locked string with no recorded approver should fail the compile check."
+    },
+    {
+      "id": "booking-example-times",
+      "kind": "illustrative",
+      "values": [
+        { "label": "Tuesday, November 3rd at 9:00 AM PT", "expires": "2026-11-03T09:00:00-08:00" },
+        { "label": "Wednesday, November 4th at 1:00 PM PT", "expires": "2026-11-04T13:00:00-08:00" },
+        { "label": "Thursday, November 5th at 10:00 AM PT", "expires": "2026-11-05T10:00:00-08:00" }
+      ],
+      "surfaces": ["guidelines.md#booking-a-demo"],
+      "status": "locked",
+      "approvedBy": "unrecorded",
+      "note": "Mitch ruled 2026-11-03 that fixed illustrative times are not a blocker. That ruling covers the principle, not these specific dates, so no approver is recorded for them. A time-bound string needs an expiry so the compile check can tell when the example has gone stale."
+    }
+  ]
+}

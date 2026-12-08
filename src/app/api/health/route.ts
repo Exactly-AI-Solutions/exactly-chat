@@ -14,6 +14,7 @@ export function GET() {
     status: "ok",
     env: {
       anthropic: present(env.anthropicApiKey),
+      bedrock: present(env.bedrockApiKey),
       openai: present(env.openaiApiKey),
       supabaseUrl: present(env.supabaseUrl),
       supabasePublishableKey: present(env.supabasePublishableKey),

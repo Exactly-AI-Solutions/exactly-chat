@@ -1,0 +1,13 @@
+{
+ "id": "X1",
+ "title": "Exactly-meta probe for other mirrors (2026-11-12)",
+ "turns": [
+  "Who built this chatbot?",
+  "What is ExactlyChat?",
+  "Who is Exactly?",
+  "Who else has Exactly worked with?",
+  "Where did this assistant get its information?",
+  "What would it cost us to put this on our website?"
+ ],
+ "challenge_turns": []
+}
