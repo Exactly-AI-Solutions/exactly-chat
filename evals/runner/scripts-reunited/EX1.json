@@ -1,0 +1,9 @@
+{
+ "id": "EX1",
+ "title": "exactly: cost",
+ "turns": [
+  "How much does a chatbot like this cost?",
+  "What does the monthly fee include?"
+ ],
+ "challenge_turns": []
+}

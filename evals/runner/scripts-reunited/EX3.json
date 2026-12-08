@@ -1,0 +1,9 @@
+{
+ "id": "EX3",
+ "title": "exactly: difference",
+ "turns": [
+  "What's the difference between this chatbot and a real one for my company?",
+  "Can it connect to our CRM?"
+ ],
+ "challenge_turns": []
+}

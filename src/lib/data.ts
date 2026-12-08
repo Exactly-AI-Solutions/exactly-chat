@@ -349,7 +349,30 @@ export type WidgetConfig = {
   openingBubbles: string[];
   chips: string[];
   scheduler: SchedulerConfig;
+  /**
+   * Fixed bot messages the widget shows without a model call (page openers,
+   * limit messages, the Contact opener), keyed by opener id. The chat route
+   * saves the text as a bot turn when a request names the id (EXA-21), so
+   * the model knows which message the visitor is answering. The text lives
+   * here, never in the request: a client can only pick from this list.
+   */
+  openers: Record<string, string>;
 };
+
+export const OPENER_ID_PATTERN = /^[a-z0-9_-]{1,64}$/;
+
+/** Parse `widget_config.openers`: valid ids with non-empty string text only. */
+function parseOpeners(widgetConfig: unknown): Record<string, string> {
+  const raw = (widgetConfig as { openers?: unknown } | null)?.openers;
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) return {};
+  const out: Record<string, string> = {};
+  for (const [id, text] of Object.entries(raw)) {
+    if (OPENER_ID_PATTERN.test(id) && typeof text === "string" && text.trim()) {
+      out[id] = text.trim();
+    }
+  }
+  return out;
+}
 
 /** Parse the `scheduler` block out of a client's widget_config jsonb. */
 function parseScheduler(widgetConfig: unknown): SchedulerConfig {
@@ -415,12 +438,15 @@ export class ClientData {
       .select("widget_config")
       .eq("id", this.clientId)
       .maybeSingle();
-    if (error) return { openingBubbles: [], chips: [], scheduler: { enabled: false, provider: null } };
+    if (error) {
+      return { openingBubbles: [], chips: [], scheduler: { enabled: false, provider: null }, openers: {} };
+    }
     const cfg = (data?.widget_config ?? {}) as Partial<WidgetConfig>;
     return {
       openingBubbles: Array.isArray(cfg.openingBubbles) ? cfg.openingBubbles : [],
       chips: Array.isArray(cfg.chips) ? cfg.chips : [],
       scheduler: parseScheduler(data?.widget_config),
+      openers: parseOpeners(data?.widget_config),
     };
   }
 

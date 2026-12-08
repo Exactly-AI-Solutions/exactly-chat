@@ -1,7 +1,7 @@
 import { generateText, streamText, type ModelMessage, type SystemModelMessage } from "ai";
 import { config, env } from "@/config";
 import { resolveChatModel } from "@/lib/model";
-import { dataForClient, type KbMatch } from "@/lib/data";
+import { dataForClient, OPENER_ID_PATTERN, type KbMatch } from "@/lib/data";
 import { embedQuery } from "@/lib/embedding";
 import { applyLabelGuard, findBannedPhrases, getOutputGuard } from "@/lib/illustrative-guard";
 import {
@@ -125,6 +125,7 @@ export async function POST(req: Request) {
     message?: string;
     thinkingEffort?: string;
     chipTapped?: boolean;
+    opener?: string;
   };
   try {
     body = await req.json();
@@ -147,6 +148,17 @@ export async function POST(req: Request) {
     return jsonError(400, "chipTapped must be a boolean", origin.origin);
   }
   const chipTapped = body.chipTapped === true;
+
+  // Fixed widget messages (EXA-21, per-client config, no gate): `opener` names
+  // the fixed bot message the visitor is replying to (page opener, limit
+  // message, Contact opener). The widget shows that text without a model call,
+  // so the server never saw it; the id lets us save the client's configured
+  // text as a bot turn ahead of this message. Only an id is accepted, never
+  // text, so a caller can only pick from widget_config.openers.
+  if (body.opener !== undefined && (typeof body.opener !== "string" || !OPENER_ID_PATTERN.test(body.opener))) {
+    return jsonError(400, "opener must be a valid opener id", origin.origin);
+  }
+  const openerId = body.opener;
 
   // Per-client opt-in (2026-10-30, Corgi's high-vs-xhigh thinking test): lets
   // the caller pick the Anthropic `effort` level per request. Ignored
@@ -184,6 +196,22 @@ export async function POST(req: Request) {
 
   // 5. History (server-owned) + grounded context for the new message.
   const history = await data.listMessages(conversationId);
+
+  // Resolve the fixed opener this message answers. An unknown id (widget and
+  // config out of step) is ignored rather than failing the visitor's chat, and
+  // flagged on the response so the mismatch is visible. If the last stored turn
+  // is already this exact text (a retry), it is not saved twice.
+  let openerText: string | null = null;
+  let openerIgnored = false;
+  if (openerId) {
+    const known = (await data.getWidgetConfig()).openers[openerId];
+    if (!known) {
+      openerIgnored = true;
+    } else {
+      const last = history[history.length - 1];
+      if (!(last && last.role === "assistant" && last.content === known)) openerText = known;
+    }
+  }
 
   // Per-client opt-in (2026-10-30, Mitch's demo-offer limit) — see
   // src/lib/demo-offer-guard.ts and parseDemoOfferLimit (data.ts). Used to
@@ -322,10 +350,13 @@ export async function POST(req: Request) {
   const modelFacingMessage = chipTapped ? `${CHIP_TAP_PREFIX}${message}` : message;
   const messages: ModelMessage[] = [
     ...history.map((m): ModelMessage => ({ role: m.role, content: m.content })),
+    ...(openerText ? [{ role: "assistant", content: openerText } as ModelMessage] : []),
     { role: "user", content: modelFacingMessage },
   ];
 
-  // 6. Persist the user message before generating — the server owns the record.
+  // 6. Persist the opener (if any) and the user message before generating — the
+  //    server owns the record, and the opener must precede the reply to it.
+  if (openerText) await data.appendMessage(conversationId, "assistant", openerText);
   await data.appendMessage(conversationId, "user", message);
 
   // Mechanical output guard (label + banned-phrase backstop) for clients whose
@@ -415,6 +446,9 @@ export async function POST(req: Request) {
   };
   if (thinkingEffort) {
     responseHeaders["x-thinking-effort"] = thinkingEffort;
+  }
+  if (openerIgnored) {
+    responseHeaders["x-opener-ignored"] = "true";
   }
   if (hybridResult && env.debugRetrievalToken && debugToken === env.debugRetrievalToken) {
     responseHeaders["x-retrieval-debug"] = JSON.stringify({

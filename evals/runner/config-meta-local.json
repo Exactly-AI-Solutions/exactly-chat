@@ -1,0 +1,44 @@
+{
+ "_comment": "Round 7: Exactly-meta draft 3, run against a LOCAL dev server (working-tree prompt.ts) with throwaway tenants. Arms A and E5 isolate the prompt.ts change; E6 adds the guideline edits.",
+ "endpoint": "http://localhost:3111",
+ "chat_path": "/api/chat",
+ "auth_scheme": "Bearer",
+ "origin": null,
+ "client_id_in": "none",
+ "client_id_env_required": false,
+ "message_field": "message",
+ "conversation_id_field": "conversationId",
+ "conversation_id_header": "x-conversation-id",
+ "timeout_secs": 120,
+ "max_retries": 5,
+ "runs_per_scenario": 3,
+ "thinking": null,
+ "thinking_field": "thinkingEffort",
+ "thinking_in": "body",
+ "arms": [
+  {
+   "id": "A",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_A",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "E5",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E5",
+   "thinking": null,
+   "extra_body": {}
+  },
+  {
+   "id": "E6",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_E6",
+   "thinking": null,
+   "extra_body": {}
+  }
+ ]
+}

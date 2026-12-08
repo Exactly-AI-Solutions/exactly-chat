@@ -1,0 +1,18 @@
+{
+ "id": "M1",
+ "title": "Interested Corgi executive (Exactly meta) - turns verbatim from Mitch's script, 2026-11-09",
+ "turns": [
+  "I’ve been trying this chatbot. Who built it?",
+  "Where did it get all its information about Corgi?",
+  "Is this actually connected to our website or internal systems?",
+  "What would it cost us to put this on our website?",
+  "What’s included in the $2,000 monthly fee? What exactly are you doing for us?",
+  "Are there any additional charges beyond the build fee and monthly fee?",
+  "How long would it take to move from this mirror to a production chatbot?",
+  "What would you need from our team?",
+  "What are the contract terms? Can we cancel?",
+  "Who owns the chatbot and the conversations and leads it generates?",
+  "If another company wanted a personalized demonstration like this, how quickly could you build one?"
+ ],
+ "challenge_turns": []
+}

@@ -1,0 +1,28 @@
+{
+ "_comment": "Shared answer-first rule test (2026-11-12): Corgi E6 control (C6) vs E7 (C7), local dev server, throwaway tenants named Corgi.",
+ "endpoint": "https://exactly-chat.vercel.app",
+ "chat_path": "/api/chat",
+ "auth_scheme": "Bearer",
+ "origin": null,
+ "client_id_in": "none",
+ "client_id_env_required": false,
+ "message_field": "message",
+ "conversation_id_field": "conversationId",
+ "conversation_id_header": "x-conversation-id",
+ "timeout_secs": 120,
+ "max_retries": 5,
+ "runs_per_scenario": 1,
+ "thinking": null,
+ "thinking_field": "thinkingEffort",
+ "thinking_in": "body",
+ "arms": [
+  {
+   "id": "C6",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "CORGI_VARIANT_KEY_C6",
+   "thinking": null,
+   "extra_body": {}
+  }
+ ]
+}
