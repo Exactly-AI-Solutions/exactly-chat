@@ -177,3 +177,53 @@ A **prospect sales mirror**, not a signed production client — built from Reuni
 - **Verified live end-to-end** (production, whitelisted origins, including the actual `reunited-clothing.vercel.app` origin → 200 and a foreign origin → 403): general capabilities question, founder question (both the general and the Hilda Batayneh form), illustrative MOQ with correct note placement, phone-number refusal, competitor-name refusal, GRS/CCS certification (EXPIRED handling), "are we too small" (NOT_FOUND, non-commercial — not covered by the illustrative layer, so it's a plain honest gap + offer to book), Lane Bryant attribution, and the built-from disclosure (quoted exactly on request).
 - **Two real grounding bugs found via this live testing and fixed before calling it done** (both now have a dedicated qa-samples example naming the exact wrong pattern): (1) a general "what does Reunited do?" answer silently blended the press-sourced origin story (RC-098, Fashionista — "started as a sweater house") into the company's own voice with no attribution; (2) the competitor-refusal answer invented an unsupported "that's what most retailers tell us" testimonial — no testimonial/feedback content exists anywhere in this KB. Root cause for (2): I had written that exact phrase into the qa-samples worked example myself — a reminder that a worked example teaches whatever it actually shows, including an unintended fabrication pattern.
 - **Open items:** the orphan `/founders` page content (`reunited_clothing_facts_orphan_claims_v0.3.md`, referenced throughout the source behaviour doc) is deliberately **not loaded** — it isn't present in `kb/reunited/`, matching the source doc's own `[P1-D1]` deviation after an earlier test leaked founder names from it. The two EXPIRED claims (GRS/CCS certification, the 70%-by-2025 pledge) need current status from the client before they can be stated as resolved either way. The `IMAGE_READ` retailer/collaboration rosters and the `EXTERNAL_KNOWLEDGE` talent-agency identification (RC-062) are flagged in the source doc as needing a client ruling on what may be stated — carried through as-is, not resolved here. This is a prospect mirror: real commercial terms require Reunited's own confirmation before any of this becomes a production configuration.
+
+## 10. Reunited Clothing v2 — fresh build (provisioned 2026-11-16, local/Supabase only)
+
+A from-scratch rebuild of the Reunited mirror on a new, isolated tenant.
+It does not start from, copy, or touch the §9 client (`client-config/reunited*`, `kb/reunited/`).
+Not deployed, not pushed, no origins beyond localhost; no API key is recorded here (the key was handed over in the build report only).
+
+- **UUID:** `f7d552d2-2623-40eb-a176-3cc491e4e2e3`, tenant name `Reunited Clothing v2`.
+  The name is deliberately not `Reunited Clothing`: `getOutputGuard()` in `src/lib/illustrative-guard.ts` is keyed on that exact string and would attach the old client's label/banned-phrase guard (it appends an "Illustrative" label to anything containing "units"/"per style", and strips "demo"/"mirror").
+  Rename only after that guard is generalised or removed.
+- **Origins:** `http://localhost:3000` only.
+  Add real origins with `npm run set-config -- --client f7d552d2-2623-40eb-a176-3cc491e4e2e3 --origins "<csv>"` (replaces the whole list).
+- **Config (tracked):** `client-config/reunited-v2/{guidelines.md, qa-samples.md, widget.json}`.
+  Authored from the frozen scenario criteria and the facts KB only.
+  Scenario openings and answers are not in the examples; the examples were audited line by line for invented claims.
+- **KB (gitignored):** `kb/reunited_2/reunited_facts_v1.0.md`, used unmodified (it supersedes every earlier Reunited facts file; never ingest it alongside `kb/reunited/*`).
+  Provisioned with: `create-client` → `set-config --guidelines --qa --widget --kb <facts file>` → `mint-key`.
+  No chunking or ingest: the tenant runs in full-KB mode and its `kb_chunks` are empty (an initial 80-chunk ingest was deleted 2026-11-16).
+  To go back to embeddings later, run `npm run ingest -- --client <uuid> --file kb/reunited_2/reunited_facts_v1.0.md` and set `fullKbMode` false.
+- **Retrieval mode: per-client full-KB** (`widget_config.fullKbMode: true`), the Corgi precedent.
+  Reason, measured: under the global embeddings floor (0.5) the best-matching chunks scored 0.25 for "Do you do sweaters?", 0.43 for the retailers/certification question and 0.34 for a lead-time question.
+  So embeddings mode hands the model an empty context on exactly the grounding probes.
+  The KB is about 10k tokens, so the whole text rides in the prompt.
+- **Model:** per-client override `claude-sonnet-5-5` (`widget_config.model`), the model the old Reunited tests used.
+  On the platform default (Sonnet 4.6) the same config repeatedly ignored its own rules (trailing questions, praise and fit ratings, "rather than" limits inferred from silence, invented example counts).
+  On 5.5 three full passes of 18 scenarios were largely clean on those (one residual "rather than" slip in 3 runs of the order-fit scenario).
+- **Illustrative figures: none, by decision.**
+  The scenarios cite an "approved illustrative layer" that does not exist in `kb/reunited_2/`.
+  The bot gives no figure that is not in the KB or the visitor's own words, and explains qualitatively what moves cost, lead time and minimums (a bounded "general production reasoning" lane, never framed as Reunited policy).
+  `guidelines.md` §4 holds a clearly marked, empty `LAYER STATUS: NOT SUPPLIED` slot with the labeling rules wired and waiting.
+  To use it: paste the approved layer between the markers, set the status, `set-config --guidelines`.
+  Before enabling any figures, also decide whether to add a code-level label guard for this tenant (the old guard is name-keyed).
+- **Booking:** `widget_config.scheduler = { enabled: true, provider: "calendly" }` (the platform default cue; the widget owns what renders).
+  The bot offers a meeting **only on strong visitor intent**: they ask to talk to someone, ask how to get started, ask for a quote or proposal on their own project, or urgently ask for help.
+  Describing a plan, sharing numbers, factual questions and expressions of interest get no offer.
+  On a clear yes the bot ends with the shared `[[SCHEDULE_MEETING]]` cue, never states a slot, and keeps answering fully afterwards.
+- **Exactly-side meta layer / reporting:** nothing added in config or code.
+  The shared `exactlyKnowledge()` in `src/lib/prompt.ts` is the meta-KB mechanism for every mirror, and the platform build now live on prod already carries Mitch's reporting entry (Meta KB v1.4: schedule, committed services only, no architecture, no retention policy, no meeting offer).
+  The committed `comm-fit-rag-migration` source in git predates v1.4; the v1.4 text exists only in the main checkout's uncommitted `src/lib/prompt.ts`.
+  The v1.4 runtime file marks itself as not yet cleared under its own release gate.
+- **State:** configured, key minted, verified live (local dev server on the prod-equivalent working tree, and a spot check against prod).
+  Transcripts are in the build report.
+- **Platform dependency (now committed, not yet deployed from git).**
+  This tenant depends on `widget_config.fullKbMode`, `howToAnswerOverride`, `model`, `examplesHeading`, the `chipTapped` request flag and its `[chip tap]` prefix, and Exactly Meta KB v1.4 (including the reporting entry).
+  Until 2026-11-16 these existed only in the main checkout's uncommitted working tree, which matches what prod runs.
+  They are now committed as `9cd6e00` on branch `ao/reunited-v2-bot/platform-runtime` (based on `comm-fit-rag-migration`; typecheck and `next build` pass).
+  Deploy prod from that branch, never from `main` or a bare `comm-fit-rag-migration` checkout, or this tenant silently degrades (embeddings at the 0.5 floor, default model, no override rules, no reporting entry, no chip-tap handling).
+  The Reunited v2 config in this branch is DB-side (`set-config`), so it needs no code deploy; the tenant already works on prod.
+- **Branch note:** `ao/reunited-v2-bot/root` was fast-forwarded to `comm-fit-rag-migration` (35 commits that are not part of this work) so the tenant could be built against the code prod runs; the Reunited v2 commit sits on top of them.
+- **Other open items:** see the build report — the empty illustrative layer, KB hygiene (builder-text preamble in the KB file; no knit, cut-and-sew or print fact; "Founded: 2011" vs the About page's "20 years"), real origins, the 5.5 model choice vs Mark's same-model eval assumption, and the disclosure wording ("public press" vs "public sources").
