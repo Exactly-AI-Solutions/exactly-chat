@@ -1,5 +1,6 @@
 import type { KbMatch, SchedulerConfig } from "./data";
 import { schedulerInstruction, SCHEDULE_TOKEN } from "./scheduler";
+import { fillBookingSlots } from "./booking-slots";
 
 /**
  * The global prompt scaffold (ADR-0006 — lives in code, not Langfuse). Wraps the
@@ -311,7 +312,7 @@ export function buildSystemPromptParts({
     exactlyKnowledge(clientName, exactlyBookingStyle, exactlyMeetingNote),
     ``,
     `## Guidelines`,
-    guidelines.trim() || "(none provided)",
+    fillBookingSlots(guidelines, todayIso).trim() || "(none provided)",
     ``,
     `## ${examplesHeading ?? "Examples (voice reference)"}`,
     qaSamples.trim() || "(none provided)",
