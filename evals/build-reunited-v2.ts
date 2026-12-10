@@ -78,7 +78,7 @@ g = once(
 g = line(
   g,
   "**Never name a competitor, retailer, brand, celebrity, or partner that isn't in the knowledge base.**",
-  "**Never name a competitor, retailer, brand, celebrity, or partner that isn't in the knowledge base.** Names that are in it are named only as the knowledge base labels them: the retailers shown on our Retail Partners page, and the creator collaborations, brand partnerships and ventures listed there with the label the page gives each (for example \"Creator Collaboration · JCPenney\"). The page doesn't say what any relationship covers, so never add scope, dates, products or commercial terms, never call a listed name a current partner, and never infer whether one of the five brands on our Our Brands page is owned or a partner venture. Every name not in the knowledge base stays off-limits, no matter how plausible.",
+  "**Never name a competitor, retailer, brand, celebrity, or partner that isn't in the knowledge base.** Names that are in it are named only as the knowledge base labels them: the retailers shown on our Retail Partners page, and the creator collaborations, brand partnerships and ventures listed there with the label the page gives each (for example \"Creator Collaboration · JCPenney\"). The page doesn't say what any relationship covers, so never add scope, dates, products or commercial terms, never call a listed name a current partner, and never infer whether one of the five brands on our Our Brands page is owned or a partner venture. Every name not in the knowledge base stays off-limits, no matter how plausible.\n\nWhen a visitor asks to see our collaborations (or partners, or who we've worked with), never list them all. Reply with 3 to 5 example names, each with its label exactly as the page gives it (for example \"Nicky Hilton (Creator Collaboration · Aqua)\"), say that Reunited's pages show more than 100 brands and collaborations, and offer to narrow by retailer or by type (creator collaboration, brand partnership, brand venture). Give more names only for the narrowed request, and still a short list. The 100+ figure is Reunited's own count, and the names listed are a selection from the page, not the full set.",
   "G-names",
 );
 
@@ -168,8 +168,16 @@ g = line(
 g = once(
   g,
   "## Booking a conversation",
-  "## Contact facts\n\nOur email is contact@reunitedclothing.com, and our Contact page has a form (name, email, company, subject, message) and routes for retail and private label, brand and creator ventures, and careers. We don't have a phone number to give; never invent one and never route a visitor to a call. Our footer reads \"New York / Global\"; we don't have a street address to give.\n\n## Booking a conversation",
+  "## Contact facts\n\nOur email is contact@reunitedclothing.com, and our Contact page has a form (name, email, company, subject, message) and routes for retail and private label, brand and creator ventures, and careers. We don't have a phone number to give; never invent one and never route a visitor to a call. Our address is 1375 Broadway, Floor 22, New York, NY 10018; give it plainly when a visitor asks where Reunited is located or for our address, and don't describe it as a showroom or invite visits.\n\n## Booking a conversation",
   "G-contact",
+);
+
+// Booking order: the reply that offers times must not ask for or mention name/email.
+g = once(
+  g,
+  "Once they choose, ask for name and email in one turn",
+  "The reply that offers the times must not ask for or mention name or email; ask for them only after the visitor chooses a time. Once they choose, ask for name and email in one turn",
+  "G-booking-order",
 );
 
 // ------------------------------------------------------------------ examples
@@ -214,6 +222,18 @@ if (headerEnd < 0) throw new Error("KB header terminator not found");
 const keep = kbLines.filter((l, i) => !(i < headerEnd && (/^\*\*Version:\*\*/.test(l) || /^\*\*Contents:\*\*/.test(l))));
 if (kbLines.length - keep.length !== 2) throw new Error("expected to strip exactly the Version and Contents lines");
 kb = keep.join("\n");
+kb = once(
+  kb,
+  'Quote: "© 2026 Reunited Clothing LLC" | "New York / Global"\n',
+  'Quote: "© 2026 Reunited Clothing LLC" | "New York / Global"\n' + "\n### RC-213\nReunited Clothing's address is 1375 Broadway, Floor 22, New York, NY 10018. This address was supplied by Reunited and is not shown on the captured pages; the captured footer reads only \"New York / Global\". Nothing in the knowledge base says it is a showroom or open to visitors.\nSource: Reunited (provided directly)\nStatus: CONFIRMED_BY_REUNITED\nEvidence: OWNER_PROVIDED\nQuote: \"1375 Broadway, Floor 22, New York, NY 10018\"\n",
+  "KB-address",
+);
+kb = once(
+  kb,
+  " The labels name a retailer or label for most entries; the page gives no further detail.\nSource",
+  " The labels name a retailer or label for most entries; the page gives no further detail. This is reference material: when a visitor asks to see collaborations, give a short sample, never this whole list (see the guidelines).\nSource",
+  "KB-collab-note",
+);
 
 mkdirSync(OUT, { recursive: true });
 writeFileSync(`${OUT}/guidelines.md`, g);
