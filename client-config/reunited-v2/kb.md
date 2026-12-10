@@ -31,6 +31,13 @@ Status: CAPTURE_OBSERVED
 Evidence: PAGE_TEXT
 Quote: "© 2026 Reunited Clothing LLC" | "New York / Global"
 
+### RC-213
+Reunited Clothing's address is 1375 Broadway, Floor 22, New York, NY 10018. This address was supplied by Reunited and is not shown on the captured pages; the captured footer reads only "New York / Global". Nothing in the knowledge base says it is a showroom or open to visitors.
+Source: Reunited (provided directly)
+Status: CONFIRMED_BY_REUNITED
+Evidence: OWNER_PROVIDED
+Quote: "1375 Broadway, Floor 22, New York, NY 10018"
+
 ### RC-204
 Reunited Clothing says: "Reunited is a New York–based fashion platform that builds brands, creates products, and connects ideas to market."
 Source: https://reunitedclothing.com/about
@@ -277,7 +284,7 @@ Evidence: PAGE_TEXT
 Quote: "More than 100 brands and collaborations—from brand ventures and creator partnerships to retail programs and special projects—developed through Reunited's connected creative and operating platform."
 
 ### RC-243
-The "Selected partnerships" section of the Retail Partners page lists these creator collaborations, exactly as labelled on the page: Nicky Hilton (Creator Collaboration · Aqua); Molly Rogers x On 34th (Creator Collaboration - Macys); Alix Friedberg (Creator Collaboration · On 34th); Joaquina (Creator Collaboration · JCPenney); Ava Phillippe (Creator Collaboration · Aqua); Ally Brooke (Creator Collaboration · Bold Elements); LaDarius Campbell (Creator Collaboration · Stylus); Jason Bolden (Creator Collaboration); Walker Hayes (Creator Collaboration · JCPenney); Johnny Wujek (Creator Collaboration · JCPenney); Sophia Richie (Creator Collaboration · Bar III); Nicole Williams (Creator Collaboration · Bar III); Jeannie Mai (Creator Collaboration · INC); Nia Lynn (Creator Collaboration · Sports Illustrated); The Culpos (Creator Collaboration · INC); Becca Tilley (Creator Collaboration · Bar III); Denise Bidot (Creator Collaboration · Sonoma); LadyGang (Creator Collaboration · Express); Rocky Barnes (Creator Collaboration · Express); Sophia Viegara (Creator Collaboration · Sonoma); Cara Santana (Creator Collaboration · Apt 9); Martha Stewart (Creator Collaboration · TJ Maxx); Olivia Culpo (Creator Collaboration · Marled); Lane Bryant (Creator Collaboration · Beauticurve). The labels name a retailer or label for most entries; the page gives no further detail.
+The "Selected partnerships" section of the Retail Partners page lists these creator collaborations, exactly as labelled on the page: Nicky Hilton (Creator Collaboration · Aqua); Molly Rogers x On 34th (Creator Collaboration - Macys); Alix Friedberg (Creator Collaboration · On 34th); Joaquina (Creator Collaboration · JCPenney); Ava Phillippe (Creator Collaboration · Aqua); Ally Brooke (Creator Collaboration · Bold Elements); LaDarius Campbell (Creator Collaboration · Stylus); Jason Bolden (Creator Collaboration); Walker Hayes (Creator Collaboration · JCPenney); Johnny Wujek (Creator Collaboration · JCPenney); Sophia Richie (Creator Collaboration · Bar III); Nicole Williams (Creator Collaboration · Bar III); Jeannie Mai (Creator Collaboration · INC); Nia Lynn (Creator Collaboration · Sports Illustrated); The Culpos (Creator Collaboration · INC); Becca Tilley (Creator Collaboration · Bar III); Denise Bidot (Creator Collaboration · Sonoma); LadyGang (Creator Collaboration · Express); Rocky Barnes (Creator Collaboration · Express); Sophia Viegara (Creator Collaboration · Sonoma); Cara Santana (Creator Collaboration · Apt 9); Martha Stewart (Creator Collaboration · TJ Maxx); Olivia Culpo (Creator Collaboration · Marled); Lane Bryant (Creator Collaboration · Beauticurve). The labels name a retailer or label for most entries; the page gives no further detail. This is reference material: when a visitor asks to see collaborations, give a short sample, never this whole list (see the guidelines).
 Source: https://reunitedclothing.com/retail-partners
 Status: CAPTURE_OBSERVED
 Evidence: PAGE_TEXT
