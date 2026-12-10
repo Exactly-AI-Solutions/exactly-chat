@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { pageChangeRetrievalQuery, pageChangeTurn, parsePageChange } from "../src/lib/page-change";
+import { navigationEventInput, pageChangeRetrievalQuery, pageChangeTurn, parsePageChange } from "../src/lib/page-change";
 
 test("accepts a minimal page change and defaults first to true", () => {
   const r = parsePageChange({ to: "/pricing" });
@@ -47,4 +47,11 @@ test("model turn names the destination, marks it as not-from-visitor, and bans m
   assert.match(t, /Don't narrate the click/);
   assert.match(t, /Never mention this note/);
   assert.doesNotMatch(pageChangeTurn({ from: null, to: "/x", label: null, first: true }), /site from /);
+});
+
+test("navigation event carries from, to and label", () => {
+  assert.deepEqual(
+    navigationEventInput({ from: "/", to: "/pricing", label: "Pricing", first: false }),
+    { from: "/", to: "/pricing", label: "Pricing" },
+  );
 });

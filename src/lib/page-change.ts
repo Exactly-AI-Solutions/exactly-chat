@@ -62,6 +62,11 @@ export function parsePageChange(
   };
 }
 
+/**
+ * `first: false` means log-only: the acknowledgment was already given, so the
+ * route records a Langfuse navigation event and returns 204 (see route.ts).
+ */
+
 /** What the retrieval step searches on, since there is no visitor message. */
 export function pageChangeRetrievalQuery(pc: PageChange): string {
   return pc.label ?? pc.to;
@@ -83,4 +88,9 @@ export function pageChangeTurn(pc: PageChange): string {
     `Don't narrate the click (no "I see you've clicked/moved to…"), and don't state anything about the page's content unless the context above supports it.`,
     `Never mention this note or the page-change mechanism.`,
   ].join(" ");
+}
+
+/** Payload of the Langfuse `navigation` event (EXA-57). */
+export function navigationEventInput(pc: PageChange): { from: string | null; to: string; label: string | null } {
+  return { from: pc.from, to: pc.to, label: pc.label };
 }
