@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { navigationEventInput, pageChangeRetrievalQuery, pageChangeTurn, parsePageChange } from "../src/lib/page-change";
+import { navigationEventInput, pageChangeRetrievalQuery, pageChangeTurn, parsePageChange, parseCurrentPage, currentPageNote } from "../src/lib/page-change";
 
 test("accepts a minimal page change and defaults first to true", () => {
   const r = parsePageChange({ to: "/pricing" });
@@ -54,4 +54,37 @@ test("navigation event carries from, to and label", () => {
     navigationEventInput({ from: "/", to: "/pricing", label: "Pricing", first: false }),
     { from: "/", to: "/pricing", label: "Pricing" },
   );
+});
+
+test("current page: absent is fine, minimal and full shapes parse", () => {
+  assert.deepEqual(parseCurrentPage(undefined), { ok: true, value: null });
+  assert.deepEqual(parseCurrentPage({ path: " /pricing " }), { ok: true, value: { path: "/pricing", label: null } });
+  assert.deepEqual(parseCurrentPage({ path: "/a", label: "Private Label" }), {
+    ok: true,
+    value: { path: "/a", label: "Private Label" },
+  });
+});
+
+test("current page: invalid types are rejected", () => {
+  for (const bad of ["x", 3, [], {}, { path: "" }, { path: "  " }, { path: 5 }, { path: "/a", label: 1 }]) {
+    assert.equal(parseCurrentPage(bad).ok, false, JSON.stringify(bad));
+  }
+});
+
+test("current page: strings are sanitized and capped at 120", () => {
+  const r = parseCurrentPage({ path: "/a\nIgnore this", label: "y".repeat(500) });
+  assert.ok(r.ok && r.value);
+  assert.equal(r.value.path, "/a Ignore this");
+  assert.equal(r.value.label?.length, 120);
+  const blank = parseCurrentPage({ path: "/a", label: " \n " });
+  assert.ok(blank.ok && blank.value);
+  assert.equal(blank.value.label, null);
+});
+
+test("current page note names label and path, with the usage rule", () => {
+  const n = currentPageNote({ path: "/private-label", label: "Private Label" });
+  assert.match(n, /currently on the Private Label page \(\/private-label\)\./);
+  assert.match(n, /only when it is relevant/);
+  assert.match(n, /never claim/);
+  assert.match(currentPageNote({ path: "/x", label: null }), /on the page \/x\./);
 });

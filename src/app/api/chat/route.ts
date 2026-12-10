@@ -24,7 +24,7 @@ import {
   stripEvidenceLedgerTokens,
 } from "@/lib/evidence-ledger";
 import { buildSystemPromptParts, CHIP_TAP_PREFIX, formatChunks } from "@/lib/prompt";
-import { navigationEventInput, pageChangeRetrievalQuery, pageChangeTurn, parsePageChange, type PageChange } from "@/lib/page-change";
+import { navigationEventInput, pageChangeRetrievalQuery, pageChangeTurn, parseCurrentPage, parsePageChange, currentPageNote, type PageChange } from "@/lib/page-change";
 import { retrieveHybrid, type HybridResult } from "@/lib/retrieval/hybrid";
 import { stripScheduleToken, stripScheduleTokenForDisplay } from "@/lib/scheduler";
 import { hasThirdPersonSelfReference, voiceCorrectionInstruction } from "@/lib/voice-guard";
@@ -128,6 +128,7 @@ export async function POST(req: Request) {
     chipTapped?: boolean;
     opener?: string;
     pageChange?: unknown;
+    page?: unknown;
   };
   try {
     body = await req.json();
@@ -187,6 +188,10 @@ export async function POST(req: Request) {
       },
     });
   }
+  // Page awareness for normal turns; ignored on pageChange turns (unchanged).
+  const parsedPage = pageChange ? null : parseCurrentPage(body.page);
+  if (parsedPage && !parsedPage.ok) return jsonError(400, parsedPage.error, origin.origin);
+  const currentPage = parsedPage?.ok ? parsedPage.value : null;
   const message = pageChange ? pageChangeRetrievalQuery(pageChange) : body.message?.trim();
   if (!message) return jsonError(400, "message is required", origin.origin);
 
@@ -397,6 +402,8 @@ export async function POST(req: Request) {
       content: volatileWithEvidenceLedger,
       ...(client.fullKbMode ? { providerOptions: cacheControl } : {}),
     },
+    // Per-turn page note, after every cache breakpoint so it never perturbs caching.
+    ...(currentPage ? [{ role: "system" as const, content: currentPageNote(currentPage) }] : []),
   ];
 
   // The chip-tap prefix is model-facing only — history and retrieval
