@@ -24,6 +24,7 @@ import {
   stripEvidenceLedgerTokens,
 } from "@/lib/evidence-ledger";
 import { buildSystemPromptParts, CHIP_TAP_PREFIX, formatChunks } from "@/lib/prompt";
+import { pageChangeRetrievalQuery, pageChangeTurn, parsePageChange, type PageChange } from "@/lib/page-change";
 import { retrieveHybrid, type HybridResult } from "@/lib/retrieval/hybrid";
 import { stripScheduleToken, stripScheduleTokenForDisplay } from "@/lib/scheduler";
 import { hasThirdPersonSelfReference, voiceCorrectionInstruction } from "@/lib/voice-guard";
@@ -126,13 +127,26 @@ export async function POST(req: Request) {
     thinkingEffort?: string;
     chipTapped?: boolean;
     opener?: string;
+    pageChange?: unknown;
   };
   try {
     body = await req.json();
   } catch {
     return jsonError(400, "Invalid JSON body", origin.origin);
   }
-  const message = body.message?.trim();
+  // Page-change turn (EXA-56): `pageChange` replaces `message` — there is no
+  // visitor utterance, the model writes a one-time acknowledgment. See
+  // src/lib/page-change.ts and docs/integration/reunited-chat-api.md.
+  let pageChange: PageChange | null = null;
+  if (body.pageChange !== undefined) {
+    if (body.message !== undefined || body.chipTapped !== undefined || body.opener !== undefined) {
+      return jsonError(400, "pageChange cannot be combined with message, chipTapped or opener", origin.origin);
+    }
+    const parsed = parsePageChange(body.pageChange);
+    if (!parsed.ok) return jsonError(400, parsed.error, origin.origin);
+    pageChange = parsed.value;
+  }
+  const message = pageChange ? pageChangeRetrievalQuery(pageChange) : body.message?.trim();
   if (!message) return jsonError(400, "message is required", origin.origin);
 
   // Cross-client, no per-client gate (2026-10-31, Mitch's "bare chip" fix):
@@ -347,7 +361,11 @@ export async function POST(req: Request) {
   // The chip-tap prefix is model-facing only — history and retrieval
   // (embedQuery/matchKbChunks above, appendMessage below) all use the raw
   // `message`, never this. See chipTapDoctrine (prompt.ts).
-  const modelFacingMessage = chipTapped ? `${CHIP_TAP_PREFIX}${message}` : message;
+  const modelFacingMessage = pageChange
+    ? pageChangeTurn(pageChange)
+    : chipTapped
+      ? `${CHIP_TAP_PREFIX}${message}`
+      : message;
   const messages: ModelMessage[] = [
     ...history.map((m): ModelMessage => ({ role: m.role, content: m.content })),
     ...(openerText ? [{ role: "assistant", content: openerText } as ModelMessage] : []),
@@ -357,7 +375,9 @@ export async function POST(req: Request) {
   // 6. Persist the opener (if any) and the user message before generating — the
   //    server owns the record, and the opener must precede the reply to it.
   if (openerText) await data.appendMessage(conversationId, "assistant", openerText);
-  await data.appendMessage(conversationId, "user", message);
+  // A page-change turn has no visitor message: only the acknowledgment (the
+  // assistant turn, saved below) enters history.
+  if (!pageChange) await data.appendMessage(conversationId, "user", message);
 
   // Mechanical output guard (label + banned-phrase backstop) for clients whose
   // Guidelines require it — see src/lib/illustrative-guard.ts. Reunited only,
@@ -386,7 +406,8 @@ export async function POST(req: Request) {
   // Wrapping the streamText call is enough: the AI SDK opens its root span
   // synchronously here, so it inherits these before streaming continues.
   const tracingAttributes = {
-    traceName: "chat",
+    // A page-change turn is its own event type, never a visitor question.
+    traceName: pageChange ? "page-change" : "chat",
     // One conversation = one Langfuse session, so every turn aggregates
     // together for per-session analysis (the ask).
     sessionId: conversationId,
@@ -395,8 +416,12 @@ export async function POST(req: Request) {
     // cost/usage/session dashboards per client. (If per-end-user identity is
     // added later, userId shifts to the end user; client stays in metadata/tags.)
     userId: clientId,
-    tags: [`client:${client.name}`],
-    metadata: { clientId, clientName: client.name },
+    tags: [`client:${client.name}`, ...(pageChange ? ["type:page-change"] : [])],
+    metadata: {
+      clientId,
+      clientName: client.name,
+      ...(pageChange ? { eventType: "page_change", pageFrom: pageChange.from ?? "", pageTo: pageChange.to } : {}),
+    },
   };
 
   // Call-level, not per-message — independent of the cacheControl set on the
@@ -414,7 +439,7 @@ export async function POST(req: Request) {
       ...(thinkingProviderOptions ? { providerOptions: thinkingProviderOptions } : {}),
       telemetry: {
         isEnabled: true,
-        functionId: "chat",
+        functionId: pageChange ? "page-change" : "chat",
       },
       // Clients needing full-text handling persist after that runs (below),
       // not here — `text` at this point hasn't been checked yet.
@@ -446,6 +471,9 @@ export async function POST(req: Request) {
   };
   if (thinkingEffort) {
     responseHeaders["x-thinking-effort"] = thinkingEffort;
+  }
+  if (pageChange) {
+    responseHeaders["x-turn-type"] = "page-change";
   }
   if (openerIgnored) {
     responseHeaders["x-opener-ignored"] = "true";

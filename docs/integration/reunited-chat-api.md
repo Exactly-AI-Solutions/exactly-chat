@@ -101,6 +101,18 @@ Request body:
   { "message": "yes", "conversationId": "...", "opener": "contact" }
   ```
 
+- **`pageChange` (optional object):** asks for a one-time acknowledgment when the visitor navigates the host site after engaging with the chat. Send it **instead of** `message` (combining it with `message`, `chipTapped` or `opener` returns 400). Example:
+
+  ```json
+  { "conversationId": "...", "pageChange": { "from": "/", "to": "/private-label", "label": "Private Label", "first": true } }
+  ```
+
+  `to` is required; `from`, `label` (a human page name) and `first` (boolean, informational, default `true`) are optional. Strings are trimmed, stripped of control characters and capped at 120 characters.
+  The reply has the same shape as any other reply: a plain-text body (the model's short acknowledgment, tied to what was being discussed) plus `x-conversation-id`, with one extra header, `x-turn-type: page-change`.
+  There is no visitor message: nothing is saved as a visitor turn, only the acknowledgment is saved (as an assistant turn), and the turn is traced as `page-change` rather than `chat`.
+  The server enforces no message cap, so this turn counts toward one only if the caller counts it.
+  Call it once per session (the widget's `first: true` page change); later page changes need no call.
+
 - **`thinkingEffort` (optional):** `"high"` (default) or `"xhigh"`. You normally never need to send this.
 
 Useful response headers (all optional to read): `x-conversation-id`, `x-thinking-effort`, `x-demo-offer-count`, `x-demo-offer-limit-active`.
