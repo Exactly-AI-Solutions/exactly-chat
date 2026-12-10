@@ -24,7 +24,7 @@ const MAX_FIELD_LENGTH = 120;
  * ends up in a prompt: drop control characters (incl. newlines), collapse
  * whitespace, and cap the length so a field can't smuggle in a paragraph.
  */
-function cleanField(value: string): string {
+export function cleanField(value: string): string {
   return value
     .replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]+/g, " ")
     .replace(/\s+/g, " ")
@@ -93,4 +93,35 @@ export function pageChangeTurn(pc: PageChange): string {
 /** Payload of the Langfuse `navigation` event (EXA-57). */
 export function navigationEventInput(pc: PageChange): { from: string | null; to: string; label: string | null } {
   return { from: pc.from, to: pc.to, label: pc.label };
+}
+
+/**
+ * Page awareness for ordinary chat turns: the widget may send
+ * `page: {path, label?}` with any message so the model knows where the visitor
+ * is. Per-turn and model-facing only: never stored in history, never part of
+ * the cached stable system prompt (see currentPageSystemMessage).
+ */
+export type CurrentPage = { path: string; label: string | null };
+
+export function parseCurrentPage(
+  raw: unknown,
+): { ok: true; value: CurrentPage | null } | { ok: false; error: string } {
+  if (raw === undefined || raw === null) return { ok: true, value: null };
+  if (typeof raw !== "object" || Array.isArray(raw)) return { ok: false, error: "page must be an object" };
+  const o = raw as Record<string, unknown>;
+  if (typeof o.path !== "string" || !cleanField(o.path)) return { ok: false, error: "page.path is required" };
+  if (o.label !== undefined && o.label !== null && typeof o.label !== "string") {
+    return { ok: false, error: "page.label must be a string" };
+  }
+  const label = typeof o.label === "string" ? cleanField(o.label) || null : null;
+  return { ok: true, value: { path: cleanField(o.path), label } };
+}
+
+/** The per-turn system note: where the visitor is, and how to use that. */
+export function currentPageNote(page: CurrentPage): string {
+  const where = page.label ? `the ${page.label} page (${page.path})` : `the page ${page.path}`;
+  return [
+    `The visitor is currently on ${where}.`,
+    `Use this only when it is relevant, and answer "what page am I on" from it; never claim you can't see which page they're on while this note is present.`,
+  ].join(" ");
 }

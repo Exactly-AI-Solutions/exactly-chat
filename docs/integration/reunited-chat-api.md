@@ -101,6 +101,12 @@ Request body:
   { "message": "yes", "conversationId": "...", "opener": "contact" }
   ```
 
+- **`page` (optional object):** `{ "path": "/private-label", "label": "Private Label" }` on any normal message request tells the model which page the visitor is on, so it can answer "what page am I on" and use the page when relevant.
+  `path` is required when `page` is present, `label` is optional; strings are trimmed, stripped of control characters and capped at 120 characters.
+  A wrongly typed `page` returns 400.
+  It is per-turn only: never stored in history and added as a short note outside the cached system prompt.
+  Ignored on `pageChange` turns.
+
 - **`pageChange` (optional object):** asks for a one-time acknowledgment when the visitor navigates the host site after engaging with the chat. Send it **instead of** `message` (combining it with `message`, `chipTapped` or `opener` returns 400). Example:
 
   ```json
