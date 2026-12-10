@@ -111,7 +111,8 @@ Request body:
   The reply has the same shape as any other reply: a plain-text body (the model's short acknowledgment, tied to what was being discussed) plus `x-conversation-id`, with one extra header, `x-turn-type: page-change`.
   There is no visitor message: nothing is saved as a visitor turn, only the acknowledgment is saved (as an assistant turn), and the turn is traced as `page-change` rather than `chat`.
   The server enforces no message cap, so this turn counts toward one only if the caller counts it.
-  Call it once per session (the widget's `first: true` page change); later page changes need no call.
+  Call it for the widget's `first: true` page change.
+  For later page changes send `first: false`: this is log-only. The server makes no model call, stores no turn, records a Langfuse event named `navigation` (tag `type:navigation`, with `from`, `to`, `label` and the conversation as the session) and returns **204 with no body** plus `x-conversation-id` and `x-turn-type: navigation`. `conversationId` is required (400 if missing, 404 if unknown).
 
 - **`thinkingEffort` (optional):** `"high"` (default) or `"xhigh"`. You normally never need to send this.
 

@@ -24,7 +24,7 @@ import {
   stripEvidenceLedgerTokens,
 } from "@/lib/evidence-ledger";
 import { buildSystemPromptParts, CHIP_TAP_PREFIX, formatChunks } from "@/lib/prompt";
-import { pageChangeRetrievalQuery, pageChangeTurn, parsePageChange, type PageChange } from "@/lib/page-change";
+import { navigationEventInput, pageChangeRetrievalQuery, pageChangeTurn, parsePageChange, type PageChange } from "@/lib/page-change";
 import { retrieveHybrid, type HybridResult } from "@/lib/retrieval/hybrid";
 import { stripScheduleToken, stripScheduleTokenForDisplay } from "@/lib/scheduler";
 import { hasThirdPersonSelfReference, voiceCorrectionInstruction } from "@/lib/voice-guard";
@@ -145,6 +145,47 @@ export async function POST(req: Request) {
     const parsed = parsePageChange(body.pageChange);
     if (!parsed.ok) return jsonError(400, parsed.error, origin.origin);
     pageChange = parsed.value;
+  }
+  // Log-only navigation (EXA-57): a page change with first:false after the
+  // acknowledgment has been given. No model call, nothing stored; just a
+  // Langfuse event so navigation-after-engagement can be analysed.
+  if (pageChange && !pageChange.first) {
+    const navConversationId = body.conversationId?.trim();
+    if (!navConversationId) {
+      return jsonError(400, "conversationId is required for a navigation event", origin.origin);
+    }
+    if (!(await data.conversationExists(navConversationId))) {
+      return jsonError(404, "Unknown conversation", origin.origin);
+    }
+    try {
+      propagateAttributes(
+        {
+          traceName: "navigation",
+          sessionId: navConversationId,
+          userId: clientId,
+          tags: [`client:${client.name}`, "type:navigation"],
+          metadata: { clientId, clientName: client.name, eventType: "navigation" },
+        },
+        () => {
+          const event = startObservation(
+            "navigation",
+            { input: navigationEventInput(pageChange) },
+            { asType: "event" },
+          );
+          event.end();
+        },
+      );
+    } catch {
+      // Observability is best-effort; a tracing failure must not fail the page.
+    }
+    return new Response(null, {
+      status: 204,
+      headers: {
+        ...corsHeaders(origin.origin),
+        "x-conversation-id": navConversationId,
+        "x-turn-type": "navigation",
+      },
+    });
   }
   const message = pageChange ? pageChangeRetrievalQuery(pageChange) : body.message?.trim();
   if (!message) return jsonError(400, "message is required", origin.origin);
