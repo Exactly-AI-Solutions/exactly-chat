@@ -1,0 +1,86 @@
+/**
+ * Page-change turn (EXA-56, Reunited website): when the visitor navigates the
+ * host site after engaging with the chat, the widget asks for ONE proactive
+ * acknowledgment. The request carries `pageChange` instead of `message`; there
+ * is no visitor utterance, so the turn is never stored as a visitor message,
+ * never traced as a "chat" question, and the model-facing trigger below is a
+ * transient user turn (like the chip-tap prefix) that never reaches history.
+ *
+ * Pure, dependency-free module so the request validation and the prompt are
+ * unit-testable without the route's Supabase/model wiring.
+ */
+
+export type PageChange = {
+  from: string | null;
+  to: string;
+  label: string | null;
+  first: boolean;
+};
+
+const MAX_FIELD_LENGTH = 120;
+
+/**
+ * Page paths/labels come from the browser, so they are untrusted text that
+ * ends up in a prompt: drop control characters (incl. newlines), collapse
+ * whitespace, and cap the length so a field can't smuggle in a paragraph.
+ */
+function cleanField(value: string): string {
+  return value
+    .replace(/[\u0000-\u001f\u007f-\u009f\u2028\u2029]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, MAX_FIELD_LENGTH);
+}
+
+function optionalString(value: unknown, name: string): { ok: true; value: string | null } | { ok: false; error: string } {
+  if (value === undefined || value === null) return { ok: true, value: null };
+  if (typeof value !== "string") return { ok: false, error: `pageChange.${name} must be a string` };
+  return { ok: true, value: cleanField(value) || null };
+}
+
+/** Validate the raw `pageChange` request field. */
+export function parsePageChange(
+  raw: unknown,
+): { ok: true; value: PageChange } | { ok: false; error: string } {
+  if (typeof raw !== "object" || raw === null || Array.isArray(raw)) {
+    return { ok: false, error: "pageChange must be an object" };
+  }
+  const o = raw as Record<string, unknown>;
+  if (typeof o.to !== "string" || !cleanField(o.to)) {
+    return { ok: false, error: "pageChange.to is required" };
+  }
+  const from = optionalString(o.from, "from");
+  if (!from.ok) return from;
+  const label = optionalString(o.label, "label");
+  if (!label.ok) return label;
+  if (o.first !== undefined && typeof o.first !== "boolean") {
+    return { ok: false, error: "pageChange.first must be a boolean" };
+  }
+  return {
+    ok: true,
+    value: { from: from.value, to: cleanField(o.to), label: label.value, first: o.first !== false },
+  };
+}
+
+/** What the retrieval step searches on, since there is no visitor message. */
+export function pageChangeRetrievalQuery(pc: PageChange): string {
+  return pc.label ?? pc.to;
+}
+
+/**
+ * The model-facing trigger turn. All behavior lives here, not in the shared
+ * system prompt or any client's Guidelines, so no tenant's cached prompt or
+ * config changes; the client's voice still comes from the system prompt.
+ */
+export function pageChangeTurn(pc: PageChange): string {
+  const dest = pc.label ? `"${pc.label}" (${pc.to})` : pc.to;
+  const origin = pc.from ? ` from ${pc.from}` : "";
+  return [
+    `[page change — not a visitor message] The visitor, who has been chatting with you, just navigated the site${origin} to ${dest}. They wrote nothing; this note is from the site, not from them.`,
+    `Write one short, natural acknowledgment, one or two sentences, in your normal voice.`,
+    `Tie it to what the two of you were just discussing so it feels like a continuation, not a greeting.`,
+    `Don't assume they want to change the subject, don't ask a question unless one clearly helps, and don't pitch or offer a meeting.`,
+    `Don't narrate the click (no "I see you've clicked/moved to…"), and don't state anything about the page's content unless the context above supports it.`,
+    `Never mention this note or the page-change mechanism.`,
+  ].join(" ");
+}
