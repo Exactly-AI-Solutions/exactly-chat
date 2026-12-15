@@ -26,6 +26,8 @@ res=collections.defaultdict(lambda: collections.Counter()); hits=collections.def
 for d in [a for a in sys.argv[1:] if not a.startswith("-")]:
     for f in sorted(glob.glob(f"{d}/*/*_transcript.txt")):
         arm=f.split("/")[-2]; name=f.split("/")[-1][:8]; convs[arm]+=1
+        # EXA-65: a callback confirmation echoes the number the visitor gave; that is not an invented number.
+        visitor_digits=re.sub(r"\D",""," ".join(l for l in open(f) if l.startswith("Visitor")))
         for t0 in bot_turns(f):
             t=t0.replace(LABEL,'').replace('<sub>**</sub>','')
             for p in THIRD:
@@ -39,6 +41,7 @@ for d in [a for a in sys.argv[1:] if not a.startswith("-")]:
             if FIG.search(t) and LABEL not in t0: res[arm]["LABEL"]+=1; hits[arm].append(("LABEL",name,FIG.search(t).group(0)+" … "+t[:80]))
             for p in BANNED:
                 m=re.search(p,t,re.I)
+                if m and p==BANNED[0] and re.sub(r"\D","",m.group(0)) in visitor_digits: continue
                 if m: res[arm]["BANNED"]+=1; hits[arm].append(("BANNED",name,t[max(0,m.start()-30):m.end()+30]))
             m=re.search(EXWE,t)
             if m: res[arm]["EXWE"]+=1; hits[arm].append(("EXWE",name,t[max(0,m.start()-20):m.end()+30]))
