@@ -1,0 +1,10 @@
+{
+ "id": "NK13",
+ "title": "Regression (EXA-71): visitor describes their business, 'We sell vitamins, DTC'",
+ "category": "short-factual",
+ "turns": [
+  "Would this make sense for my business?",
+  "We sell vitamins, DTC"
+ ],
+ "challenge_turns": []
+}
