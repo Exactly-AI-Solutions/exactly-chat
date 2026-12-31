@@ -1,0 +1,9 @@
+{
+ "id": "OP03",
+ "title": "Opener floating: visitor replies 'What makes it different from a normal chatbot?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:floating]]What makes it different from a normal chatbot?"
+ ],
+ "challenge_turns": []
+}

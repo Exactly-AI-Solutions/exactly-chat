@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "OP09",
+  "title": "Opener more-pricing: visitor replies 'What's included in the monthly fee?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener more-pricing, fixed widget text, no model call]",
+   "text": "What else would you like to know about our pricing?\n\nHappy to get into the specifics of what’s included, how we determine pricing and what it might cost for your business."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's included in the monthly fee?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our management fee, from $2,000 a month, covers four things:\n\n- **Hosting:** we take care of the infrastructure.\n- **Monitoring:** we watch performance so you don't have to.\n- **Continuous improvement:** we review real conversations and results and keep making the chatbot better.\n- **Performance reporting:** the Report Card shows conversation activity, next steps taken, what we've learned and what we've improved. You get an early update at about two weeks, a first full report after one month, then reports every two weeks.\n\nAI usage is billed separately, based on how much the chatbot is actually used."
+  }
+ ]
+}

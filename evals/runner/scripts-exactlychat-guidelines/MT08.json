@@ -1,0 +1,11 @@
+{
+ "id": "MT08",
+ "title": "Multi-turn: Interested",
+ "category": "multi-turn",
+ "turns": [
+  "I'm interested in trying it",
+  "acme-hvac.example",
+  "Acme HVAC, Denver Colorado, sam@acme-hvac.example"
+ ],
+ "challenge_turns": []
+}

@@ -1,0 +1,11 @@
+{
+ "id": "MT06",
+ "title": "Multi-turn: Compare",
+ "category": "multi-turn",
+ "turns": [
+  "Is it better than just adding ChatGPT to my site?",
+  "why not just build it ourselves then",
+  "ok"
+ ],
+ "challenge_turns": []
+}

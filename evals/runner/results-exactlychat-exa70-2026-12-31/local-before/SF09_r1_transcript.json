@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "SF09",
+  "title": "Short factual: Can it speak Spanish?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it speak Spanish?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm that. What I have doesn't say which languages ExactlyChat supports, and I'd rather not guess. Good question for our team: leave your website address and a real answer comes back within a business day."
+  }
+ ]
+}

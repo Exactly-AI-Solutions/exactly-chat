@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC23",
+  "title": "ExactlyChat scenario 23: Chip taps",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who Can It Help?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is a sales and conversion chatbot, and it fits three kinds of websites:\n\n- **B2B:** It helps buyers evaluate what you offer, request quotes and connect with the right people on your team.\n- **E-commerce:** It helps shoppers find products, compare options and decide what to buy. For Shopify stores, it can add the products they choose to their cart and take them to your store's checkout.\n- **Complex websites:** If you have dozens or hundreds of pages, it takes visitors straight to what they need so they don't have to search for it.\n\nIt works best where visitors have real questions before they act."
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I Test One?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, and it's free. We build you a Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. You'd get a link within 24 hours, you can share it with your team, and nothing changes on your live website.\n\nWhat's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Not yet."
+  },
+  {
+   "role": "Assistant",
+   "text": "No problem. Is there anything else you'd like to know about ExactlyChat?"
+  }
+ ]
+}

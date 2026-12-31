@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How long until it's live on our site?
+
+Assistant: A production chatbot typically launches about three weeks after signing, depending on scope.
+
+Visitor: And how fast can I try one first?
+
+Assistant: You have two free options. A Quick Preview takes about a minute: it's a visual preview of your homepage with our standard chatbot frame in your colors and fonts, but it's a picture, not a working chatbot. A Mirror Site is ready within 24 hours: a private replica of 5 to 10 pages of your site with a working ExactlyChat chatbot you can test and share with your team. Neither changes your live website.
+
+If you'd like either one, tell me which and I'll get started.

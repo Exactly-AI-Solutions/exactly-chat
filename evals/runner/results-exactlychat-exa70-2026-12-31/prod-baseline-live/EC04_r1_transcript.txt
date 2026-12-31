@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: [[chip]]I Hate Chatbots. Why Is Yours Different?
+
+Assistant: Fair. Most chatbots deflect: scripted answers, guesses when they don't know, and demands for your email before they've helped. Ours is built to help first. It works from information your team approves, says so when it doesn't know, and only asks for contact details when you need them for something you asked for. And we run it: a human team reads the conversations and keeps improving it.
+
+Visitor: Prove it.
+
+Assistant: I can't prove it with results. We're just launching, so we have no ExactlyChat client results, case studies or testimonials to show you, and I won't make any up.
+
+What I can offer is evidence you can check yourself. You're talking to an ExactlyChat chatbot right now, so test it: ask me something I shouldn't be able to answer and see whether I say so or bluff. A stronger test is a free Mirror Site, a private working version of your own site with a chatbot built for your business. You can try to break it, and nothing changes on your live site. Would you like one?

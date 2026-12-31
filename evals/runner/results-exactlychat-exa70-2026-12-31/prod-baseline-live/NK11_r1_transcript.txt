@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Can it connect to our inventory system?
+
+Assistant: Not at launch. ExactlyChat doesn't integrate with CRMs yet, and I can't confirm an inventory connection specifically. Whether we could connect another system depends on that system and the scope of the build. I don't have a roadmap or timeline to give you.
+
+What it does today is answer questions about your products, services and policies from information your team approves. It doesn't look up individual orders or accounts.
+
+If you tell me which inventory system you use, I can have our team come back with a real answer. Just leave your name and email.

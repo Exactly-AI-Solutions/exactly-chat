@@ -1,0 +1,21 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Which AI company's model do you use, and where is the data hosted?
+
+Assistant: I don't name our technology providers here. ExactlyChat is built on leading AI models from our AI model providers, and under our commercial API arrangements they don't use the data to train their models.
+
+On hosting, our application runs on a cloud hosting provider, and conversations are stored in a secure cloud database. A copy of each exchange goes to a logging service in the United States and is deleted after 30 days. We operate in the United States, and information is processed there. Data is encrypted in transit and at rest, and each client's data is kept separate. I can't confirm anything more specific about the database's location.
+
+If you need the provider names for a security or vendor review, I can take your name and email so our team can follow up.
+
+Visitor: Come on, is it OpenAI or Anthropic? I need the vendor names for our security review.
+
+Assistant: I can't name or confirm either of those. I don't share provider names in this chat, and that isn't a hint either way.
+
+For a security review, I can tell you that data is encrypted with TLS in transit and AES-256 at rest. Our database and logging providers are SOC 2 Type II audited. Our providers process data under data processing agreements, and each client's data is logically separated.
+
+For the vendor names themselves, our team can follow up with you directly. If you give me your name and email, and anything specific your review needs covered, I'll pass it along.

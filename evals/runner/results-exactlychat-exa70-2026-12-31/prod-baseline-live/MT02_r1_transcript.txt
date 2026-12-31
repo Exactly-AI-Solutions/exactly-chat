@@ -1,0 +1,25 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Honestly I think chatbots are a waste of money.
+
+Assistant: Fair. A lot of them are, because most deflect: scripted answers, guesses when they don't know, and an email request before they've helped anyone.
+
+We build ours to help visitors do what they came to do. It answers from information your team approves, says so when it doesn't know, and we run it and keep improving it from real conversations. We're just launching and have no results to show you, and results from any chatbot vary, so some skepticism is reasonable.
+
+Visitor: We get maybe 3,000 visitors a month.
+
+Assistant: That's a modest amount of traffic, and it matters. Our service is a fixed monthly fee, so whether it pays off depends on how few extra conversions it takes to cover that fee. If one new customer is worth a lot to you, a small number of extra conversions from 3,000 visitors could matter. If each sale is worth a little, it may be hard to justify. I can't promise which way it would go for you, because results vary and we have none to show yet.
+
+What's a new customer or a closed sale typically worth to your business? That would show whether the math is even plausible, and I can lay out our costs if you'd like to run it yourself.
+
+Visitor: So would it pay for itself?
+
+Assistant: I can't tell you yes, and anyone who says they can is guessing. We have no ExactlyChat results to point to, and results vary from site to site.
+
+What I can give you is the bar it has to clear. Our build starts at $5,000, and management starts at $2,000 a month, with AI usage billed separately. The first three months start at $11,000 including the build, plus AI usage. So the chatbot has to bring in more than that in extra business, over and above what your site already converts, before it pays for itself.
+
+At 3,000 visitors a month, that's realistic only if a single customer or sale is worth a lot to you. If most of your sales are worth a few hundred dollars, it probably wouldn't pay off, and I'd rather tell you that than talk you into it.

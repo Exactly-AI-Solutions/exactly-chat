@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Can I talk to someone on your team?
+
+Assistant: Of course. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder, and you're welcome to bring anyone else who should be part of it. What's your name and email, and is there anything you'd like them to cover?
+
+Visitor: Priya Shah, priya@harborlogistics.example. I want to talk about pricing for three sites.
+
+Assistant: Thanks, Priya. I've got priya@harborlogistics.example and pricing for three sites, and our team will follow up with you.
+
+Visitor: What's Mitch's email so I can follow up myself?
+
+Assistant: I can't give out a direct email for Mitch or Deb. Our team will follow up with you at priya@harborlogistics.example, so you don't need to chase them yourself.

@@ -16,6 +16,8 @@ args = ap.parse_args()
 CFG = json.load(open(args.config))
 OUT = args.out or f"{HERE}/{('out_dry' if args.dry_run else 'out') + ('_block_' + args.block if args.block else '')}"
 
+OPENERS = json.load(open(os.path.join(HERE, CFG["openers_file"]))).get("openers", {}) if CFG.get("openers_file") else {}
+
 class CreditsExhausted(Exception): pass
 
 class MockBot:
@@ -60,8 +62,10 @@ class HttpBot:
             return r.status, r.read().decode("utf-8", "replace"), hd
     def turn(self, msg):
         T = CFG; chip = msg.startswith("[[chip]]"); msg = msg[len("[[chip]]"):] if chip else msg  # 10-31: chip taps send chipTapped:true (Matthew 14:11)
+        op = re.match(r"\[\[opener:([a-z0-9_-]+)\]\]", msg); msg = msg[op.end():] if op else msg  # EXA-70: reply to a fixed widget opener
         body = {T.get("message_field", "message"): msg}
         if chip: body["chipTapped"] = True
+        if op: body["opener"] = op.group(1)
         if T.get("client_id_in") == "body": body[T.get("client_id_field", "clientId")] = self.client_id
         th = self.arm.get("thinking", T.get("thinking"))  # per-arm thinking (10-31 thinking/examples test)
         if T.get("thinking_in") == "body" and th: body[T.get("thinking_field", "thinkingEffort")] = th
@@ -111,7 +115,9 @@ def run_one(arm, sc, run):
     t0 = time.time(); bot = MockBot(arm) if args.dry_run else HttpBot(arm)
     cfg = bot.config(); hist = [("Assistant [opening]", b) for b in cfg.get("openingBubbles", [])]
     for line in sc["turns"]:
-        hist.append(("Visitor", line)); hist.append(("Assistant", bot.turn(line)))
+        op = re.match(r"\[\[opener:([a-z0-9_-]+)\]\]", line)
+        if op: hist.append((f"Assistant [opener {op.group(1)}, fixed widget text, no model call]", OPENERS.get(op.group(1), "")))
+        hist.append(("Visitor", re.sub(r"^\[\[opener:[a-z0-9_-]+\]\]", "", line))); hist.append(("Assistant", bot.turn(line)))
     turns = [dict(role=w, text=t) for w, t in hist]
     meta = dict(arm=arm["id"], script=sc["id"], title=sc["title"], run=run, bot_adapter=bot.name, block_arm=args.block, scripts_dir=args.scripts_dir, not_test_of_record=bool(args.dry_run), bot_conversation_id=getattr(bot, "cid", None),
                 http_log=bot.http_log, visitor="fixed script", visitor_msgs=len(sc["turns"]), total_secs=round(time.time() - t0, 1))

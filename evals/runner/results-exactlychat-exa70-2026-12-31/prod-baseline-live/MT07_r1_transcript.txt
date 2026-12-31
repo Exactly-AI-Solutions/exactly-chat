@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How does it handle a visitor who's rude?
+
+Assistant: I don't have a specific answer on how ExactlyChat handles abusive or rude visitors, so I won't guess at the behavior. What I can say is that conversation design is part of every build, and the chatbot is built to help visitors get what they came for, including reaching the right person on your team when that's what they need.
+
+If you'd like a definite answer, leave your website address and a real answer comes back within a business day.
+
+Visitor: got it, thanks
+
+Assistant: You're welcome. If anything else comes up, ask away.

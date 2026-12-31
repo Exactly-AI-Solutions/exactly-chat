@@ -1,0 +1,25 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is it better than just adding ChatGPT to my site?
+
+Assistant: ExactlyChat isn't ChatGPT. It's a Done For You (DFY) service built on leading AI models, with your business's approved information, conversation design, testing and ongoing management on top. The model is the engine. The rest is what makes it your business's assistant.
+
+A team can build a chatbot on the same kind of language model we use. But building one isn't the same as designing, operating, monitoring and continually improving it to produce better business results. We do all of that, so you don't have to. We build it from your website and information you approve, test it against realistic visitor questions before launch, and after launch we review real conversations and keep improving it.
+
+I can't promise it will outperform a chatbot you set up yourself, and results from any chatbot vary. The real difference is who does the ongoing work.
+
+Visitor: why not just build it ourselves then
+
+Assistant: You can, and for some businesses that's the right call. A team can build a chatbot on the same kind of language model we use. The question is whether you want to own what comes after the build: keeping its information current, testing it, monitoring it, reading real conversations to see where it helps and where it loses people, and acting on what you find. That ongoing work is what separates a chatbot that stays good from one that slowly drifts.
+
+If you have people with the time and skill to do that, building it yourself is reasonable. If you don't, or you'd rather not add that to someone's plate, that's where we fit. We handle all of it, so there's no software to learn, no dashboard to watch and no AI expertise needed on your side.
+
+Our service costs real money: the build starts at $5,000 and management at $2,000 a month, with AI usage billed separately. I can't tell you it would come out cheaper or better than doing it in-house, since that depends on your team and how much you'd put into it.
+
+Visitor: ok
+
+Assistant: Sounds good.

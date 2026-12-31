@@ -1,0 +1,23 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: [[chip]]Who Can It Help?
+
+Assistant: ExactlyChat helps three kinds of websites:
+
+- **B2B:** It helps buyers evaluate what you offer, request quotes and connect with the right people on your team.
+- **E-commerce:** It helps shoppers find products, compare options and decide. For Shopify stores, it can add their picks to the cart and take them to your store's checkout.
+- **Complex websites:** It helps visitors find what they need without digging through dozens or hundreds of pages.
+
+Visitor: [[chip]]Can I Test One?
+
+Assistant: Yes, and it's free. We build you a Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it like a visitor would and share it with your team. Nothing changes on your live site, and there's no obligation.
+
+You'd get the link within 24 hours. What's your website address?
+
+Visitor: Not yet.
+
+Assistant: No problem. What else would you like to know?

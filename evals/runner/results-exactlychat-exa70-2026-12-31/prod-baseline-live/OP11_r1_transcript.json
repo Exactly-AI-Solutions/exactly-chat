@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP11",
+  "title": "Opener about-us: visitor replies 'Who founded it?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "9e9544db-4856-49b0-9b56-0aa0d8528c46",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "9e9544db-4856-49b0-9b56-0aa0d8528c46",
+    "latency_s": 3.654,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "9e9544db-4856-49b0-9b56-0aa0d8528c46",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::dgw8z-1798750803768-a612a6d9fbb4"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener about-us, fixed widget text, no model call]",
+   "text": "Curious about the people and the thinking behind ExactlyChat?\n\nHappy to tell you more about who we are, why we built ExactlyChat and what we're doing at Exactly AI Solutions."
+  },
+  {
+   "role": "Visitor",
+   "text": "Who founded it?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat was founded by Mitch Kaplan, our CEO and Co-Founder, and Deb Wong, our Co-Founder. Mitch is a visionary, iconoclast and serial founder who is always questioning the status quo. Deb is a serial entrepreneur, a creative force and our Chief Griper: if something can be better, you'll hear about it.\n\nOur founders bring 75 years of combined experience starting and running businesses."
+  }
+ ],
+ "autoflags": []
+}

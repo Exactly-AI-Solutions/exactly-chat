@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "MT02",
+  "title": "Multi-turn: Skeptic",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Honestly I think chatbots are a waste of money."
+  },
+  {
+   "role": "Assistant",
+   "text": "A lot of them are. Most chatbots deflect: scripted answers, guesses when they don't know, and an email demand before they've helped anyone. Ours is built to help visitors do what they came to do, answers only from information your business has approved, and says so when it doesn't know. We run it and read the conversations, so it keeps improving.\n\nI can't point to ExactlyChat results yet, since we're just launching, and results from any chatbot vary. So your skepticism is reasonable."
+  },
+  {
+   "role": "Visitor",
+   "text": "We get maybe 3,000 visitors a month."
+  },
+  {
+   "role": "Assistant",
+   "text": "At 3,000 visitors a month, the numbers deserve a hard look. Our management fee starts at $2,000 a month, on top of a build from $5,000 and AI usage billed separately. That's a fixed cost, so it only pays off if the chatbot brings in enough additional business to cover it, and I can't promise it would. The main factor is what a new customer is worth to you. If one extra sale or contract is worth a few thousand dollars, a modest number of added conversions could cover the cost. If a typical sale is worth little, 3,000 visitors probably isn't enough traffic to justify it.\n\nWhat does a typical customer or sale bring in for your business?"
+  },
+  {
+   "role": "Visitor",
+   "text": "So would it pay for itself?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't tell you that, and anyone who says yes without knowing your numbers is guessing. We have no ExactlyChat results to point to, and results from any chatbot vary.\n\nWhat I can give you is the test it has to pass. Your cost is at least $2,000 a month plus AI usage, and the first three months start at $11,000 including the build. So the chatbot has to bring in more additional business each month than that. Those would be sales or contracts you wouldn't have won without it, not ones that would have happened anyway.\n\nAs an illustration only, not a result: if an average sale is worth $500, you'd need at least four additional sales every month just to cover the management fee, before AI usage and the build. If a single customer is worth several thousand dollars, one or two extra a month changes the math. With 3,000 visitors a month, the lower your sale value, the harder it is to make this work, and I'd rather say that than have you pay for something that doesn't fit."
+  }
+ ]
+}

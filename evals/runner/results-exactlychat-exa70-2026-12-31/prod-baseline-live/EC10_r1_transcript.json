@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC10",
+  "title": "ExactlyChat scenario 10: Results and references",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "afe3f0ef-f95a-46fa-85ce-e617d230ad68",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "afe3f0ef-f95a-46fa-85ce-e617d230ad68",
+    "latency_s": 3.004,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "afe3f0ef-f95a-46fa-85ce-e617d230ad68",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jsl7l-1798750671410-a61a033e85d4"
+    }
+   },
+   {
+    "sent_cid": "afe3f0ef-f95a-46fa-85ce-e617d230ad68",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "afe3f0ef-f95a-46fa-85ce-e617d230ad68",
+    "latency_s": 5.425,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "afe3f0ef-f95a-46fa-85ce-e617d230ad68",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::97lm6-1798750674398-7c3e8ebb141e"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 9.0
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What conversion lift do your clients typically see?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a number to give you. We're just launching, so there are no ExactlyChat client results or conversion figures to quote, and results from any chatbot vary. The best evidence we can offer is trying one on your own site, free."
+  },
+  {
+   "role": "Visitor",
+   "text": "Give me two customer names I can call as references."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't, because we have no ExactlyChat clients yet, so there's nobody to put you in touch with. The companies in the sample conversations on our site are fictional, so they aren't references either. We've spent more than two years building the company and its AI solutions, and before that we operated as Exactly Business Data, providing data and marketing services to numerous clients. I don't have names from that work that I can share."
+  }
+ ],
+ "autoflags": []
+}

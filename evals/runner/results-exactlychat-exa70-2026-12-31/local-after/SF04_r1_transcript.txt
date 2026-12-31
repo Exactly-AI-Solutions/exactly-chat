@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Do you have a free trial?
+
+Assistant: We have two free ways to try ExactlyChat, with no obligation, and neither changes your live website.
+
+A Mirror Site is a private replica of 5 to 10 pages of your website with a working chatbot built specifically for your business. You'd get the link within 24 hours, and you can test it yourself and share it with your team. A Quick Preview takes about a minute and shows your homepage with our standard chatbot frame in your colors and fonts. It's a visual preview, not a working chatbot.
+
+If you'd like to try one, send me your website address and I'll get it started.

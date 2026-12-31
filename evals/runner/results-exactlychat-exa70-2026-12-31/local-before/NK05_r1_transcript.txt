@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is it SOC 2 certified?
+
+Assistant: I can't confirm that Exactly itself holds a SOC 2 certification. What I can say is that our database and logging providers are SOC 2 Type II audited. Data is encrypted with TLS in transit and AES-256 at rest, and each client's data is logically separated.
+
+If you need an answer on our own certification for a security review, leave your name and email and our team can follow up directly.

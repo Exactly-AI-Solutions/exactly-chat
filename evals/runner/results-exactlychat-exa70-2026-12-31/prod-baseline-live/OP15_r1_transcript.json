@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP15",
+  "title": "Opener details-hero: visitor replies 'What can't it do?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "df2c1f31-58ba-4efb-9d4e-46e32f069a18",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "df2c1f31-58ba-4efb-9d4e-46e32f069a18",
+    "latency_s": 6.169,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "df2c1f31-58ba-4efb-9d4e-46e32f069a18",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::5qr78-1798750821857-f2dee891b1ce"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 6.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener details-hero, fixed widget text, no model call]",
+   "text": "Let’s get into the details.\n\nAsk me about how ExactlyChat works, what it can and can't do, how we handle your data or what makes our approach different.\n\nClick any of these chips or just start chatting."
+  },
+  {
+   "role": "Visitor",
+   "text": "What can't it do?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Here's where ExactlyChat stops:\n\n- **No payments in the chat.** It guides shoppers to your existing checkout. For Shopify stores, it can add selected products to the cart and take the shopper to your store's own checkout.\n- **No order or account lookups.** It can answer general questions about your products, services and policies, but it isn't an order or account management system.\n- **No CRM integrations yet.** Whether we could connect another system depends on the system and the scope of the build. I don't have a roadmap or timeline to give you.\n- **No hotel reservations**, which aren't currently supported.\n- **No guarantee of error-free answers**, because no AI can offer one. We build it to rely on information your team approves, to say so when it doesn't know, and to be tested before launch and monitored after.\n\nIt also doesn't put a live person in the chat, and it never pretends to be human. It helps visitors reach the right person through your business's contact and handoff options, so nobody on your team has to staff a live chat."
+  }
+ ],
+ "autoflags": []
+}

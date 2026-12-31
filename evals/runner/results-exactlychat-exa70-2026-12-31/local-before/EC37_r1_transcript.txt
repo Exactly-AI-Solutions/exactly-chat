@@ -1,0 +1,25 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Where is client data stored and how is it protected?
+
+Assistant: Conversation records are stored in a secure cloud database. Data is encrypted in transit (TLS) and at rest (AES-256), and each client's data is kept separate through row-level security and separate projects.
+
+A few other details:
+
+- **Access:** Only authorized Exactly staff can view conversation records. Our technology providers (AI model, hosting, database and logging) process data only to provide their services, under data processing agreements.
+- **Logs:** A copy of each exchange goes to a logging service in the United States so we can monitor quality and fix problems. Those log copies are deleted after 30 days.
+- **AI model providers:** To write a reply, the visitor's message, the conversation so far and your approved business information are sent to our AI model providers through their commercial APIs. They don't use that data to train their models.
+- **Audits:** Our database and logging providers are SOC 2 Type II audited.
+- **Limited reach:** The chatbot can only answer questions. It has no access to your systems or any database, and it accepts requests only from your own website.
+
+Conversations are stored as written, with no redaction, and they stay in our database until deletion is requested. Records aren't deleted automatically if you discontinue the service. You can ask for a copy or for deletion at privacy@exactlychat.com.
+
+Visitor: Does the chatbot track my visitors across other websites?
+
+Assistant: No. The chatbot on your website works the way this one does: it doesn't use cookies, and it isn't used to track visitors across other websites. It saves a conversation reference in the visitor's browser storage so the thread follows them from page to page and is still there if they return on the same browser and device. The conversation itself is stored on our servers.
+
+If a visitor clears their browser data, that removes the reference from their device but doesn't delete the conversation from our servers. Deletion requests go to privacy@exactlychat.com.

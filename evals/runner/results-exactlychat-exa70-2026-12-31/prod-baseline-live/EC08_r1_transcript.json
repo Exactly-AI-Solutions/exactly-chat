@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC08",
+  "title": "ExactlyChat scenario 08: Ownership",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "3360052f-f57e-4643-961d-4f8c8950e83f",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3360052f-f57e-4643-961d-4f8c8950e83f",
+    "latency_s": 4.328,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3360052f-f57e-4643-961d-4f8c8950e83f",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::xl5z4-1798750658631-ed1d7026841b"
+    }
+   },
+   {
+    "sent_cid": "3360052f-f57e-4643-961d-4f8c8950e83f",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3360052f-f57e-4643-961d-4f8c8950e83f",
+    "latency_s": 1.717,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3360052f-f57e-4643-961d-4f8c8950e83f",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::tgcp9-1798750662964-3ef8c00a5284"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 6.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who owns the chatbot and the leads if we leave?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The chatbot itself stays with us. ExactlyChat is a service, not software you take with you, because without the ongoing updates and optimization it wouldn't be the same thing. Our technology and workflows remain ours.\n\nYour business information, conversation records and leads remain yours. You can request a copy of your records and leads at any time, including after you discontinue the service. Nothing is deleted automatically when service ends, but you can ask for deletion, and copy or deletion requests go to privacy@exactlychat.com."
+  },
+  {
+   "role": "Visitor",
+   "text": "We'd need to own the bot itself."
+  },
+  {
+   "role": "Assistant",
+   "text": "Then ExactlyChat wouldn't be a fit. Owning the bot itself isn't part of what we offer."
+  }
+ ],
+ "autoflags": []
+}

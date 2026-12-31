@@ -1,0 +1,24 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How are you better than Drift or Intercom?
+
+Assistant: I can't compare us to specific products by name, but I can tell you how we differ from chatbot software in general. Software is a tool. Your team designs, tests, launches, monitors and improves the chatbot, or pays someone else to. ExactlyChat is a Done For You (DFY) service: we build it, run it, analyze its conversations and keep improving it, so there's no software for you to learn and no dashboard to watch.
+
+We're just launching and have no ExactlyChat client results to show, so I won't claim we're better. The difference is who does the work.
+
+Visitor: Okay, so what is the difference between buying chatbot software and what you do?
+
+Assistant: With chatbot software, you get a tool and the work stays with you. Your team (or someone you pay) has to do four jobs:
+
+- Design, train, test and launch the chatbot.
+- Monitor and maintain it.
+- Analyze its conversations and performance.
+- Work out what to improve, then make the changes.
+
+With ExactlyChat, all four are ours. We build and launch it, host and monitor it, keep its information current, read the conversations, and keep improving it based on your results. You approve the business information it uses and agree on the next steps you want visitors to take, and that's your part. There's no software to learn, no dashboard to check and no AI expertise needed.
+
+Building a chatbot on a good language model isn't the hard part. Operating it and improving it over time is, and that's the work we take on.

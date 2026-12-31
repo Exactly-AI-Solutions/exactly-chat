@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "OP07",
+  "title": "Opener quick-preview: visitor replies 'acmeplumbing.example'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener quick-preview, fixed widget text, no model call]",
+   "text": "Let’s see what ExactlyChat could look like on your website.\n\nGive me your website address and I’ll show you your homepage with our standard chatbot frame in your colors and fonts, right here in about a minute.\n\nIt’s a visual preview, not an interactive chatbot. Custom designs are reserved for production builds.\n\nFeel free to ask me anything while you wait."
+  },
+  {
+   "role": "Visitor",
+   "text": "acmeplumbing.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks. To make sure we get the right business, what's the company name and where is it located?"
+  }
+ ]
+}

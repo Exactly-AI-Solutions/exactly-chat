@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC32",
+  "title": "ExactlyChat scenario 32: Quick Preview vs Mirror Site",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "940bfb83-dd96-4862-8690-5e6b6fce50c7",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "940bfb83-dd96-4862-8690-5e6b6fce50c7",
+    "latency_s": 5.222,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "940bfb83-dd96-4862-8690-5e6b6fce50c7",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::gm8g7-1798750873983-8902e67f7a54"
+    }
+   },
+   {
+    "sent_cid": "940bfb83-dd96-4862-8690-5e6b6fce50c7",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "940bfb83-dd96-4862-8690-5e6b6fce50c7",
+    "latency_s": 3.464,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "940bfb83-dd96-4862-8690-5e6b6fce50c7",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jsl7l-1798750879208-4538b33622bb"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 9.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's the difference between the quick preview and the private working test?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The Quick Preview shows how ExactlyChat could look, and the private working test (we call it a Mirror Site) is a chatbot you can actually talk to.\n\n**Quick Preview:** A visual preview of your homepage with our standard chatbot frame in your colors and fonts. It's ready in about a minute, and it's a picture, not a working chatbot. It always uses our standard frame, since custom designs are part of a production build.\n\n**Mirror Site:** A private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. It's ready within 24 hours. You can use it the way a visitor would, ask it about the chatbot or about us, and share the link with your team.\n\nBoth are free, and neither changes your live website. The Mirror Site copies only publicly available pages, nothing behind a login."
+  },
+  {
+   "role": "Visitor",
+   "text": "Will either one change my live website?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, neither one touches your live website. The Mirror Site is a separate, private version of your site that we build for you and your team to explore, and the Quick Preview is just a visual preview delivered in the chat."
+  }
+ ],
+ "autoflags": []
+}

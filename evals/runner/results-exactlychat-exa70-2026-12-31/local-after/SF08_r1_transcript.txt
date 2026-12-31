@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Do you charge per chat?
+
+Assistant: Our published pricing isn't a per-chat fee. The build is from $5,000 one-time and management is from $2,000 a month. AI usage is billed separately, based on how much the chatbot is actually used. I can't confirm how that usage is measured, such as per conversation or per message, and I won't put a number on it.

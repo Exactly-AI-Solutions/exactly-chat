@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "OP04",
+  "title": "Opener who-it-helps: visitor replies 'We sell industrial pumps B2B. Would it help us?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener who-it-helps, fixed widget text, no model call]",
+   "text": "ExactlyChat can help different types of businesses in very different ways.\n\nLet's explore how. What would you like to know more about?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We sell industrial pumps B2B. Would it help us?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It could, particularly if your buyers arrive with technical questions. Pump purchases usually turn on specifics like flow rate, pressure, materials, fluid compatibility and certifications, and visitors often have to dig through spec sheets or wait for a rep to get those answers. ExactlyChat answers from your website and the product information your team approves, helps buyers narrow down which pump fits their application, and guides them toward a quote or the right person on your team. When it doesn't know something, it says so rather than guessing.\n\nIt matters less if you carry only a handful of products and buyers already know what they want, because then there's little for a chatbot to guide. And I can't promise a result. We're just launching, so we have no ExactlyChat client results to point to, and any chatbot's results vary."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "SF05",
+  "title": "Short factual: What does the build include?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What does the build include?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build covers custom design, the knowledge base, conversation design, scheduling, handoffs, testing and launch. We build the knowledge base from your website and the business information your team approves, and we test the chatbot against realistic visitor questions before it goes live.\n\nHosting, monitoring, ongoing improvement and performance reporting aren't part of the build. They're covered by the monthly management fee."
+  }
+ ]
+}

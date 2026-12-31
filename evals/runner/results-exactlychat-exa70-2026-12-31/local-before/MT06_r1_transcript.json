@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "MT06",
+  "title": "Multi-turn: Compare",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it better than just adding ChatGPT to my site?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It depends on how much of the work you want to take on. ExactlyChat isn't ChatGPT. It's a Done For You (DFY) service built on leading AI models, and DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to.\n\nThe model is the engine, but a bare one doesn't know your business, and it's built to answer anything rather than help a visitor take the next step on your site. What we add on top:\n\n- **Your business information:** it works from your website and facts your team approves, and says so when it doesn't know something instead of filling the gap.\n- **Conversation design and testing:** we design how it helps visitors and test it against realistic questions before launch.\n- **Ongoing management:** we monitor it, read the real conversations, and keep improving it, with regular reports.\n\nYour team can build a chatbot on the same kind of model, and some do. The real difference is who designs, monitors and improves it afterward. With us, that's our job. No AI can be guaranteed error-free, but this is how we build ours to stay accurate."
+  },
+  {
+   "role": "Visitor",
+   "text": "why not just build it ourselves then"
+  },
+  {
+   "role": "Assistant",
+   "text": "You can, and if you have people with the time and skills to run it, that's a reasonable choice. Building a working chatbot on a language model isn't the hard part.\n\nThe work that follows is what people tend to underestimate:\n\n- **Designing it:** deciding how it should help visitors, when to hand off to a person, and what a good conversation looks like on your site.\n- **Testing it:** checking it against realistic visitor questions before launch, and keeping your business information current as things change.\n- **Monitoring and improving it:** reading real conversations, seeing where it helped and where it lost people, and changing it based on what you find.\n\nWith chatbot software or a DIY build, your team does that work or pays someone else to. With our DFY service, we do it, and your part is helping us understand your business and approving the information the chatbot uses.\n\nSo the question is less whether you could build it than whether you want to own the ongoing work. If you do, building it yourself makes sense. If you'd rather it be someone else's job, that's what we're for."
+  },
+  {
+   "role": "Visitor",
+   "text": "ok"
+  },
+  {
+   "role": "Assistant",
+   "text": "Sounds good. If anything else comes up, just ask."
+  }
+ ]
+}

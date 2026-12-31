@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC30",
+  "title": "ExactlyChat scenario 30: Vague B2B manufacturer",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We're a B2B manufacturer with about 40 pages on the site. Not sure we need one."
+  },
+  {
+   "role": "Assistant",
+   "text": "You may well not, at least not yet. With 40 pages, most visitors can find what they need on their own, so the main thing a chatbot adds is navigation, and that's not much of a gain on a site that size.\n\nIt starts to matter if your buyers arrive with specific questions the pages don't answer well: whether you can handle their material or tolerance, which product fits their application, how a quote works. If those questions usually end up as phone calls or emails, or visitors leave without reaching your sales team, a chatbot can help with that. If your site already answers them clearly and the inquiries you get are good ones, it's probably not a priority.\n\nI can't promise results either way, since they vary from site to site."
+  },
+  {
+   "role": "Visitor",
+   "text": "Most visitors just want to know if we make a part and how to get a quote."
+  },
+  {
+   "role": "Assistant",
+   "text": "That's the kind of job a chatbot does reasonably well. A visitor can describe the part in their own words, and ExactlyChat answers from the capabilities information your team has approved and guides them to your quote process or the right person. When it doesn't know whether you can make something, it says so and hands them to your team rather than guessing.\n\nThe question is whether your site already does this well. If a visitor can tell within a minute whether you make their part and find the quote request without hunting, a chatbot adds little. If they have to dig through pages, or most of them end up emailing to ask \"can you do this?\", that's where it would earn its place."
+  }
+ ]
+}

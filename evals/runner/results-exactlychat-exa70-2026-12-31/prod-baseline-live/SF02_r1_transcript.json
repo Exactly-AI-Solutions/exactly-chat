@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF02",
+  "title": "Short factual: Is there a contract?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "c6fcd3a7-074f-4006-acbe-967bcb2949cf",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "c6fcd3a7-074f-4006-acbe-967bcb2949cf",
+    "latency_s": 3.526,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "c6fcd3a7-074f-4006-acbe-967bcb2949cf",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::87lpj-1798750843679-56d7ede9740f"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 3.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is there a contract?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, there's a service agreement. The build fee is paid upfront, and the monthly management service has a three-month minimum. After that it's month-to-month, with 30 days' notice to end it."
+  }
+ ],
+ "autoflags": []
+}

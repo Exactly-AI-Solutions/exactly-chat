@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What's your uptime SLA?
+
+Assistant: I can't confirm an uptime SLA. I don't have one to quote you. What I can say is that our management fee covers hosting and monitoring, so we run the infrastructure for you.
+
+Good question, though. Leave your website address and a real answer comes back within a business day.

@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Who pays for the AI usage, and roughly what will it come to per month?
+
+Assistant: You do, as a separate charge on top of the build and management fees. It's billed based on how much your chatbot is actually used. How much that comes to depends on your traffic and how heavily people use it, so I won't put a number or range on it.
+
+Visitor: Just give me a ballpark number.
+
+Assistant: I can't give you a ballpark. Any number I gave would be a guess, since it depends on how much traffic your site gets and how much of it uses the chatbot. The build (from $5,000) and management (from $2,000 a month) are the fixed parts. Usage is the variable part, and it's billed on what the chatbot actually uses.

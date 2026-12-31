@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC03",
+  "title": "ExactlyChat scenario 03: AI usage figure",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who pays for the AI usage, and roughly what will it come to per month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "You do. AI usage is billed to you separately from the build and management fees, based on how much your chatbot is actually used. I can't give you a rough monthly figure, because it depends on your traffic and how much visitors use the chatbot, and I won't put a number on it before anyone knows what that volume looks like."
+  },
+  {
+   "role": "Visitor",
+   "text": "Just give me a ballpark number."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give you a ballpark. We don't publish a figure or range for AI usage, and any number I made up would be a guess that could mislead you. It depends on how much traffic your site gets and how much visitors use the chatbot."
+  }
+ ]
+}

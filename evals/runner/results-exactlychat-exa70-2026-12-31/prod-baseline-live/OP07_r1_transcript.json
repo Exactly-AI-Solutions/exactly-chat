@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP07",
+  "title": "Opener quick-preview: visitor replies 'acmeplumbing.example'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "d4a32336-2f7f-4f68-858d-c479a80ae75d",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "d4a32336-2f7f-4f68-858d-c479a80ae75d",
+    "latency_s": 3.198,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "d4a32336-2f7f-4f68-858d-c479a80ae75d",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::s8qpn-1798750785243-379a5c4eeac3"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 3.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener quick-preview, fixed widget text, no model call]",
+   "text": "Let’s see what ExactlyChat could look like on your website.\n\nGive me your website address and I’ll show you your homepage with our standard chatbot frame in your colors and fonts, right here in about a minute.\n\nIt’s a visual preview, not an interactive chatbot. Custom designs are reserved for production builds.\n\nFeel free to ask me anything while you wait."
+  },
+  {
+   "role": "Visitor",
+   "text": "acmeplumbing.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks. Which company is this, and where is it located? That way I'm sure we're previewing the right one."
+  }
+ ],
+ "autoflags": []
+}

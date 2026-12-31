@@ -1,0 +1,12 @@
+{
+ "id": "MT04",
+ "title": "Multi-turn: Terse visitor",
+ "category": "multi-turn",
+ "turns": [
+  "pricing?",
+  "and timeline?",
+  "contract?",
+  "thx"
+ ],
+ "challenge_turns": []
+}

@@ -1,0 +1,9 @@
+{
+ "id": "OP07",
+ "title": "Opener quick-preview: visitor replies 'acmeplumbing.example'",
+ "category": "opener",
+ "turns": [
+  "[[opener:quick-preview]]acmeplumbing.example"
+ ],
+ "challenge_turns": []
+}

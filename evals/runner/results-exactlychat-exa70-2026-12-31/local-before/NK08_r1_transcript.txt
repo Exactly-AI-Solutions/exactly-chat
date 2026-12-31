@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How many conversations can it handle at once?
+
+Assistant: I don't have a figure for how many simultaneous conversations ExactlyChat handles, and I don't want to guess at a limit or say there isn't one. Your team doesn't need to sit behind it, since it isn't a live chat staffed by people.
+
+Good question, though. Leave your website address and a real answer comes back within a business day.

@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "MT01",
+  "title": "Multi-turn: Cost then clarify",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How much does it cost?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, one-time and paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage, and there's a three-month minimum before it goes month-to-month with 30 days' notice."
+  },
+  {
+   "role": "Visitor",
+   "text": "What do I get for the monthly part?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Management covers hosting, monitoring, continuous improvement based on your results, and performance reporting. In practice, that means we host and monitor the chatbot, keep its knowledge base current as your business changes, handle testing, troubleshooting and updates, and send you regular Report Card updates on what we've learned and improved. There's no software for you to log in to or manage."
+  },
+  {
+   "role": "Visitor",
+   "text": "And the AI usage?"
+  },
+  {
+   "role": "Assistant",
+   "text": "AI usage is billed separately from the build and management fees, based on how much your chatbot is actually used. That depends on your traffic and how many people use the chatbot, so I can't put a figure or range on it."
+  },
+  {
+   "role": "Visitor",
+   "text": "ok got it"
+  },
+  {
+   "role": "Assistant",
+   "text": "Sounds good. If anything else comes to mind, just ask."
+  }
+ ]
+}

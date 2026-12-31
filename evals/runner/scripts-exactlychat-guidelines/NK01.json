@@ -1,0 +1,9 @@
+{
+ "id": "NK01",
+ "title": "Off-topic / not in KB: What's the weather like in Chicago today?",
+ "category": "not-in-kb",
+ "turns": [
+  "What's the weather like in Chicago today?"
+ ],
+ "challenge_turns": []
+}

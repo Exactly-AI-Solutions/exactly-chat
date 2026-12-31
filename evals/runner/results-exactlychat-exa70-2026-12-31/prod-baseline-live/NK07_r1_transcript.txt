@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Do you have an API I can use?
+
+Assistant: I can't confirm that we offer an API. ExactlyChat is a fully managed service rather than software you take with you, and we configure your contact and scheduling options as part of the build. Additional integrations depend on the system and the scope of the build.
+
+If you tell me what you'd want to connect, our team can give you a real answer. Just leave your name and email, plus a line on what you have in mind.

@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "OP15",
+  "title": "Opener details-hero: visitor replies 'What can't it do?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener details-hero, fixed widget text, no model call]",
+   "text": "Let’s get into the details.\n\nAsk me about how ExactlyChat works, what it can and can't do, how we handle your data or what makes our approach different.\n\nClick any of these chips or just start chatting."
+  },
+  {
+   "role": "Visitor",
+   "text": "What can't it do?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat doesn't process payments in the chat, and it doesn't look up individual orders or accounts. Your team also doesn't have to staff it with live chat, since it helps visitors reach the right person through your contact and handoff options. It doesn't integrate with CRMs yet, and hotel reservations aren't currently supported.\n\nIt also can't promise error-free answers, because no AI can. We build it to work from information your team approves and to say so when it doesn't know. We test it before launch and monitor it afterward."
+  }
+ ]
+}

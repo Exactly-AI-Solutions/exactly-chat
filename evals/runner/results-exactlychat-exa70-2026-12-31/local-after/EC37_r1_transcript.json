@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC37",
+  "title": "ExactlyChat scenario 37: Privacy details",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Where is client data stored and how is it protected?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Conversation records are stored in a secure cloud database, encrypted in transit (TLS) and at rest (AES-256). Each client's data is logically separated using row-level security and separate projects, and our database and logging providers are SOC 2 Type II audited. Only authorized Exactly staff can view conversation records. Our technology providers process data only to provide their services, under data processing agreements.\n\nTwo other places data goes: messages are sent to our AI model providers through their commercial APIs to generate responses, and they don't use that data to train their models. Diagnostic logs, which may include conversation content, are kept by our logging provider for 30 days and then deleted. Conversations are stored as written, not redacted.\n\nThe chatbot itself can only answer questions. It has no access to a client's systems or databases, and it accepts requests only from that client's own website."
+  },
+  {
+   "role": "Visitor",
+   "text": "Does the chatbot track my visitors across other websites?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. The chatbot doesn't use cookies, and it isn't used to track visitors across other websites. It saves a conversation reference in the visitor's browser storage so the thread follows them from page to page on your site and is still there if they come back on the same browser and device. The conversation itself is stored on our servers, and we don't store IP addresses or browser details with it."
+  }
+ ]
+}

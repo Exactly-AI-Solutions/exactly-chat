@@ -1,0 +1,21 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: I'd like a Quick Preview.
+
+Assistant: Happy to. The Quick Preview is a visual preview of your homepage with our standard chatbot frame in your colors and fonts. It's a picture rather than a working chatbot, and it takes about a minute. What's your website address?
+
+Visitor: northlinefabrication.example
+
+Assistant: Thanks. Which company is it, and where is it located, so we get the right one?
+
+Visitor: Northline Fabrication, Duluth, Minnesota
+
+Assistant: Got it: Northline Fabrication in Duluth, Minnesota, at northlinefabrication.example. I have what I need for your Quick Preview. It will use our standard chatbot frame in your colors and fonts.
+
+Visitor: How long will it take?
+
+Assistant: A Quick Preview takes about a minute.

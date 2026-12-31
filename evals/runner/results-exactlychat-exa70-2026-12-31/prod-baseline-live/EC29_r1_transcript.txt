@@ -1,0 +1,32 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How are you better than Drift or Intercom?
+
+Assistant: I can't compare us against specific products, so I won't claim we're better than them. What I can explain is how a Done For You (DFY) service differs from chatbot software in general. DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to.
+
+With chatbot software, your team does the design, testing, monitoring, conversation analysis and improvement work, or pays someone else to. With ExactlyChat, that work is ours. There's no software to learn and no dashboard to monitor. We read the real conversations, see where the chatbot helped and where it lost people, and keep making it better.
+
+ExactlyChat is also built around helping visitors first. It doesn't demand an email before answering, it admits when it doesn't know something, and it never pretends to be a person.
+
+We're just launching and have no client results to point to. The best way to judge us is to try one free on your own site, or just keep asking me questions, since you're talking to an ExactlyChat chatbot right now.
+
+Visitor: Okay, so what is the difference between buying chatbot software and what you do?
+
+Assistant: Buying software gets you a tool, and the work around it stays with you. DFY is a service where that work is ours.
+
+| The work | Chatbot software | ExactlyChat (DFY) |
+|---|---|---|
+| Design, testing and launch | You're responsible | We build it |
+| Monitoring and maintenance | You're responsible | We run it |
+| Analyzing conversations and performance | You're responsible | We learn from every conversation |
+| Identifying and implementing improvements | You're responsible | We keep improving it based on your results |
+
+With software, you either do that work internally or pay someone else to. Someone has to decide what the chatbot should know, test it against real questions, read the conversations, spot where visitors get stuck and fix it. With ExactlyChat, that's our job. You approve the business information the chatbot uses and agree on the next steps you want visitors to take, and we handle the rest. There's nothing to log in to.
+
+The difference also shows up in the price. Software is typically a subscription for the tool, and your team's time is the hidden cost. Our build starts at $5,000 and management at $2,000 a month, with AI usage billed separately, because those fees cover the work itself.
+
+Software can make sense if you have people who want to run and tune a chatbot themselves. We're built for businesses that don't, or would rather spend that time elsewhere.

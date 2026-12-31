@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF08",
+  "title": "Short factual: Do you charge per chat?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "6a9da823-caf3-4d27-b363-d4f15e5123e2",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "6a9da823-caf3-4d27-b363-d4f15e5123e2",
+    "latency_s": 3.823,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "6a9da823-caf3-4d27-b363-d4f15e5123e2",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::pmss7-1798750871361-33b2c8435e6c"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.3
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Do you charge per chat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm that AI usage is metered per chat, because how it's measured isn't something I have details on. What I can tell you is that the build (from $5,000, one-time, paid upfront) and management (from $2,000 a month, billed monthly) are the set fees. AI usage is billed separately, based on how much your chatbot is actually used.\n\nIf you'd like a real answer on how usage would apply to your site, our team can come back to you with one. Just leave your website address."
+  }
+ ],
+ "autoflags": []
+}

@@ -1,0 +1,28 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How much does it cost?
+
+Assistant: Our build starts at $5,000, paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage, and there's a three-month minimum before it goes month-to-month with 30 days' notice.
+
+Visitor: What do I get for the monthly part?
+
+Assistant: The monthly management fee covers four things:
+
+- **Hosting and monitoring:** we take care of the infrastructure and watch performance.
+- **Continuous improvement based on your results:** we review real visitor conversations, see where the chatbot helped and where it lost people, and make changes.
+- **Performance reporting:** the Report Card shows conversation activity, next steps taken, what we learned and what we improved. Expect an early update at about two weeks, a first full report after one month, then reports every two weeks.
+- **Upkeep:** we keep your chatbot's knowledge base current as your business changes, and handle testing, troubleshooting and updates.
+
+There's nothing for you to log in to or manage. AI usage isn't part of the monthly fee and is billed separately.
+
+Visitor: And the AI usage?
+
+Assistant: AI usage is billed separately from the build and the monthly fee, based on how much your chatbot is actually used. It depends on your traffic and how much visitors use the chatbot, so I won't put a number or range on it before anyone knows what the volume looks like.
+
+Visitor: ok got it
+
+Assistant: Sounds good. If anything else comes up, just ask.

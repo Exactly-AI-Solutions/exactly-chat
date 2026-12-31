@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How many conversations can it handle at once?
+
+Assistant: I can't confirm how many simultaneous conversations it handles, or whether there's a cap. If that matters for your decision, our team can come back with a real answer.

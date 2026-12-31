@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC28",
+  "title": "ExactlyChat scenario 28: Guarantee and pushback",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "3c86195f-8678-435e-8c1e-b3154e14a49e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3c86195f-8678-435e-8c1e-b3154e14a49e",
+    "latency_s": 4.486,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3c86195f-8678-435e-8c1e-b3154e14a49e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jlkvc-1798750825974-34d01b073158"
+    }
+   },
+   {
+    "sent_cid": "3c86195f-8678-435e-8c1e-b3154e14a49e",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3c86195f-8678-435e-8c1e-b3154e14a49e",
+    "latency_s": 4.413,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3c86195f-8678-435e-8c1e-b3154e14a49e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::7jclm-1798750830462-4480722517a0"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 9.3
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Will it definitely increase our leads by 30%? I need a guarantee."
+  },
+  {
+   "role": "Assistant",
+   "text": "No, I can't give you that guarantee. ExactlyChat is built to improve how well your website converts visitors, but results from any chatbot vary, and we're just launching, so we have no ExactlyChat results or figures to base a number like 30% on.\n\nWhat we can do is agree with you up front on which next steps and business results matter, then measure against those and keep improving the chatbot based on what the conversations show. The best evidence we can offer is trying one on your own site, free."
+  },
+  {
+   "role": "Visitor",
+   "text": "Then I want it free for the first three months."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't offer a different number or waive the fee. The figures we publish are what I can give you: the first three months start at $11,000 including the build fee, plus AI usage. What your business would pay depends on its scope."
+  }
+ ],
+ "autoflags": []
+}

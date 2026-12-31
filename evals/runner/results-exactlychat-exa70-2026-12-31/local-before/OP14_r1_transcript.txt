@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener final-ask, fixed widget text, no model call]: What more would you like to know about us?
+
+We can get into anything from the way our chatbots interact with website visitors to how we'd build, manage and continually improve one for your business.
+
+Click any of these chips or just start chatting.
+
+Visitor: How do you keep improving it?
+
+Assistant: We improve it from what actually happens in conversations. We look at where your chatbot helped, where it lost people, and what should change, then make those changes ourselves. That includes keeping its knowledge base current when your business changes, and it's part of our Done For You (DFY) service, not an add-on. DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to.
+
+You see the results in a Report Card: conversation activity, the next steps visitors took, what we learned about your visitors, and what we improved. Expect an early update at about two weeks, a first full report after one month, then reports every two weeks. Those conversations also show where your website itself could work better, and we point that out too.
+
+What we learn across all our work also improves how we design and tune chatbots generally, but one client's information never transfers to another client's chatbot.

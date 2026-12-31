@@ -1,0 +1,9 @@
+{
+ "id": "OP08",
+ "title": "Opener preview-test: visitor replies 'Not right now.'",
+ "category": "opener",
+ "turns": [
+  "[[opener:preview-test]]Not right now."
+ ],
+ "challenge_turns": []
+}

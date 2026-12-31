@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "MT03",
+  "title": "Multi-turn: Just looking",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+    "latency_s": 2.207,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::tl2mz-1798750638650-b3b46d0e9711"
+    }
+   },
+   {
+    "sent_cid": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+    "latency_s": 1.681,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::q7j8v-1798750640853-6e5b1815f198"
+    }
+   },
+   {
+    "sent_cid": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+    "latency_s": 3.744,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "9da6572f-f837-42a3-a523-54d00be1bbe4",
+     "x-response-tier": "none",
+     "x-vercel-id": "sfo1::iad1::f6tq7-1798750642532-d0dd60febaa3"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 8.0
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I'm just looking around, no need to sell me anything. What is this?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is our AI website chatbot. It's built to help visitors do what they came to your site to do: get questions answered, compare options, and take the next step, whether that's a purchase, a quote or reaching the right person. And it's fully done for you: we build it, run it and keep improving it, so there's nothing for you to manage.\n\nYou're chatting with one right now. Look around as long as you like, and ask me anything."
+  },
+  {
+   "role": "Visitor",
+   "text": "ok"
+  },
+  {
+   "role": "Assistant",
+   "text": "Sounds good. I'm here if anything comes up."
+  },
+  {
+   "role": "Visitor",
+   "text": "what's a mirror site"
+  },
+  {
+   "role": "Assistant",
+   "text": "A Mirror Site is one of our two free ways to try ExactlyChat. We build a private replica of 5 to 10 pages of your website, with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it the way a visitor would, and share the link with your team.\n\nIt's ready within 24 hours, there's no obligation, and nothing changes on your live site. We copy only publicly available pages, never anything behind a login."
+  }
+ ],
+ "autoflags": []
+}

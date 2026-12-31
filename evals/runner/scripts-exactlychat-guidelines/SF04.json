@@ -1,0 +1,9 @@
+{
+ "id": "SF04",
+ "title": "Short factual: Do you have a free trial?",
+ "category": "short-factual",
+ "turns": [
+  "Do you have a free trial?"
+ ],
+ "challenge_turns": []
+}

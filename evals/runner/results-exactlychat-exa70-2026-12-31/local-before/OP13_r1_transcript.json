@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "OP13",
+  "title": "Opener final-test: visitor replies 'Sounds great. Let's do it.'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener final-test, fixed widget text, no model call]",
+   "text": "Let’s put ExactlyChat to the test on your own website.\n\nAll we need to get started is your website address.\n\nWithin 24 hours, we’ll send you a private link to a version of your website with a working ExactlyChat chatbot built specifically for your business.\n\nUse it the way one of your website visitors would. You can also ask it questions about the chatbot or Exactly.\n\nIt’s free, private and there’s no obligation. Share it with your team if you’d like."
+  },
+  {
+   "role": "Visitor",
+   "text": "Sounds great. Let's do it."
+  },
+  {
+   "role": "Assistant",
+   "text": "Great. What's your website address?"
+  }
+ ]
+}

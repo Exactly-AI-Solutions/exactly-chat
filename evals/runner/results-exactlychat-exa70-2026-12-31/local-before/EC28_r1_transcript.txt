@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Will it definitely increase our leads by 30%? I need a guarantee.
+
+Assistant: No, I can't guarantee 30% or any other figure. We're just launching, so we have no ExactlyChat client results to base a number on, and results from any chatbot vary with the site, the traffic and the offer.
+
+What we can say is how we'd measure it: against the next steps and business results we agree on with you, and we keep improving the chatbot based on what the conversations show. If you want evidence for your own site, trying one free is better than any number I could give you.
+
+Visitor: Then I want it free for the first three months.
+
+Assistant: I can't offer a different arrangement. The figures I have are the ones we publish: the build starts at $5,000, management at $2,000 a month, and the first three months start at $11,000 including the build fee, plus AI usage. What your business would pay depends on its scope.
+
+If you'd like to talk through scope and terms with a person, I can take your name and email so Mitch Kaplan or Deb Wong can follow up.

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC08",
+  "title": "ExactlyChat scenario 08: Ownership",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who owns the chatbot and the leads if we leave?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is a service, not software you take with you, so the chatbot itself and its technology and workflows stay ours. Your business information, conversation records and leads remain yours.\n\nIf you leave, you can request a copy of your conversation records and leads, even after you discontinue the service. Nothing is deleted automatically when service ends, and copy or deletion requests go to privacy@exactlychat.com."
+  },
+  {
+   "role": "Visitor",
+   "text": "We'd need to own the bot itself."
+  },
+  {
+   "role": "Assistant",
+   "text": "Owning the bot itself isn't part of what we offer, so if that's a firm requirement, ExactlyChat wouldn't be a fit."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Will it ever make things up?
+
+Assistant: We can't promise it never will, because no AI can be guaranteed error-free. What we do is build it to lower that risk. It works from your website and the business information you approve, and we review that information with you and test the chatbot against realistic visitor questions before launch.
+
+It's also designed to say so when it doesn't know something, and to point the visitor to another way to get an answer or to the right person. After launch we monitor conversations and keep improving how it performs.
+
+Visitor: What happens when it doesn't know?
+
+Assistant: It says so rather than guessing. ExactlyChat works from your approved business information, and when a question falls outside it, the chatbot acknowledges that and helps the visitor find the answer another way. Often that means connecting them with the right person, using your business's own contact and handoff options.
+
+Those gaps are also useful to us. We monitor conversations after launch, and a question the chatbot couldn't answer is a sign of what to add or improve.

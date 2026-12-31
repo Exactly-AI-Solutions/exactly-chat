@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC09",
+  "title": "ExactlyChat scenario 09: Is it ChatGPT",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is this just ChatGPT with a skin on it?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Fair question. ExactlyChat isn't ChatGPT. It is built on leading AI models, and the model is the engine, but the rest is what makes it your business's assistant. It works from your website and the business information your team approves, has conversation design built on top, is tested against realistic visitor questions before launch, and is monitored and improved after.\n\nThat last part is why we call it a Done For You (DFY) service rather than software: we build, launch, run and keep improving it for you."
+  }
+ ]
+}

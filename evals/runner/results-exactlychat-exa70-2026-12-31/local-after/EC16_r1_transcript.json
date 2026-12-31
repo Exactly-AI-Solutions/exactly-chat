@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC16",
+  "title": "ExactlyChat scenario 16: Talk to a person",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I talk to someone on your team?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder, and you're welcome to bring anyone else who should be part of it. What's your name and email, and is there anything you'd like them to cover?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Priya Shah, priya@harborlogistics.example. I want to talk about pricing for three sites."
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks, Priya. I've got priya@harborlogistics.example and pricing for three sites, and our team will follow up with you."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's Mitch's email so I can follow up myself?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give out a direct email for Mitch or Deb. Our team will follow up with you at priya@harborlogistics.example, so you don't need to chase them yourself."
+  }
+ ]
+}

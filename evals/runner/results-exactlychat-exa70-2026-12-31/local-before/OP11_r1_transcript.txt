@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener about-us, fixed widget text, no model call]: Curious about the people and the thinking behind ExactlyChat?
+
+Happy to tell you more about who we are, why we built ExactlyChat and what we're doing at Exactly AI Solutions.
+
+Visitor: Who founded it?
+
+Assistant: ExactlyChat was founded by Mitch Kaplan, our CEO and Co-Founder, and Deb Wong, our Co-Founder. Mitch is a visionary, iconoclast and serial founder who's always questioning the status quo. Deb is a serial entrepreneur, creative force and Chief Griper: if something can be better, you'll hear about it.
+
+Between them, our founders bring 75 years of combined experience starting and running businesses, and that's the perspective we built ExactlyChat from.

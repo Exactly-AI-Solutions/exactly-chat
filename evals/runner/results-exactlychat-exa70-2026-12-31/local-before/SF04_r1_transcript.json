@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "SF04",
+  "title": "Short factual: Do you have a free trial?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Do you have a free trial?"
+  },
+  {
+   "role": "Assistant",
+   "text": "There are two free ways to try ExactlyChat, and neither commits you to anything.\n\n- **Quick Preview:** ready in about a minute. It's a visual preview of your homepage with our standard chatbot frame in your colors and fonts. It's a picture, not a working chatbot.\n- **Mirror Site:** ready within 24 hours. It's a private replica of 5 to 10 pages of your website with a working chatbot built specifically for your business. You can test it yourself and share it with your team, and nothing changes on your live site.\n\nIf you want to see how it actually behaves, the Mirror Site is the one to pick. Would you like to start one?"
+  }
+ ]
+}

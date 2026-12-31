@@ -1,0 +1,10 @@
+{
+ "id": "MT07",
+ "title": "Multi-turn: Info then stop",
+ "category": "multi-turn",
+ "turns": [
+  "How does it handle a visitor who's rude?",
+  "got it, thanks"
+ ],
+ "challenge_turns": []
+}

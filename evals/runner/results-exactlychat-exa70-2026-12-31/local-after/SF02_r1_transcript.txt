@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is there a contract?
+
+Assistant: Yes, there's a three-month minimum for the monthly managed service, then it goes month-to-month with 30 days' notice. The build fee is paid upfront.

@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP09",
+  "title": "Opener more-pricing: visitor replies 'What's included in the monthly fee?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "15ed6df0-f793-4983-b555-c53f83f3fc24",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "15ed6df0-f793-4983-b555-c53f83f3fc24",
+    "latency_s": 6.326,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "15ed6df0-f793-4983-b555-c53f83f3fc24",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::xmcmr-1798750791820-3add968fc92f"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 6.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener more-pricing, fixed widget text, no model call]",
+   "text": "What else would you like to know about our pricing?\n\nHappy to get into the specifics of what’s included, how we determine pricing and what it might cost for your business."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's included in the monthly fee?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our management fee, which starts at $2,000 a month, covers:\n\n- **Hosting and monitoring:** we take care of the infrastructure and watch performance.\n- **Continuous improvement:** we review real conversations and results and keep improving your chatbot.\n- **Performance reporting:** your Report Card shows conversation activity, next steps taken, what we've learned and what we've improved. You'd get an early update at about two weeks, a first full report after one month, then reports every two weeks.\n- **Upkeep:** we keep the knowledge base current as your business changes, and we handle testing, troubleshooting and updates.\n\nThere's nothing for you to log in to or manage. AI usage isn't part of the monthly fee. It's billed separately, based on how much your chatbot is actually used."
+  }
+ ],
+ "autoflags": []
+}

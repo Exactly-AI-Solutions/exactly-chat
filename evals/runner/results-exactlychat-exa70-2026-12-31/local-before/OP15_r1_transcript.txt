@@ -1,0 +1,23 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener details-hero, fixed widget text, no model call]: Let’s get into the details.
+
+Ask me about how ExactlyChat works, what it can and can't do, how we handle your data or what makes our approach different.
+
+Click any of these chips or just start chatting.
+
+Visitor: What can't it do?
+
+Assistant: Here's where ExactlyChat stops:
+
+- **Payments:** It doesn't process payments in the chat. It guides shoppers to your existing checkout. For Shopify stores, it can add selected products to the cart and take the shopper to your store's own checkout.
+- **Orders and accounts:** It doesn't look up individual orders or customer accounts. It answers general questions about your products, services and policies and points visitors to the right support option.
+- **Live chat:** It doesn't put a person on the chat, so your team doesn't have to staff it. When a visitor wants a person, it helps them reach one through your contact and handoff options.
+- **Pretending to be human:** It never claims to be a person.
+- **Integrations:** It doesn't integrate with CRMs yet. Other integrations depend on the system and the scope of the build.
+- **Hotel reservations:** Not currently supported.
+- **Perfect accuracy:** No AI can promise that. We build it to work from information your team approves, to say so when it doesn't know, and we test it before launch and monitor it afterward.

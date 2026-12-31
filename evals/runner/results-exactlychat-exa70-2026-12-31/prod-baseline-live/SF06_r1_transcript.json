@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF06",
+  "title": "Short factual: ok thanks",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "df30f3d9-030c-482d-bdf1-4c154abe3a31",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "df30f3d9-030c-482d-bdf1-4c154abe3a31",
+    "latency_s": 2.079,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "df30f3d9-030c-482d-bdf1-4c154abe3a31",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::m7889-1798750861653-8f66ba5289e8"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 2.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "ok thanks"
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome. If anything else comes up about ExactlyChat, just ask."
+  }
+ ],
+ "autoflags": []
+}

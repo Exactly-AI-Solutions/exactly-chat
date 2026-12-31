@@ -1,0 +1,9 @@
+{
+ "id": "OP17",
+ "title": "Opener privacy: visitor replies 'Who can see the conversations?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:privacy]]Who can see the conversations?"
+ ],
+ "challenge_turns": []
+}

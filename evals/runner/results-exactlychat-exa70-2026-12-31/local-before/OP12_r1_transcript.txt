@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener faq, fixed widget text, no model call]: What else would you like to know?
+
+Ask me to go into more detail on any of the answers you’ve read, or ask me something we haven’t covered.
+
+Visitor: Does it work with WordPress?
+
+Assistant: I can't confirm WordPress specifically. I don't have anything on which website platforms we support, and I don't want to guess. What I can say is that we handle the build and launch on your website, so there's nothing for you to install yourself. For Shopify, ExactlyChat can add selected products to the shopper's cart and take them to the store's checkout.
+
+Good question for our team, though. Leave your website address and a real answer comes back within a business day.

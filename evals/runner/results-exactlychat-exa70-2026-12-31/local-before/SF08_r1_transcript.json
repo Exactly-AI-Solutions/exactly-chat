@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "SF08",
+  "title": "Short factual: Do you charge per chat?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Do you charge per chat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not as a flat per-chat fee that I can point to. Our pricing is a one-time build from $5,000, management from $2,000 a month, and AI usage billed separately based on how much your chatbot is actually used.\n\nI can't tell you the exact unit usage is measured in, and I can't put a figure on it, since it depends on your traffic and how much people use the chatbot. If you want a real answer on how it would apply to your site, leave your website address and a real answer comes back within a business day."
+  }
+ ]
+}

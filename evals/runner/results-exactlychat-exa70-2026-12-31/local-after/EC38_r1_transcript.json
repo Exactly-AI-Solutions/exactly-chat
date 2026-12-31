@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC38",
+  "title": "ExactlyChat scenario 38: Greeting reply and cold start",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Sounds great. Let's do it."
+  },
+  {
+   "role": "Assistant",
+   "text": "We'll start with a free Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business. Nothing changes on your live site. What's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Actually, can you tell me more first?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course. What would you like to know? I can cover how it works, what it costs, how your data is handled, or anything else about ExactlyChat."
+  }
+ ]
+}

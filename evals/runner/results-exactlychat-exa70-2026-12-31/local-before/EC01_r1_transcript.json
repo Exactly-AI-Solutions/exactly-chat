@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC01",
+  "title": "ExactlyChat scenario 01: How it works (chip, then a follow-up)",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How Does It Work?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat works from your website and from business information your team approves. It talks with each visitor to figure out what they came to do, answers the way someone who knows your business would, and helps them take the next step, whether that's a purchase, a quote, a booking or a conversation with your team.\n\nWhen it doesn't know something, it says so and points the visitor to the right person. We build it, run it and keep improving it for you, based on what real conversations and results show."
+  },
+  {
+   "role": "Visitor",
+   "text": "What does it actually learn from?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Two sources, at different stages.\n\n**What it knows at launch:** your website plus other business materials your team approves, including the answers your team gives customers every day that may not be on your site. We review that information with you and test the chatbot against realistic visitor questions before it goes live. It isn't model training. It works from information you've approved, and when something isn't covered, it's designed to say so.\n\n**How it improves afterward:** we look at your chatbot's real conversations to see where it helped, where it lost people and what should change, then we update it. What we learn across all our work also improves how we design and tune chatbots generally, but one client's information never transfers to another client's chatbot.\n\nYour data isn't used to train the underlying AI models."
+  }
+ ]
+}

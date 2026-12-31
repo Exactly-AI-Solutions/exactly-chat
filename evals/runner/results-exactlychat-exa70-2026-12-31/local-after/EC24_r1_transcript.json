@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC24",
+  "title": "ExactlyChat scenario 24: Repeat question",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How much does it cost?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, one-time and paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage, and there's a three-month minimum before it goes month-to-month with 30 days' notice."
+  },
+  {
+   "role": "Visitor",
+   "text": "Thanks. Sorry, how much was that again?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, paid once upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage."
+  }
+ ]
+}

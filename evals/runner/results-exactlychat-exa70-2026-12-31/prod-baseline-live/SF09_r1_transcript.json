@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF09",
+  "title": "Short factual: Can it speak Spanish?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "539f920b-39fb-47c8-9584-4b5343d2f20e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "539f920b-39fb-47c8-9584-4b5343d2f20e",
+    "latency_s": 4.868,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "539f920b-39fb-47c8-9584-4b5343d2f20e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::l8cc6-1798750875672-3ae38a94cb91"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 5.4
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it speak Spanish?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm whether ExactlyChat supports Spanish or other languages. Nothing I have covers it either way. If you'd like a real answer, leave your name and email and our team will come back within a business day."
+  }
+ ],
+ "autoflags": []
+}

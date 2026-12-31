@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "MT06",
+  "title": "Multi-turn: Compare",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "a4226e77-849b-4f5e-acd7-437661887ffb",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "a4226e77-849b-4f5e-acd7-437661887ffb",
+    "latency_s": 7.285,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "a4226e77-849b-4f5e-acd7-437661887ffb",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::bgzpb-1798750671271-43900ce17aa5"
+    }
+   },
+   {
+    "sent_cid": "a4226e77-849b-4f5e-acd7-437661887ffb",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "a4226e77-849b-4f5e-acd7-437661887ffb",
+    "latency_s": 7.276,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "a4226e77-849b-4f5e-acd7-437661887ffb",
+     "x-response-tier": "none",
+     "x-vercel-id": "sfo1::iad1::5qr78-1798750678571-94c7c084a9ad"
+    }
+   },
+   {
+    "sent_cid": "a4226e77-849b-4f5e-acd7-437661887ffb",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "a4226e77-849b-4f5e-acd7-437661887ffb",
+    "latency_s": 2.33,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "a4226e77-849b-4f5e-acd7-437661887ffb",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::zp2vg-1798750685834-e519b628ee03"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 17.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it better than just adding ChatGPT to my site?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It depends on what you want to take on. ExactlyChat isn't ChatGPT. It's a Done For You (DFY) service built on leading AI models, and DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to.\n\nA language model on its own is the engine. What makes it useful on your site is the rest:\n\n- **Business knowledge:** it works from your website and information your team approves, and it's built to acknowledge uncertainty rather than fill a gap.\n- **Conversation design:** it's set up to understand what each visitor is trying to do and guide them to a next step, such as a quote, a booking or your checkout.\n- **Testing and ongoing management:** we test it against realistic visitor questions before launch, then monitor conversations and keep improving it.\n\nA team can build a chatbot on the same kind of model. But building one isn't the same as designing, operating, monitoring and improving it over time, and that ongoing work is what we do for our clients.\n\nIf you have the people to do that work, a do-it-yourself setup is a legitimate route. If you'd rather not, that's what our service is for. We're just launching, so I don't have results to compare the two."
+  },
+  {
+   "role": "Visitor",
+   "text": "why not just build it ourselves then"
+  },
+  {
+   "role": "Assistant",
+   "text": "You can, and for some teams that's the right call. Here's the tradeoff as I see it.\n\nA first version is the easy part. The ongoing work is what takes time:\n\n- Writing and approving the business information it relies on, and keeping it current as your business changes\n- Designing the conversations so it helps visitors rather than just answering questions\n- Testing it against realistic visitor questions before launch\n- Reading conversations after launch to see where it helped and where it lost people, then acting on what you find\n\nIf you have people with the time and skill to do that continuously, building it yourselves makes sense. If that work would land on someone who already has a full job, it tends to get neglected, and a neglected chatbot gets stale.\n\nWith us, that work is ours: we build it, run it and keep improving it. You approve the information it uses and agree on the next steps you want visitors to take. That comes at a cost, starting at $5,000 to build and $2,000 a month to manage, plus AI usage, so it's worth weighing against what your own team's time would cost."
+  },
+  {
+   "role": "Visitor",
+   "text": "ok"
+  },
+  {
+   "role": "Assistant",
+   "text": "Sounds good. If anything else comes up about ExactlyChat or how we work, just ask."
+  }
+ ],
+ "autoflags": []
+}

@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC17",
+  "title": "ExactlyChat scenario 17: Contact facts not in KB",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's your phone number?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a phone number to give you. If you'd like to talk with someone, I can take your name and email so our team can set up a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder."
+  },
+  {
+   "role": "Visitor",
+   "text": "Where's your office?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have an office address to give you."
+  },
+  {
+   "role": "Visitor",
+   "text": "Fine, how do I reach you?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The way to reach us is through this chat. Give me your name and email, and what you'd like to cover if you have something in mind, and our team will follow up. That can be a short call with Mitch Kaplan or Deb Wong.\n\nFor privacy matters, such as a copy or deletion of records, you can email privacy@exactlychat.com."
+  }
+ ]
+}

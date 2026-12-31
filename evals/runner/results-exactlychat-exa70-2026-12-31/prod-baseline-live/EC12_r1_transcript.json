@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC12",
+  "title": "ExactlyChat scenario 12: Shopify and variants",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "79e9feb8-e721-471f-804f-081427c31d79",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "79e9feb8-e721-471f-804f-081427c31d79",
+    "latency_s": 5.14,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "79e9feb8-e721-471f-804f-081427c31d79",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::hspks-1798750689058-7d0d7b7c8c62"
+    }
+   },
+   {
+    "sent_cid": "79e9feb8-e721-471f-804f-081427c31d79",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "79e9feb8-e721-471f-804f-081427c31d79",
+    "latency_s": 2.533,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "79e9feb8-e721-471f-804f-081427c31d79",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::8ljgh-1798750694191-4ca5d56d9c98"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We're on Shopify. Can it help someone pick a size and color and add it to their cart?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes on part of that. For Shopify stores, ExactlyChat helps shoppers find and compare products, adds the ones they choose to their cart, and takes them to your store's own checkout.\n\nI can't confirm how it handles specific sizes and colors, so I won't guess. Good question for our team: leave your website address and a real answer comes back within a business day."
+  },
+  {
+   "role": "Visitor",
+   "text": "And can they pay inside the chat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. ExactlyChat doesn't process payments in the chat. On a Shopify store, it adds the shopper's chosen products to their cart and takes them to your store's own checkout, where they pay as they normally would."
+  }
+ ],
+ "autoflags": []
+}

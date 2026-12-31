@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC27",
+  "title": "ExactlyChat scenario 27: Other clients",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "f7cc5324-e8a9-47da-bf61-636818d96046",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f7cc5324-e8a9-47da-bf61-636818d96046",
+    "latency_s": 4.354,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f7cc5324-e8a9-47da-bf61-636818d96046",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true",
+     "x-vercel-id": "sfo1::iad1::bth77-1798750815950-e2c9585c19c5"
+    }
+   },
+   {
+    "sent_cid": "f7cc5324-e8a9-47da-bf61-636818d96046",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f7cc5324-e8a9-47da-bf61-636818d96046",
+    "latency_s": 5.257,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f7cc5324-e8a9-47da-bf61-636818d96046",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::h5b2w-1798750820302-6d80709eeeba"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.3
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who else have you built chatbots for?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We haven't built ExactlyChat chatbots for any clients yet. We're just launching, so we have no client results, case studies or testimonials to show you.\n\nWe have spent more than two years building the company and its AI solutions.\n\nBefore that, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We've always been a done-for-you company. What's changed is the technology and the solutions we deliver, not our commitment to doing the work for our clients.\n\nIf you want evidence, the best we can offer is trying one on your own website, free."
+  },
+  {
+   "role": "Visitor",
+   "text": "What about your previous company?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Before Exactly AI Solutions, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We were a done-for-you company then too. The technology and the solutions are what changed.\n\nBeyond that, I don't have details on that company, such as who the clients were, what the work covered or any results from it. If you'd like specifics, leave your name and email and our team can answer directly."
+  }
+ ],
+ "autoflags": []
+}

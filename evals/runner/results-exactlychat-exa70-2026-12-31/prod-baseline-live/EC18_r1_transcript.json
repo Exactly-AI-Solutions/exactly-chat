@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC18",
+  "title": "ExactlyChat scenario 18: Timeline",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "6d3462a9-592b-471f-8e54-b180d4a7a789",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "6d3462a9-592b-471f-8e54-b180d4a7a789",
+    "latency_s": 2.245,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "6d3462a9-592b-471f-8e54-b180d4a7a789",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::hxbpj-1798750753843-208c361c0cf4"
+    }
+   },
+   {
+    "sent_cid": "6d3462a9-592b-471f-8e54-b180d4a7a789",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "6d3462a9-592b-471f-8e54-b180d4a7a789",
+    "latency_s": 4.48,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "6d3462a9-592b-471f-8e54-b180d4a7a789",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::l2nln-1798750756087-0cd85676074f"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 7.2
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How long until it's live on our site?"
+  },
+  {
+   "role": "Assistant",
+   "text": "A production chatbot typically launches about three weeks after signing, depending on scope."
+  },
+  {
+   "role": "Visitor",
+   "text": "And how fast can I try one first?"
+  },
+  {
+   "role": "Assistant",
+   "text": "There are two free ways. A Quick Preview takes about a minute: it's a visual preview of your homepage with our standard chatbot frame in your colors and fonts, but it's a picture, not a working chatbot. A Mirror Site is ready within 24 hours: a private replica of 5 to 10 pages of your site with a working chatbot you can test and share with your team. Neither changes your live website.\n\nIf you'd like to try the Mirror Site, give me your website address and we'll get started."
+  }
+ ],
+ "autoflags": []
+}

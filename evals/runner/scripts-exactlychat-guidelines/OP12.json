@@ -1,0 +1,9 @@
+{
+ "id": "OP12",
+ "title": "Opener faq: visitor replies 'Does it work with WordPress?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:faq]]Does it work with WordPress?"
+ ],
+ "challenge_turns": []
+}

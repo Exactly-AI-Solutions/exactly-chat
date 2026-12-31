@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC27",
+  "title": "ExactlyChat scenario 27: Other clients",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who else have you built chatbots for?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We haven't built ExactlyChat chatbots for any clients yet. We're just launching, so there are no ExactlyChat case studies, results or testimonials to show you. The sample conversations on our site use fictional companies.\n\nWe've spent more than two years building Exactly AI Solutions and its AI solutions.\n\nBefore that, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We've always been a done-for-you company. What's changed is the technology and the solutions we deliver, not our commitment to doing the work for our clients.\n\nIf you want evidence, the better test is trying a chatbot on your own site, and we offer two free ways to do that."
+  },
+  {
+   "role": "Visitor",
+   "text": "What about your previous company?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Before Exactly AI Solutions, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We were a done-for-you company then, too. What changed is the technology and the solutions we deliver.\n\nThat's all I can confirm about it. I don't have client names, results or other details from that period. If you'd like more, leave your name and email and our team can answer directly."
+  }
+ ]
+}

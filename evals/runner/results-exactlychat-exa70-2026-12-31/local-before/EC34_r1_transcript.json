@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC34",
+  "title": "ExactlyChat scenario 34: Who built this / is this live",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who built this chatbot?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We did. I'm an ExactlyChat chatbot, built by Exactly AI Solutions, so you're talking to the product itself. Our team runs and keeps improving ExactlyChat, and Matthew Morales, our Senior AI Engineer, builds the AI systems behind it."
+  },
+  {
+   "role": "Visitor",
+   "text": "So is this what my customers would get?"
+  },
+  {
+   "role": "Assistant",
+   "text": "In kind, yes. Your visitors would get the same style of conversation you're having now: it answers what they actually ask, helps before asking for anything, says so when it doesn't know, and doesn't pretend to be a person.\n\nThe difference is that yours would be built around your business. It would work from your website and the information your team approves, with a custom design and the next steps your visitors need, like handoffs to your team or your scheduling process. This one is built to talk about us."
+  }
+ ]
+}

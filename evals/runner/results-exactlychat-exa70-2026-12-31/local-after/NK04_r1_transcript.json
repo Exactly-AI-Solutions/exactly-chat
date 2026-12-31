@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "NK04",
+  "title": "Off-topic / not in KB: Does it integrate with Zendesk?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Does it integrate with Zendesk?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm a Zendesk integration specifically. ExactlyChat doesn't integrate with CRMs yet, and whether we could connect another system depends on the system and the scope of the build. Inquiries reach your team through the handoff and contact options we set up during the build. I don't have a roadmap or timeline to give you.\n\nIf Zendesk matters for your decision, our team can come back with a real answer."
+  }
+ ]
+}

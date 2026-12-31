@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "OP09",
+  "title": "Opener more-pricing: visitor replies 'What's included in the monthly fee?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener more-pricing, fixed widget text, no model call]",
+   "text": "What else would you like to know about our pricing?\n\nHappy to get into the specifics of what’s included, how we determine pricing and what it might cost for your business."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's included in the monthly fee?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our management fee, from $2,000 a month, covers hosting, monitoring, continuous improvement based on your results, and performance reporting. AI usage isn't part of it and is billed separately."
+  }
+ ]
+}

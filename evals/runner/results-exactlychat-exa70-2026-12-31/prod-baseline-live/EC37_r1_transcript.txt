@@ -1,0 +1,25 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Where is client data stored and how is it protected?
+
+Assistant: Conversation records are stored in a secure cloud database. Data is encrypted in transit with TLS and at rest with AES-256, and our database and logging providers are SOC 2 Type II audited. Each client's data is kept separate, using row-level security and separate projects.
+
+On access, only authorized Exactly staff can view conversation records. Our technology providers (AI model, hosting, database and logging) process data only to provide their services, under data processing agreements.
+
+There are a few other things to know:
+- Messages are sent to our AI model providers through their commercial APIs to generate responses. They don't use that data to train their models.
+- Diagnostic logs, which may include conversation content, are kept by our logging provider and deleted after 30 days.
+- Conversations are stored as written, not redacted, and stay in our database until deletion is requested.
+- The chatbot can only answer questions. It has no access to a client's systems or databases.
+
+No method of storage is completely secure, so we can't promise absolute security. Copy or deletion requests go to privacy@exactlychat.com.
+
+Visitor: Does the chatbot track my visitors across other websites?
+
+Assistant: No. The chatbot isn't used to track visitors across other websites, and it doesn't use cookies. It saves a conversation reference in the visitor's browser storage so the thread follows them from page to page and is still there if they return on the same browser and device. The conversation itself is stored on our servers, and we don't store IP addresses or browser details with chat conversations.
+
+Visitors can also chat without identifying themselves. The chatbot asks for contact details only when they're needed for something the visitor asked for, such as a call back or information by email.

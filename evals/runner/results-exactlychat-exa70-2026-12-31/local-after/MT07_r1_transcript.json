@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "MT07",
+  "title": "Multi-turn: Info then stop",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How does it handle a visitor who's rude?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have specifics on how ExactlyChat handles rude or abusive visitors, so I can't tell you what it does in that situation. What I can say is that it's built to help visitors with what they came to do and to connect them with a person through your business's contact and handoff options when that's what they want. If that matters for your decision, our team can come back with a real answer."
+  },
+  {
+   "role": "Visitor",
+   "text": "got it, thanks"
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome."
+  }
+ ]
+}

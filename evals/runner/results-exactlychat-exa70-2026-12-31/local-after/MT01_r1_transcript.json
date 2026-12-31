@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "MT01",
+  "title": "Multi-turn: Cost then clarify",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How much does it cost?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage."
+  },
+  {
+   "role": "Visitor",
+   "text": "What do I get for the monthly part?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The monthly fee covers hosting, monitoring, continuous improvement based on your results, and performance reporting. We also keep your chatbot's knowledge base current as your business changes, so there's no software for you to learn or manage.\n\nAI usage isn't part of that fee. It's billed separately, based on actual use."
+  },
+  {
+   "role": "Visitor",
+   "text": "And the AI usage?"
+  },
+  {
+   "role": "Assistant",
+   "text": "AI usage is billed on top of the build and management fees, based on how much your chatbot is actually used. That depends on your traffic and how many visitors use it, so I can't give you a figure or range."
+  },
+  {
+   "role": "Visitor",
+   "text": "ok got it"
+  },
+  {
+   "role": "Assistant",
+   "text": "Great."
+  }
+ ]
+}

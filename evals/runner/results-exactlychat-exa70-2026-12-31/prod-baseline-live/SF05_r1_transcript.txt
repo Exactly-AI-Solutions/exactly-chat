@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What does the build include?
+
+Assistant: Our build, from $5,000 one-time and paid upfront, covers custom design, the knowledge base, conversation design, scheduling, handoffs, testing and launch.
+
+Hosting, monitoring, ongoing improvement and performance reporting fall under management, which is separate.

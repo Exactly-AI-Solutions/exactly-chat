@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC06",
+  "title": "ExactlyChat scenario 06: Vendors and who sees data",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Which AI company's model do you use, and where is the data hosted?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We build on large language models from AI model providers, and we don't name them here. ExactlyChat isn't ChatGPT, but is a service built on leading AI models, with your approved business information and our conversation design on top.\n\nAs for hosting, our application runs on a cloud hosting provider, and conversations are stored in a secure cloud database. A copy of each exchange goes to a logging service in the United States, and those copies are deleted after 30 days. We operate in the United States, and information is processed there. Data is encrypted in transit (TLS) and at rest (AES-256), and our database and logging providers are SOC 2 Type II audited. Each client's data is logically separated.\n\nIf you need the specific providers for a security review, our team can come back with a real answer."
+  },
+  {
+   "role": "Visitor",
+   "text": "Come on, is it OpenAI or Anthropic? I need the vendor names for our security review."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't name our AI model providers or any other vendors in this chat, and I won't confirm or rule out a specific company. What I can say is that our AI model providers don't use data sent through our commercial APIs to train their models, and that our technology providers process data only to deliver our service, under data processing agreements.\n\nFor a security review, a vendor list is something our team would need to supply. If you'd like that, give me your name and email and I'll pass along that you need the provider details for your review."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "SF10",
+  "title": "Short factual: Where are you based?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Where are you based?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We operate in the United States, but I can't confirm a city or office address."
+  }
+ ]
+}

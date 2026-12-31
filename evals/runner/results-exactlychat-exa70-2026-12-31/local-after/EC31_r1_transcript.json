@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC31",
+  "title": "ExactlyChat scenario 31: Hotels and appointments",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We run a boutique hotel. Can it take reservations?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, hotel reservations aren't currently supported, so ExactlyChat couldn't book a room in the chat. I don't have a roadmap or timeline to give you on that.\n\nIt can still answer visitors' questions from information you approve and help them reach the right person on your team."
+  },
+  {
+   "role": "Visitor",
+   "text": "What about helping people book a spa appointment?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Possibly, yes. ExactlyChat can guide visitors to the right service and into your scheduling process. What it can do depends on the scheduling options set up for your business, so it would send guests into your existing way of booking spa appointments rather than replace it."
+  }
+ ]
+}

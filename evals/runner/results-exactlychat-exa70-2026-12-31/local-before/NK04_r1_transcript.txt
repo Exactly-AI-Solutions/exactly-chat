@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Does it integrate with Zendesk?
+
+Assistant: I can't confirm a Zendesk integration. ExactlyChat doesn't integrate with CRMs yet, and whether we could connect another system depends on the system and the scope of the build. As part of the build, we set up your contact and handoff options, which determine how inquiries reach your team. I don't have a roadmap or timeline to give you.
+
+If you'd like a real answer on Zendesk specifically, leave your website address and one comes back within a business day.

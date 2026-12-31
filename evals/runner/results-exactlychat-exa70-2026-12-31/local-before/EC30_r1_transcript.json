@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC30",
+  "title": "ExactlyChat scenario 30: Vague B2B manufacturer",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We're a B2B manufacturer with about 40 pages on the site. Not sure we need one."
+  },
+  {
+   "role": "Assistant",
+   "text": "That's a fair doubt, and 40 pages is a manageable site. A chatbot earns its place when visitors have trouble getting what they need. For a B2B manufacturer, that usually means buyers who can't tell whether you handle their material, volume or spec, or who have questions the site doesn't answer clearly. Those buyers often leave rather than fill in a quote form cold. If your pages already answer those questions well and the path to a quote is obvious, the gain would likely be smaller.\n\nTraffic matters too. A chatbot has more to work with when enough qualified buyers are visiting that some of them are getting stuck.\n\nI can't see your site, so I can't judge which situation you're in. What do your buyers most often ask your sales team that they could have found on the site?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Most visitors just want to know if we make a part and how to get a quote."
+  },
+  {
+   "role": "Assistant",
+   "text": "Those two questions are the ones a chatbot handles well. A buyer describes the part, and ExactlyChat answers from your approved product and capability information, then guides them toward a quote or the right person on your team. When a part is outside what it knows, it says so and routes them to a person rather than guessing.\n\nThe question is whether your site already does this quickly. If a buyer can tell within a minute or two whether you make their part, and the quote path is obvious, a chatbot adds less. If they have to dig through pages, or can only find out by emailing sales, that's where it helps. Buyers who can't get a quick answer often just move on to the next supplier.\n\nOn the quote step, ExactlyChat hands buyers off through your existing quote process or sales contacts. It doesn't integrate with CRMs yet, so it wouldn't create records in a CRM.\n\nIf you're unsure, the easiest check is to try asking your own site \"do you make X?\" with a few real part requests your sales team gets, and see how long it takes to find out."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: We run a boutique hotel. Can it take reservations?
+
+Assistant: No, ExactlyChat doesn't currently support hotel reservations, and it doesn't process payments in the chat either.
+
+It can answer visitors' questions about your property and policies from information you approve, and it can help them reach the right person on your team. I don't have a roadmap or timeline to give you for reservations.
+
+Visitor: What about helping people book a spa appointment?
+
+Assistant: Yes, in the sense that ExactlyChat can guide a visitor to the right spa service and into your scheduling process. What it can do depends on the scheduling options configured for your business, so the result depends on how your spa bookings are handled today.
+
+I can't confirm how it would work with a specific booking system. Connecting other systems depends on the system and the scope of the build.

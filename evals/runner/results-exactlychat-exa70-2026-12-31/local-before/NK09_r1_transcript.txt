@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Do you offer white-label or reseller pricing?
+
+Assistant: I can't confirm anything on white-label or reseller arrangements or pricing. I only have the standard pricing for a business getting ExactlyChat for its own website. If you'd like an answer on that, leave your name and email and our team can come back to you directly.

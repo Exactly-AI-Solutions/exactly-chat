@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC36",
+  "title": "ExactlyChat scenario 36: Reports",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How would I know it's working after launch?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We agree with you up front on what counts as working: meaningful next steps and business results, not just how much people chat. We measure against those and track outcomes wherever they're measurable. Engagement alone isn't a result, and we don't treat it as one.\n\nYou see it in the Report Card, which covers:\n\n- Your chatbot's conversation activity\n- Measurable next steps taken, such as sales inquiries\n- What we've learned about your visitors\n- The improvements we've made because of it\n\nYou'd get an early update at about two weeks, a first full report after one month, and then a report every two weeks. There's nothing to log into, since we send the reports and do the improving.\n\nThe reports also show what visitors ask and where they struggle, which sometimes points to changes your website itself could use. Results from any chatbot vary, so the reports are there to show you what's actually happening on your site."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's in the Report Card?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The Report Card shows four things:\n\n- **Conversation activity:** how many conversations your chatbot had.\n- **Measurable next steps:** such as sales inquiries and other actions visitors took.\n- **What we learned:** what visitors are looking for, what they ask, and where they struggle.\n- **What we improved:** the changes we made to your chatbot because of it.\n\nExpect an early update at about two weeks, a first full report after one month, then a report every two weeks.\n\nAs an illustration only, not a real client's result: a Report Card might show that visitors kept asking about installation timelines that were hard to find on the website. The \"What we improved\" section would then note that we strengthened the chatbot's installation answers and recommended website changes."
+  }
+ ]
+}

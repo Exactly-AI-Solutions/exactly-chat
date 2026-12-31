@@ -24,5 +24,6 @@
    "thinking": null,
    "extra_body": {}
   }
- ]
+ ],
+ "openers_file": "../../client-config/exactlychat/widget.json"
 }

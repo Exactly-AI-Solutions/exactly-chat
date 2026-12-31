@@ -1,0 +1,9 @@
+{
+ "id": "OP01",
+ "title": "Opener navigation-test: visitor replies 'Sounds great. Let's do it.'",
+ "category": "opener",
+ "turns": [
+  "[[opener:navigation-test]]Sounds great. Let's do it."
+ ],
+ "challenge_turns": []
+}

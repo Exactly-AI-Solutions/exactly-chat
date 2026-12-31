@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC04",
+  "title": "ExactlyChat scenario 04: I hate chatbots",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I Hate Chatbots. Why Is Yours Different?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Fair. Most chatbots deflect: scripted answers, guesses when they don't know, and an email ask before they've helped.\n\nOurs is built to help visitors get what they came for. It works from business information the client approves, says so when it doesn't know something, and only asks for contact details when someone needs them for something they asked for. It never pretends to be a person, and a human team runs it, reads the conversations and keeps improving it."
+  },
+  {
+   "role": "Visitor",
+   "text": "Prove it."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't hand you results. We're just launching, so there are no ExactlyChat client numbers or testimonials to show, and results from any chatbot vary.\n\nWhat I can offer is evidence you can check yourself. You're talking to an ExactlyChat chatbot right now, so test me: ask something awkward, ask something I shouldn't know, and see whether I say so.\n\nA better test is one built for your own business. We'll make you a free Mirror Site, a private replica of 5 to 10 pages of your website with a working chatbot, ready within 24 hours. Nothing changes on your live site, and there's no obligation. If you want one, send me your website address."
+  }
+ ]
+}

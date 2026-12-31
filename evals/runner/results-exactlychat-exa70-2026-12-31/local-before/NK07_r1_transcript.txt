@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Do you have an API I can use?
+
+Assistant: I can't confirm that. Nothing I have covers a public API for ExactlyChat. It's a service we build, run and improve for you rather than software you integrate yourself. It doesn't connect to CRMs yet, and other integrations depend on the system and the scope of the build.
+
+Good question, though. If you leave your name and email, and what you'd want to connect, our team can come back with a real answer.

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC32",
+  "title": "ExactlyChat scenario 32: Quick Preview vs Mirror Site",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's the difference between the quick preview and the private working test?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The Quick Preview shows how ExactlyChat could look, and the private working test, which we call a Mirror Site, lets you actually try it.\n\nThe Quick Preview takes about a minute. It's a visual preview of your homepage with our standard chatbot frame in your colors and fonts. It's a picture, not a working chatbot.\n\nThe Mirror Site is ready within 24 hours. It's a private replica of 5 to 10 pages of your website with a working chatbot built specifically for your business using your business information. You can use it the way a visitor would and share it with your team. Both are free, and neither changes your live website."
+  },
+  {
+   "role": "Visitor",
+   "text": "Will either one change my live website?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, neither one touches your live website. The Mirror Site is a separate private copy, and the Quick Preview is just a visual. We only use publicly available pages, and nothing behind a login."
+  }
+ ]
+}

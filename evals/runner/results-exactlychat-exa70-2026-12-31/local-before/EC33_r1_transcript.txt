@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Our site has about 800 pages. Can it cope?
+
+Assistant: Yes. Large, complex websites are one of the things ExactlyChat is built for. We build a knowledge base around your products, services and the website content that matters, so visitors get answers and are taken straight to the right pages without searching through hundreds of them.
+
+We tailor the scope to your business, and coverage depends on the information you provide and approve. With 800 pages, part of the work is deciding which content the chatbot should draw on, plus the answers your team gives every day that may not be on the site at all.
+
+Visitor: How do you keep it accurate when our info changes?
+
+Assistant: Updating it is our job, and it's part of the management fee, not an add-on. When your business changes, we update the information your chatbot uses, and we agree with you up front on how important information is kept current. There's no software for you to log in to or manage.
+
+We also watch for drift. We monitor conversations after launch, and the Report Card shows what we learned and what we improved, so gaps or outdated answers get caught from real visitor questions as well as from changes you tell us about.
+
+No AI can be guaranteed error-free. The chatbot works from information your team approves, and when it doesn't know something, it's designed to say so and point the visitor to the right person rather than guess.

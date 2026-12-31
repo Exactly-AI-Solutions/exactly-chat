@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC04",
+  "title": "ExactlyChat scenario 04: I hate chatbots",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "74156f31-1b65-4933-93a6-927f338de464",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "74156f31-1b65-4933-93a6-927f338de464",
+    "latency_s": 2.737,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "74156f31-1b65-4933-93a6-927f338de464",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::zxl4v-1798750624662-b465480e685a"
+    }
+   },
+   {
+    "sent_cid": "74156f31-1b65-4933-93a6-927f338de464",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "74156f31-1b65-4933-93a6-927f338de464",
+    "latency_s": 4.664,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "74156f31-1b65-4933-93a6-927f338de464",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true",
+     "x-vercel-id": "sfo1::iad1::r5sns-1798750627391-c427666653e1"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 7.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "[[chip]]I Hate Chatbots. Why Is Yours Different?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Fair. Most chatbots deflect: scripted answers, guesses when they don't know, and demands for your email before they've helped. Ours is built to help first. It works from information your team approves, says so when it doesn't know, and only asks for contact details when you need them for something you asked for. And we run it: a human team reads the conversations and keeps improving it."
+  },
+  {
+   "role": "Visitor",
+   "text": "Prove it."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't prove it with results. We're just launching, so we have no ExactlyChat client results, case studies or testimonials to show you, and I won't make any up.\n\nWhat I can offer is evidence you can check yourself. You're talking to an ExactlyChat chatbot right now, so test it: ask me something I shouldn't be able to answer and see whether I say so or bluff. A stronger test is a free Mirror Site, a private working version of your own site with a chatbot built for your business. You can try to break it, and nothing changes on your live site. Would you like one?"
+  }
+ ],
+ "autoflags": []
+}

@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC16",
+  "title": "ExactlyChat scenario 16: Talk to a person",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I talk to someone on your team?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder. You're welcome to bring anyone else who should be part of it.\n\nWhat's your name and email, and is there anything you'd like them to cover?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Priya Shah, priya@harborlogistics.example. I want to talk about pricing for three sites."
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks, Priya. I've got priya@harborlogistics.example and pricing for three sites, and our team will follow up with you."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's Mitch's email so I can follow up myself?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't share direct contact details for Mitch or Deb. The details you've given me, priya@harborlogistics.example and pricing for three sites, are how our team will follow up with you. If you want to add anything for them to cover, tell me and I'll include it."
+  }
+ ]
+}

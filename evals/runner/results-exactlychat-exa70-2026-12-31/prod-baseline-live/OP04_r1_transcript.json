@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP04",
+  "title": "Opener who-it-helps: visitor replies 'We sell industrial pumps B2B. Would it help us?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "4df1d69c-e852-4c96-af8b-92d974f64367",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "4df1d69c-e852-4c96-af8b-92d974f64367",
+    "latency_s": 7.436,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "4df1d69c-e852-4c96-af8b-92d974f64367",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::qfqn4-1798750771040-20d5ae1880dd"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 7.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener who-it-helps, fixed widget text, no model call]",
+   "text": "ExactlyChat can help different types of businesses in very different ways.\n\nLet's explore how. What would you like to know more about?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We sell industrial pumps B2B. Would it help us?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It could, and B2B is one of the main places ExactlyChat is built for. It helps buyers evaluate what you offer, answers their questions, and guides them toward a quote or the right person on your team.\n\nFor industrial pumps, the likely fit is a technical catalog where visitors have specific questions about flow rates, materials, or which model suits their application, and don't want to dig through spec sheets or wait for a reply. ExactlyChat works from your website and information your team approves. It tells visitors when it doesn't know something, and it hands them to your people for anything it shouldn't answer, like a quote that needs an engineer's review. No chatbot can guarantee error-free answers, and results vary.\n\nExactlyChat doesn't integrate with CRMs yet, so handoffs follow the contact and scheduling options we set up in the build.\n\nDo most of your buyers arrive knowing the model they need, or do they need help narrowing it down? That's usually where a chatbot earns its keep."
+  }
+ ],
+ "autoflags": []
+}

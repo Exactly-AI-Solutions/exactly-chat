@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "OP05",
+  "title": "Opener sample-conversations: visitor replies 'Need a bit more info.'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener sample-conversations, fixed widget text, no model call]",
+   "text": "You’ve seen the examples. Now let’s see how ExactlyChat handles conversations about your business.\n\nWithin 24 hours, we’ll send you a link to a private, 5–10 page replica of your website with a working ExactlyChat chatbot built specifically for your business.\n\nUse it the way one of your website visitors would. You can also ask it questions about the chatbot or Exactly.\n\nIt’s free, private and there’s no obligation. Nothing changes on your existing website. Share it with your team if you’d like.\n\nHow does that sound?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Need a bit more info."
+  },
+  {
+   "role": "Assistant",
+   "text": "Happy to help. What would you like to know about the Mirror Site, or about ExactlyChat in general?"
+  }
+ ]
+}

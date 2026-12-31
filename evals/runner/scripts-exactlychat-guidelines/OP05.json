@@ -1,0 +1,9 @@
+{
+ "id": "OP05",
+ "title": "Opener sample-conversations: visitor replies 'Need a bit more info.'",
+ "category": "opener",
+ "turns": [
+  "[[opener:sample-conversations]]Need a bit more info."
+ ],
+ "challenge_turns": []
+}

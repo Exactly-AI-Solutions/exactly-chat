@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is my customer data used to train AI models?
+
+Assistant: No. We don't use client data to train large language models, and our AI model providers don't use data sent through our commercial APIs to train their models.
+
+We do analyze conversations to improve your chatbot and our services. Across clients, we use only aggregated or appropriately de-identified insights, and we never share one client's confidential business information, identifiable conversations or leads with another.
+
+Visitor: So do you read my visitors' conversations?
+
+Assistant: Yes, our team does. We review conversations to see where your chatbot helped, where it lost people and what should change. That feeds the improvements we make and what goes into your Report Card.
+
+Access is limited: only authorized Exactly staff can view stored conversations. Our technology providers process the data only to provide their services. Conversations are stored as written and aren't redacted, so anything a visitor types, including contact details, is kept as they typed it.

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "MT07",
+  "title": "Multi-turn: Info then stop",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How does it handle a visitor who's rude?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a specific policy to give you on abusive or rude visitors, so I won't guess at one. What I can say is that the conversation design is part of every build. ExactlyChat is also designed to help visitors reach the right person whenever that's what they need or want, which is often what's behind a frustrated tone.\n\nIf you'd like a real answer on how it would handle that for your business, leave your website address and a real answer comes back within a business day."
+  },
+  {
+   "role": "Visitor",
+   "text": "got it, thanks"
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome. If anything else comes up, ask away."
+  }
+ ]
+}

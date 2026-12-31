@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC12",
+  "title": "ExactlyChat scenario 12: Shopify and variants",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We're on Shopify. Can it help someone pick a size and color and add it to their cart?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat works with Shopify. It helps shoppers find and compare products, adds the ones they choose to their cart, and takes them to your store's own checkout.\n\nI can't confirm how it handles selecting a specific size or color. If that matters for your decision, our team can come back with a real answer."
+  },
+  {
+   "role": "Visitor",
+   "text": "And can they pay inside the chat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. Payment doesn't happen in the chat. For Shopify stores, ExactlyChat adds the selected products to the cart and takes shoppers straight to your store's own checkout, where they pay."
+  }
+ ]
+}

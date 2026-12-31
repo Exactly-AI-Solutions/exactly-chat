@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: We run a small Shopify store, about 40 products. Is this overkill for us?
+
+Assistant: It might be. With 40 products, shoppers can usually browse the whole catalog on their own, so a chatbot matters most if they have a lot of questions before buying: which product fits them, how items differ, shipping and returns. If most of your customers already know what they want when they arrive, it probably isn't a priority yet.
+
+It's also a real commitment for a small store. Our build starts at $5,000, and management starts at $2,000 a month, plus AI usage billed separately. I can't promise it would pay for itself, since results from any chatbot vary.
+
+Visitor: What would I actually need to do on my side?
+
+Assistant: Not much. Your part is to help us understand your business, approve the information the chatbot uses, and agree on the next steps you want visitors to take, such as going to your checkout or reaching your team. We handle the design, build, launch and ongoing management, so there's no software to learn and nothing to log into.
