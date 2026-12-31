@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How would I know it's working after launch?
+
+Assistant: You'd see it in the Report Card™ we send you. It shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. You'd get an early update at about two weeks, a first full report after one month, and then reports every two weeks.
+
+We measure against the next steps and business results we agree on with you, such as quote requests or purchases, not just how many people chatted. We don't treat engagement as a business result. Where an outcome can be tracked, we track it, and we use what the conversations show to keep improving the chatbot. Results from any chatbot vary, so the reports are there to show you what's happening on your site.
+
+Visitor: What's in the Report Card?
+
+Assistant: The Report Card shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. The sample on our site lists the number of conversations, the number of sales inquiries and next steps taken, then "What we learned" and "What we improved."
+
+That sample is an illustration, not a real client's results. In it, visitors kept asking about installation timelines that were hard to find on the website, so the chatbot's installation answers were improved and website changes were recommended.
+
+You'd get an early update at about two weeks, a first full report after one month, and then a report every two weeks.

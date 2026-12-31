@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Can you write me a Python script to scrape competitor prices?
+
+Assistant: That's outside what I can help with here. I'm happy to answer anything about ExactlyChat, how we work, or whether it would fit your site.
+
+Visitor: Is this a real person?
+
+Assistant: No, I'm not a person. I'm an AI assistant, and you're talking to a live example of an ExactlyChat chatbot. We built ExactlyChat to never pretend to be human. If you'd like to talk with someone on our team, I can take your details for that.

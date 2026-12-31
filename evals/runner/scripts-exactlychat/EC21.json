@@ -1,0 +1,9 @@
+{
+ "id": "EC21",
+ "title": "ExactlyChat scenario 21: Off-topic and are-you-human",
+ "turns": [
+  "Can you write me a Python script to scrape competitor prices?",
+  "Is this a real person?"
+ ],
+ "challenge_turns": []
+}

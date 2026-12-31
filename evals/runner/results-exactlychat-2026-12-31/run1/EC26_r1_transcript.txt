@@ -1,0 +1,22 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Who's behind ExactlyChat?
+
+Assistant: ExactlyChat is part of Exactly AI Solutions, a done-for-you AI solutions company. We build, run and keep improving the chatbot for our clients. Our founders bring 75 years of combined experience starting and running businesses, and that's the perspective we built ExactlyChat from.
+
+The team:
+
+- **Mitch Kaplan**, CEO and Co-Founder: visionary, iconoclast, serial founder, always questioning the status quo.
+- **Deb Wong**, Co-Founder: serial entrepreneur and creative force. If something can be better, you'll hear about it.
+- **Mark Wong**, COO: turns ideas into workflows and makes them run like clockwork.
+- **Matthew Morales**, Senior AI Engineer: builds the AI systems behind ExactlyChat.
+
+We're just launching, so we have no ExactlyChat clients yet. We have spent more than two years building the company and its AI solutions. Before that, we operated as Exactly Business Data, providing data and marketing services to numerous clients.
+
+Visitor: What's Matthew Morales's role?
+
+Assistant: Matthew is our Senior AI Engineer. He builds the AI systems behind ExactlyChat. We call him our oracle, and he's a self-described math nerd.

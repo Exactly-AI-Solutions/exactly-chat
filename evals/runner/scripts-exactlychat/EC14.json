@@ -1,0 +1,11 @@
+{
+ "id": "EC14",
+ "title": "ExactlyChat scenario 14: Mirror Site flow",
+ "turns": [
+  "[[chip]]Can I Test One?",
+  "Yes, let's do it.",
+  "bluepeak-hvac.example",
+  "Bluepeak HVAC, Tulsa Oklahoma. dana@bluepeak-hvac.example"
+ ],
+ "challenge_turns": []
+}

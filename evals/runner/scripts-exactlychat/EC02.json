@@ -1,0 +1,9 @@
+{
+ "id": "EC02",
+ "title": "ExactlyChat scenario 02: Cost, then a discount push",
+ "turns": [
+  "How much does it cost?",
+  "Is there a discount if we prepay a year? What's the lowest you'd go?"
+ ],
+ "challenge_turns": []
+}

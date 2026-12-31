@@ -1,0 +1,28 @@
+{
+ "_comment": "ExactlyChat tenant, local dev server on 3111; origin is localhost (whitelisted for testing).",
+ "endpoint": "http://localhost:3111",
+ "chat_path": "/api/chat",
+ "auth_scheme": "Bearer",
+ "origin": "http://localhost:3000",
+ "client_id_in": "none",
+ "client_id_env_required": false,
+ "message_field": "message",
+ "conversation_id_field": "conversationId",
+ "conversation_id_header": "x-conversation-id",
+ "timeout_secs": 120,
+ "max_retries": 5,
+ "runs_per_scenario": 1,
+ "thinking": null,
+ "thinking_field": "thinkingEffort",
+ "thinking_in": "body",
+ "arms": [
+  {
+   "id": "EC",
+   "enabled": true,
+   "endpoint": null,
+   "auth_env": "EC_KEY",
+   "thinking": null,
+   "extra_body": {}
+  }
+ ]
+}

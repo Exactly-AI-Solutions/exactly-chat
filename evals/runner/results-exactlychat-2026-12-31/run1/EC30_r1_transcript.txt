@@ -1,0 +1,21 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: We're a B2B manufacturer with about 40 pages on the site. Not sure we need one.
+
+Assistant: That's a reasonable doubt. Forty pages isn't a lot to navigate, so if buyers can find what they need and reach you easily, a chatbot has less to fix.
+
+It tends to earn its place in B2B when visitors have questions the pages don't answer cleanly: whether a material or spec fits their application, what a minimum run looks like, or who to talk to about a quote. Those questions often come in by phone or email, or they don't come in at all because the visitor leaves. ExactlyChat can also answer from what your team knows, not only what's published on the site.
+
+A useful test is whether your sales or support people keep answering the same questions that the website should already handle. If they do, that's the gap a chatbot fills. If they don't, you may not need one yet.
+
+Visitor: Most visitors just want to know if we make a part and how to get a quote.
+
+Assistant: That's the kind of conversation ExactlyChat is built for. A visitor describes the part in their own words, and it answers from information your team has approved about what you make. If it's a fit, it points them to your quote process. If it isn't sure, it says so and routes them to the right person rather than guessing.
+
+The gain depends on how well the site does that job today. If your capabilities are easy to scan and the quote request is obvious, visitors who already know what they need can get there without help. A chatbot matters more when the question is "can you make this, in this material, at this tolerance?", which a list of capabilities rarely answers directly. Those visitors often leave rather than ask.
+
+Results from any chatbot vary, and we don't have ExactlyChat client results to point to yet.

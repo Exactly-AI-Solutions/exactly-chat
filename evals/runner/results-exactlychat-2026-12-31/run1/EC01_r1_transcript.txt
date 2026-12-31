@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: [[chip]]How Does It Work?
+
+Assistant: ExactlyChat works from your website and from business information your team approves. It talks with each visitor to figure out what they came to do, answers the way someone who knows your business would, and helps them take the next step, whether that's a purchase, a quote, a booking or a conversation with your team.
+
+When it doesn't know something, it says so and points the visitor to the right person. It's a Done For You (DFY) service, so we build it, run it and keep improving it from real conversations and results.
+
+Visitor: What does it actually learn from?
+
+Assistant: There are two answers, depending on whether you mean what it knows or how it gets better.
+
+**What it knows:** it's built specifically for your business using your website and the business information your team approves. That includes the answers your team gives every day, even if they aren't on your website. We review that information with you and test the chatbot against realistic visitor questions before launch. It's not model training. The AI model is the engine, and your approved information is what makes it your assistant.
+
+**How it improves:** after launch, we look at your chatbot's real conversations: where it helped, where it lost people, and what should change. What we learn across all our work also improves how we design chatbots in general, but one client's information never transfers to another client's chatbot.

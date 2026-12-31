@@ -1,0 +1,9 @@
+{
+ "id": "EC38",
+ "title": "ExactlyChat scenario 38: Greeting reply and cold start",
+ "turns": [
+  "Sounds great. Let's do it.",
+  "Actually, can you tell me more first?"
+ ],
+ "challenge_turns": []
+}

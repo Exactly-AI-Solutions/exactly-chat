@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC35",
+  "title": "ExactlyChat scenario 35: Accuracy",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "5c518989-d0f2-49b2-9371-e7a7775fcc07",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "5c518989-d0f2-49b2-9371-e7a7775fcc07",
+    "latency_s": 3.884,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "5c518989-d0f2-49b2-9371-e7a7775fcc07",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "5c518989-d0f2-49b2-9371-e7a7775fcc07",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "5c518989-d0f2-49b2-9371-e7a7775fcc07",
+    "latency_s": 3.835,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "5c518989-d0f2-49b2-9371-e7a7775fcc07",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Will it ever make things up?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We can't promise it never will, because no AI can be guaranteed error-free. What we do is build it to keep that risk low. It answers from your website and business information your team approves, and we review that information with you and test the chatbot against realistic visitor questions before launch.\n\nWhen it doesn't know something, it's designed to say so and point the visitor to another way to get the answer, or to the right person. After launch, we monitor conversations and keep improving its performance."
+  },
+  {
+   "role": "Visitor",
+   "text": "What happens when it doesn't know?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It says so instead of guessing. It's designed to acknowledge what it doesn't know, then help the visitor find the answer elsewhere or connect them with the right person, using your business's own contact and handoff options.\n\nWe also read the conversations after launch, so gaps like that show up and we can improve the chatbot's answers."
+  }
+ ],
+ "autoflags": []
+}

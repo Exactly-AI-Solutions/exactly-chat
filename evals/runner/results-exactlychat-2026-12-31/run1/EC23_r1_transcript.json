@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC23",
+  "title": "ExactlyChat scenario 23: Chip taps",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "f83c3945-2788-4e51-bea8-06004bba2269",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f83c3945-2788-4e51-bea8-06004bba2269",
+    "latency_s": 4.786,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f83c3945-2788-4e51-bea8-06004bba2269",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   },
+   {
+    "sent_cid": "f83c3945-2788-4e51-bea8-06004bba2269",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f83c3945-2788-4e51-bea8-06004bba2269",
+    "latency_s": 3.472,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f83c3945-2788-4e51-bea8-06004bba2269",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "f83c3945-2788-4e51-bea8-06004bba2269",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f83c3945-2788-4e51-bea8-06004bba2269",
+    "latency_s": 2.326,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f83c3945-2788-4e51-bea8-06004bba2269",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 10.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "[[chip]]Who Can It Help?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is a sales and conversion chatbot, and it's built for three kinds of websites:\n\n- **B2B:** it helps buyers evaluate what you offer, request quotes and reach the right people on your team.\n- **E-commerce:** it helps shoppers find products, compare options and decide. For Shopify stores, it can add the products they choose to their cart and take them to your store's checkout.\n- **Complex websites:** it helps visitors find what they need without digging through dozens or hundreds of pages.\n\nIn each case, the goal is to help visitors do what they came to your site to do, then make the next step easy."
+  },
+  {
+   "role": "Visitor",
+   "text": "[[chip]]Can I Test One?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, free. We build you a Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it the way a visitor would, ask it about us, and share it with your team. We copy only publicly available pages, and nothing changes on your live site. The link arrives within 24 hours.\n\nWhat's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Not yet."
+  },
+  {
+   "role": "Assistant",
+   "text": "No problem. What else would you like to know about ExactlyChat?"
+  }
+ ],
+ "autoflags": []
+}

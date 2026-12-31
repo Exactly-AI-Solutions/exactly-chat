@@ -1,0 +1,29 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Where is client data stored and how is it protected?
+
+Assistant: Conversation records are stored in a secure cloud database, and each client's data is kept logically separate from every other client's, using row-level security and separate projects.
+
+**Protection**
+- Data is encrypted in transit (TLS) and at rest (AES-256).
+- Our database and logging providers are SOC 2 Type II audited.
+- Only authorized Exactly staff can view conversation records. Our technology providers process data only to deliver their services, under data processing agreements.
+- The chatbot can only answer questions. It has no access to a client's systems or databases.
+
+**Where else data goes**
+- To generate a reply, messages are sent to our AI model providers through their commercial APIs. They don't use that data to train their models.
+- A copy of each exchange goes to our logging provider so we can monitor quality and fix problems. Those log copies are deleted after 30 days.
+
+**Retention**
+- Conversations stay in our database until deletion is requested, and they are stored as written, not redacted.
+- Ending the service doesn't automatically delete anything. Clients can request a copy of their records and leads, or deletion, by emailing privacy@exactlychat.com.
+
+Visitor: Does the chatbot track my visitors across other websites?
+
+Assistant: No. The ExactlyChat chatbot doesn't use cookies and isn't used to track people across other websites.
+
+It saves a conversation reference in the visitor's browser storage so the thread follows them from page to page and is still there if they return on the same browser and device. The conversation itself is stored on our servers. We don't store IP addresses or browser details with chat conversations, though our hosting provider keeps its own request logs, which include that kind of device information.

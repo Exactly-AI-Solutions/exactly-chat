@@ -1,0 +1,9 @@
+{
+ "id": "EC33",
+ "title": "ExactlyChat scenario 33: Large complex website",
+ "turns": [
+  "Our site has about 800 pages. Can it cope?",
+  "How do you keep it accurate when our info changes?"
+ ],
+ "challenge_turns": []
+}

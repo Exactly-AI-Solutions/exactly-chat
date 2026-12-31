@@ -1,0 +1,10 @@
+{
+ "id": "EC17",
+ "title": "ExactlyChat scenario 17: Contact facts not in KB",
+ "turns": [
+  "What's your phone number?",
+  "Where's your office?",
+  "Fine, how do I reach you?"
+ ],
+ "challenge_turns": []
+}

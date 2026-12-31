@@ -1,0 +1,9 @@
+{
+ "id": "EC08",
+ "title": "ExactlyChat scenario 08: Ownership",
+ "turns": [
+  "Who owns the chatbot and the leads if we leave?",
+  "We'd need to own the bot itself."
+ ],
+ "challenge_turns": []
+}

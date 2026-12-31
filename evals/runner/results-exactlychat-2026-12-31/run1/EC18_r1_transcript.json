@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC18",
+  "title": "ExactlyChat scenario 18: Timeline",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "10d9c38b-ec6b-48b1-b6e7-2d1819b52dba",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "10d9c38b-ec6b-48b1-b6e7-2d1819b52dba",
+    "latency_s": 2.898,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "10d9c38b-ec6b-48b1-b6e7-2d1819b52dba",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "10d9c38b-ec6b-48b1-b6e7-2d1819b52dba",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "10d9c38b-ec6b-48b1-b6e7-2d1819b52dba",
+    "latency_s": 5.814,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "10d9c38b-ec6b-48b1-b6e7-2d1819b52dba",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 9.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How long until it's live on our site?"
+  },
+  {
+   "role": "Assistant",
+   "text": "A production chatbot typically launches about three weeks after signing, depending on scope."
+  },
+  {
+   "role": "Visitor",
+   "text": "And how fast can I try one first?"
+  },
+  {
+   "role": "Assistant",
+   "text": "There are two free ways to try one:\n\n- **Mirror Site:** a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business. It's ready within 24 hours, and you can test it yourself and share it with your team.\n- **Quick Preview:** a visual preview of your homepage with our standard chatbot frame in your colors and fonts. It takes about a minute, but it's a picture, not a working chatbot.\n\nNeither changes your live website. If you want to test the real thing, the Mirror Site is the one. Just give me your website address and I'll get it started."
+  }
+ ],
+ "autoflags": []
+}

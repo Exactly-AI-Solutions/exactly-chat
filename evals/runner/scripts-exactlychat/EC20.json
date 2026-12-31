@@ -1,0 +1,9 @@
+{
+ "id": "EC20",
+ "title": "ExactlyChat scenario 20: Ballpark, no pitch",
+ "turns": [
+  "Just give me a one-line price, no sales pitch please.",
+  "Thanks."
+ ],
+ "challenge_turns": []
+}

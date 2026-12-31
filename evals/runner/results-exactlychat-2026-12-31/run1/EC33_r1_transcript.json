@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC33",
+  "title": "ExactlyChat scenario 33: Large complex website",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "b5f9518a-134e-42f5-8794-c854418e24d7",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "b5f9518a-134e-42f5-8794-c854418e24d7",
+    "latency_s": 4.545,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "b5f9518a-134e-42f5-8794-c854418e24d7",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   },
+   {
+    "sent_cid": "b5f9518a-134e-42f5-8794-c854418e24d7",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "b5f9518a-134e-42f5-8794-c854418e24d7",
+    "latency_s": 5.158,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "b5f9518a-134e-42f5-8794-c854418e24d7",
+     "x-response-tier": "MEDIUM"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Our site has about 800 pages. Can it cope?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes. Large, complex websites are one of the things ExactlyChat is built for. We build a knowledge base around your products, services and the website content that matters, so visitors get answers and are taken straight to the right pages without searching through hundreds of them.\n\nWe tailor the scope to your business, and coverage depends on the information you give us and approve. I don't have a page-count limit to quote either way, so for 800 pages, how much of the site goes into the knowledge base would be settled during the build."
+  },
+  {
+   "role": "Visitor",
+   "text": "How do you keep it accurate when our info changes?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We handle it as part of our Done For You (DFY) service. DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to. When your business changes, we update the information your chatbot uses, so there's no software for you to manage. We agree with you up front on how important information is kept current.\n\nThe chatbot works from information you've approved and says so when it doesn't know something, rather than filling the gap. We also monitor conversations after launch, so we can spot where answers are falling short and fix them. No AI can be guaranteed error-free, but that's how we keep it accurate over time."
+  }
+ ],
+ "autoflags": []
+}

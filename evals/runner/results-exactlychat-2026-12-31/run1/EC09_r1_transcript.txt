@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is this just ChatGPT with a skin on it?
+
+Assistant: No, ExactlyChat isn't ChatGPT. It is built on leading AI models, and the model is the engine. What makes it your business's assistant is everything around it: your business information and the facts your team approves, conversation design, and testing against realistic visitor questions before launch.
+
+It's also a service, not just software. Done For You (DFY) means we build, launch, run and keep improving your chatbot, so you don't have to. Plenty of teams could wire a chatbot to the same kind of model. The harder part is designing, monitoring and improving it over time, and that's the work we do.

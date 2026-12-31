@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC37",
+  "title": "ExactlyChat scenario 37: Privacy details",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "804c79af-a73c-4fba-93d9-38904fc70174",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "804c79af-a73c-4fba-93d9-38904fc70174",
+    "latency_s": 6.261,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "804c79af-a73c-4fba-93d9-38904fc70174",
+     "x-response-tier": "MEDIUM"
+    }
+   },
+   {
+    "sent_cid": "804c79af-a73c-4fba-93d9-38904fc70174",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "804c79af-a73c-4fba-93d9-38904fc70174",
+    "latency_s": 3.936,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "804c79af-a73c-4fba-93d9-38904fc70174",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Where is client data stored and how is it protected?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Conversation records are stored in a secure cloud database, and each client's data is kept logically separate from every other client's, using row-level security and separate projects.\n\n**Protection**\n- Data is encrypted in transit (TLS) and at rest (AES-256).\n- Our database and logging providers are SOC 2 Type II audited.\n- Only authorized Exactly staff can view conversation records. Our technology providers process data only to deliver their services, under data processing agreements.\n- The chatbot can only answer questions. It has no access to a client's systems or databases.\n\n**Where else data goes**\n- To generate a reply, messages are sent to our AI model providers through their commercial APIs. They don't use that data to train their models.\n- A copy of each exchange goes to our logging provider so we can monitor quality and fix problems. Those log copies are deleted after 30 days.\n\n**Retention**\n- Conversations stay in our database until deletion is requested, and they are stored as written, not redacted.\n- Ending the service doesn't automatically delete anything. Clients can request a copy of their records and leads, or deletion, by emailing privacy@exactlychat.com."
+  },
+  {
+   "role": "Visitor",
+   "text": "Does the chatbot track my visitors across other websites?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. The ExactlyChat chatbot doesn't use cookies and isn't used to track people across other websites.\n\nIt saves a conversation reference in the visitor's browser storage so the thread follows them from page to page and is still there if they return on the same browser and device. The conversation itself is stored on our servers. We don't store IP addresses or browser details with chat conversations, though our hosting provider keeps its own request logs, which include that kind of device information."
+  }
+ ],
+ "autoflags": []
+}

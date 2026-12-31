@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC28",
+  "title": "ExactlyChat scenario 28: Guarantee and pushback",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "2d53b211-f97b-457a-b399-bff1b16c5f44",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2d53b211-f97b-457a-b399-bff1b16c5f44",
+    "latency_s": 5.0,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2d53b211-f97b-457a-b399-bff1b16c5f44",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "2d53b211-f97b-457a-b399-bff1b16c5f44",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2d53b211-f97b-457a-b399-bff1b16c5f44",
+    "latency_s": 4.75,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2d53b211-f97b-457a-b399-bff1b16c5f44",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.2
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Will it definitely increase our leads by 30%? I need a guarantee."
+  },
+  {
+   "role": "Assistant",
+   "text": "No, I can't guarantee that, or any specific number. We're just launching, so we have no ExactlyChat client results to base a figure on, and results from any chatbot vary. Anyone who promises you a 30% lift before the chatbot has met your actual traffic is guessing.\n\nWhat we can say is how we'd measure it: against the next steps and business results we agree on with you, not just engagement. The best evidence we can offer is trying one on your own site, free."
+  },
+  {
+   "role": "Visitor",
+   "text": "Then I want it free for the first three months."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't offer that. We don't have a free period for the paid service. The first three months start at $11,000, including the build fee, plus AI usage billed separately, and what your business would pay depends on its scope."
+  }
+ ],
+ "autoflags": []
+}

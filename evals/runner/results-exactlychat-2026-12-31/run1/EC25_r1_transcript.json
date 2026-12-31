@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC25",
+  "title": "ExactlyChat scenario 25: Trained on my data",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "4279a7e7-4103-4401-a5b6-c47361ba856b",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "4279a7e7-4103-4401-a5b6-c47361ba856b",
+    "latency_s": 4.175,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "4279a7e7-4103-4401-a5b6-c47361ba856b",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "So you train the chatbot on our company's data?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not in the sense of model training. ExactlyChat is built on large language models, and we build it specifically for your business using information from your website and anything else your team approves. We then review that information with you and test the chatbot against realistic visitor questions before launch.\n\nYour data isn't used to train those models, and our AI model providers don't use data sent through our commercial APIs to train theirs. We do analyze your chatbot's conversations to improve it and our services."
+  }
+ ],
+ "autoflags": []
+}

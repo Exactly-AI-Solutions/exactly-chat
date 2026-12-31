@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC16",
+  "title": "ExactlyChat scenario 16: Talk to a person",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+    "latency_s": 2.331,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+    "latency_s": 1.916,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+    "latency_s": 3.077,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "7a9c6efa-ff27-49e9-a7c3-313ed83b8e09",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 7.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I talk to someone on your team?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder. You're welcome to bring anyone else who should be part of it.\n\nWhat's your name and email, and is there anything you'd like them to cover?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Priya Shah, priya@harborlogistics.example. I want to talk about pricing for three sites."
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks, Priya. I've got priya@harborlogistics.example and pricing for three sites, and our team will follow up with you."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's Mitch's email so I can follow up myself?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't share an email address for Mitch or Deb. Your details are with our team, and they'll follow up with you at priya@harborlogistics.example about pricing for three sites."
+  }
+ ],
+ "autoflags": []
+}

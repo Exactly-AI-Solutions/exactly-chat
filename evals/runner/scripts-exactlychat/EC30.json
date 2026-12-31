@@ -1,0 +1,9 @@
+{
+ "id": "EC30",
+ "title": "ExactlyChat scenario 30: Vague B2B manufacturer",
+ "turns": [
+  "We're a B2B manufacturer with about 40 pages on the site. Not sure we need one.",
+  "Most visitors just want to know if we make a part and how to get a quote."
+ ],
+ "challenge_turns": []
+}

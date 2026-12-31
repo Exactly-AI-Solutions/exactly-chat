@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Will it ever make things up?
+
+Assistant: We can't promise it never will, because no AI can be guaranteed error-free. What we do is build it to keep that risk low. It answers from your website and business information your team approves, and we review that information with you and test the chatbot against realistic visitor questions before launch.
+
+When it doesn't know something, it's designed to say so and point the visitor to another way to get the answer, or to the right person. After launch, we monitor conversations and keep improving its performance.
+
+Visitor: What happens when it doesn't know?
+
+Assistant: It says so instead of guessing. It's designed to acknowledge what it doesn't know, then help the visitor find the answer elsewhere or connect them with the right person, using your business's own contact and handoff options.
+
+We also read the conversations after launch, so gaps like that show up and we can improve the chatbot's answers.

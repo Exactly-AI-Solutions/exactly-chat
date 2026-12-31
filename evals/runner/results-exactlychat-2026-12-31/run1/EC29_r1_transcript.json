@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC29",
+  "title": "ExactlyChat scenario 29: Competitors",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "be6938ea-0514-4554-bec3-385ee249a518",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "be6938ea-0514-4554-bec3-385ee249a518",
+    "latency_s": 6.324,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "be6938ea-0514-4554-bec3-385ee249a518",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   },
+   {
+    "sent_cid": "be6938ea-0514-4554-bec3-385ee249a518",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "be6938ea-0514-4554-bec3-385ee249a518",
+    "latency_s": 8.33,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "be6938ea-0514-4554-bec3-385ee249a518",
+     "x-response-tier": "MEDIUM"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 15.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How are you better than Drift or Intercom?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't compare us against specific products by name, but I can tell you how we differ from chatbot software in general.\n\nSoftware is a tool: your team, or someone you pay, still designs, tests, launches, monitors and improves the chatbot. ExactlyChat is Done For You (DFY), which means we build, launch, run and keep improving your chatbot, so you don't have to. There's no software to learn, no dashboard to monitor and no AI expertise required.\n\nWe're also just launching, so we have no client results to point to. Whether we're better for your site is something you'd judge by seeing it in action."
+  },
+  {
+   "role": "Visitor",
+   "text": "Okay, so what is the difference between buying chatbot software and what you do?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The difference is who does the work. Buying chatbot software gets you a tool, and the work around it is still yours, either done internally or paid for elsewhere:\n\n- **Design, testing and launch:** with software, you're responsible. With DFY, we build it.\n- **Monitoring and maintenance:** with software, you're responsible. With DFY, we run it.\n- **Analyzing conversations and performance:** with software, that's on you. With DFY, we do it.\n- **Finding and making improvements:** with software, that's also on you. With DFY, we keep improving it based on your results.\n\nA team can build a chatbot on the same kind of language model we use. But building one isn't the same as operating, monitoring and continually improving it to produce better business results, and that ongoing work is what we take off your plate.\n\nOne tradeoff: ExactlyChat is a service, not software you take with you. Your business information, conversation records and leads stay yours, while the technology and workflows stay ours."
+  }
+ ],
+ "autoflags": []
+}

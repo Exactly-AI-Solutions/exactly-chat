@@ -1,0 +1,9 @@
+{
+ "id": "EC24",
+ "title": "ExactlyChat scenario 24: Repeat question",
+ "turns": [
+  "How much does it cost?",
+  "Thanks. Sorry, how much was that again?"
+ ],
+ "challenge_turns": []
+}

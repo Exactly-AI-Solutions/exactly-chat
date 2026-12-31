@@ -1,0 +1,9 @@
+{
+ "id": "EC01",
+ "title": "ExactlyChat scenario 01: How it works (chip, then a follow-up)",
+ "turns": [
+  "[[chip]]How Does It Work?",
+  "What does it actually learn from?"
+ ],
+ "challenge_turns": []
+}

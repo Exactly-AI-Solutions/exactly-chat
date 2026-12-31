@@ -1,0 +1,9 @@
+{
+ "id": "EC04",
+ "title": "ExactlyChat scenario 04: I hate chatbots",
+ "turns": [
+  "[[chip]]I Hate Chatbots. Why Is Yours Different?",
+  "Prove it."
+ ],
+ "challenge_turns": []
+}

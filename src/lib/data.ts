@@ -177,6 +177,15 @@ function parseExactlyMeetingNote(widgetConfig: unknown): string | null {
 }
 
 /**
+ * Marks the one tenant whose client is Exactly itself (ExactlyChat sales site,
+ * 2026-12-31): prompt.ts then swaps the shared "About this assistant" section
+ * for a short note, since the KB is the source for everything about Exactly.
+ */
+function parseExactlyIsClient(widgetConfig: unknown): boolean {
+  return (widgetConfig as { exactlyIsClient?: unknown } | null)?.exactlyIsClient === true;
+}
+
+/**
  * Per-client floor for "embeddings" mode's cosine-similarity gate (route.ts,
  * `data.matchKbChunks`'s third argument). Absent = `config.retrieval.
  * similarityThreshold` (@/config), today's global 0.5 for every client.
@@ -304,6 +313,7 @@ export type ClientConfig = {
   exactlyBookingStyle: "marker" | "plain";
   examplesHeading: string;
   exactlyMeetingNote: string | null;
+  exactlyIsClient: boolean;
   embeddingsSimilarityThreshold: number | null;
   fullKbMode: boolean;
   allowThinkingEffortOverride: boolean;
@@ -416,6 +426,7 @@ export class ClientData {
       exactlyBookingStyle: parseExactlyBookingStyle(data.widget_config),
       examplesHeading: parseExamplesHeading(data.widget_config),
       exactlyMeetingNote: parseExactlyMeetingNote(data.widget_config),
+      exactlyIsClient: parseExactlyIsClient(data.widget_config),
       embeddingsSimilarityThreshold: parseEmbeddingsSimilarityThreshold(data.widget_config),
       fullKbMode: parseFullKbMode(data.widget_config),
       allowThinkingEffortOverride: parseAllowThinkingEffortOverride(data.widget_config),

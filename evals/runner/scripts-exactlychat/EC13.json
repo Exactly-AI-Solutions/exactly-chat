@@ -1,0 +1,9 @@
+{
+ "id": "EC13",
+ "title": "ExactlyChat scenario 13: Orders and accounts",
+ "turns": [
+  "Can it look up where my customer's order is?",
+  "Can it put a live agent on the chat?"
+ ],
+ "challenge_turns": []
+}

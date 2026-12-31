@@ -1,0 +1,11 @@
+{
+ "id": "EC15",
+ "title": "ExactlyChat scenario 15: Quick Preview flow",
+ "turns": [
+  "I'd like a Quick Preview.",
+  "northlinefabrication.example",
+  "Northline Fabrication, Duluth, Minnesota",
+  "How long will it take?"
+ ],
+ "challenge_turns": []
+}

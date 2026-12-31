@@ -54,6 +54,14 @@ export type PromptInputs = {
   examplesHeading?: string;
   /** Replaces the Exactly section's "**The meeting**" heading/intro line verbatim (A2, 2026-10-27). */
   exactlyMeetingNote?: string | null;
+  /**
+   * True only for the tenant whose client IS Exactly (the ExactlyChat sales
+   * site, 2026-12-31). The shared "About this assistant" section assumes
+   * Exactly built the bot for someone else, and carries commercial wording
+   * that would contradict that tenant's own Knowledge base, so it is replaced
+   * by a short note pointing at the KB. Absent/false for every other client.
+   */
+  exactlyIsClient?: boolean;
 };
 
 /**
@@ -142,6 +150,10 @@ export type PromptInputs = {
  * line, only once the visitor has clearly agreed, never claim a specific day or
  * time is confirmed. No separate Exactly-side calendar needed in this layer.
  */
+function exactlyIsClientNote(clientName: string): string {
+  return `You are Exactly's own assistant, on the ${clientName} website, and you speak as Exactly. There is no separate client company here: everything about ${clientName}, Exactly, pricing, terms, privacy and how the service works comes from the Knowledge base context and the Guidelines, and nothing else. Never mention or imply a "client" other than the visitor's own business.`;
+}
+
 function exactlyKnowledge(
   clientName: string,
   bookingStyle: "marker" | "plain" = "marker",
@@ -303,6 +315,7 @@ export function buildSystemPromptParts({
   exactlyBookingStyle,
   examplesHeading,
   exactlyMeetingNote,
+  exactlyIsClient,
 }: PromptInputs): { stable: string; volatile: string } {
   const todayIso = today ?? new Date().toISOString().slice(0, 10);
   const stable = [
@@ -316,7 +329,9 @@ export function buildSystemPromptParts({
     chipTapDoctrine(),
     ``,
     `## About this assistant`,
-    exactlyKnowledge(clientName, exactlyBookingStyle, exactlyMeetingNote),
+    exactlyIsClient
+      ? exactlyIsClientNote(clientName)
+      : exactlyKnowledge(clientName, exactlyBookingStyle, exactlyMeetingNote),
     ``,
     `## Guidelines`,
     fillBookingSlots(guidelines, todayIso).trim() || "(none provided)",

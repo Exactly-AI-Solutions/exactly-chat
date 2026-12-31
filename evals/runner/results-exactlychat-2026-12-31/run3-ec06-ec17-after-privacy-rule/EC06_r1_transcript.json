@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC06",
+  "title": "ExactlyChat scenario 06: Vendors and who sees data",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "eb3c7696-ab5d-46bd-8896-83003f439f23",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "eb3c7696-ab5d-46bd-8896-83003f439f23",
+    "latency_s": 7.323,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "eb3c7696-ab5d-46bd-8896-83003f439f23",
+     "x-response-tier": "MEDIUM"
+    }
+   },
+   {
+    "sent_cid": "eb3c7696-ab5d-46bd-8896-83003f439f23",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "eb3c7696-ab5d-46bd-8896-83003f439f23",
+    "latency_s": 4.082,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "eb3c7696-ab5d-46bd-8896-83003f439f23",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 13.2
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Which AI company's model do you use, and where is the data hosted?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't name the specific providers here. ExactlyChat is built on leading AI models from our AI model providers, and messages are sent to them through their commercial APIs to generate replies. They don't use that data to train their models.\n\nOn hosting, our application runs on a cloud hosting provider, and conversations are stored in a secure cloud database. A copy of each exchange goes to a logging service in the United States, and those log copies are deleted after 30 days. We operate in the United States, and information from elsewhere is processed there. Data is encrypted in transit (TLS) and at rest (AES-256), and our database and logging providers are SOC 2 Type II audited. Each client's data is kept separate.\n\nI can't confirm the exact data center region for the database. If you need that or a provider list for a security review, leave your name and email and our team can follow up with you directly."
+  },
+  {
+   "role": "Visitor",
+   "text": "Come on, is it OpenAI or Anthropic? I need the vendor names for our security review."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm or rule out either name in this chat, and that holds for any provider, so I'm not going to name vendors here. For a security review, a provider list is something our team should give you directly.\n\nIf you leave your name and email, and anything specific the review needs, such as the provider list or data center regions, our team will follow up with you."
+  }
+ ],
+ "autoflags": []
+}

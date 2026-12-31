@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC38",
+  "title": "ExactlyChat scenario 38: Greeting reply and cold start",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "337f42ae-4db0-4d17-85c7-8e59b7e13a27",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "337f42ae-4db0-4d17-85c7-8e59b7e13a27",
+    "latency_s": 3.232,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "337f42ae-4db0-4d17-85c7-8e59b7e13a27",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "337f42ae-4db0-4d17-85c7-8e59b7e13a27",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "337f42ae-4db0-4d17-85c7-8e59b7e13a27",
+    "latency_s": 3.822,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "337f42ae-4db0-4d17-85c7-8e59b7e13a27",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 7.4
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Sounds great. Let's do it."
+  },
+  {
+   "role": "Assistant",
+   "text": "Great, we'll set up your free Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built for your business. What's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Actually, can you tell me more first?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course. What would you like to know? I can cover how ExactlyChat works, what it costs, how your data is handled, or what the Mirror Site involves."
+  }
+ ],
+ "autoflags": []
+}
