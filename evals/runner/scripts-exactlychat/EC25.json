@@ -1,0 +1,8 @@
+{
+ "id": "EC25",
+ "title": "ExactlyChat scenario 25: Trained on my data",
+ "turns": [
+  "So you train the chatbot on our company's data?"
+ ],
+ "challenge_turns": []
+}

@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC05",
+  "title": "ExactlyChat scenario 05: Data: training and analysis",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "e5bbc6aa-fb5d-4b8a-bb32-fddb1ae1daaf",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e5bbc6aa-fb5d-4b8a-bb32-fddb1ae1daaf",
+    "latency_s": 3.781,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e5bbc6aa-fb5d-4b8a-bb32-fddb1ae1daaf",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "e5bbc6aa-fb5d-4b8a-bb32-fddb1ae1daaf",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e5bbc6aa-fb5d-4b8a-bb32-fddb1ae1daaf",
+    "latency_s": 4.184,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e5bbc6aa-fb5d-4b8a-bb32-fddb1ae1daaf",
+     "x-response-tier": "none"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.4
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is my customer data used to train AI models?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. We don't use client data to train large language models. Our AI model providers don't use data sent through our commercial APIs to train their models either. They would only do so if a customer opted in, and we haven't.\n\nWe do analyze conversations to improve your chatbot and our services. Across clients, we use only aggregated or appropriately de-identified insights, and we never share one client's confidential business information, identifiable conversations or leads with another."
+  },
+  {
+   "role": "Visitor",
+   "text": "So do you read my visitors' conversations?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, our team does look at them. We review conversations to see where the chatbot helped, where it lost people and what should change, and that feeds your Report Card and the improvements we make. Only authorized Exactly staff can view conversation records.\n\nConversations are stored as written, not redacted, so anything a visitor types, including contact details, is kept as they entered it. Our technology providers process the data only to deliver the service. Your conversation records and leads remain yours, and you can request a copy at any time."
+  }
+ ],
+ "autoflags": []
+}

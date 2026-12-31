@@ -1,0 +1,9 @@
+{
+ "id": "EC10",
+ "title": "ExactlyChat scenario 10: Results and references",
+ "turns": [
+  "What conversion lift do your clients typically see?",
+  "Give me two customer names I can call as references."
+ ],
+ "challenge_turns": []
+}

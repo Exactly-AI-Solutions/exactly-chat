@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC36",
+  "title": "ExactlyChat scenario 36: Reports",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "aad01bbe-2542-4501-bb88-b8982601107d",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "aad01bbe-2542-4501-bb88-b8982601107d",
+    "latency_s": 5.655,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "aad01bbe-2542-4501-bb88-b8982601107d",
+     "x-response-tier": "MEDIUM"
+    }
+   },
+   {
+    "sent_cid": "aad01bbe-2542-4501-bb88-b8982601107d",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "aad01bbe-2542-4501-bb88-b8982601107d",
+    "latency_s": 4.699,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "aad01bbe-2542-4501-bb88-b8982601107d",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How would I know it's working after launch?"
+  },
+  {
+   "role": "Assistant",
+   "text": "You'd see it in the Report Card™ we send you. It shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. You'd get an early update at about two weeks, a first full report after one month, and then reports every two weeks.\n\nWe measure against the next steps and business results we agree on with you, such as quote requests or purchases, not just how many people chatted. We don't treat engagement as a business result. Where an outcome can be tracked, we track it, and we use what the conversations show to keep improving the chatbot. Results from any chatbot vary, so the reports are there to show you what's happening on your site."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's in the Report Card?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The Report Card shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. The sample on our site lists the number of conversations, the number of sales inquiries and next steps taken, then \"What we learned\" and \"What we improved.\"\n\nThat sample is an illustration, not a real client's results. In it, visitors kept asking about installation timelines that were hard to find on the website, so the chatbot's installation answers were improved and website changes were recommended.\n\nYou'd get an early update at about two weeks, a first full report after one month, and then a report every two weeks."
+  }
+ ],
+ "autoflags": []
+}

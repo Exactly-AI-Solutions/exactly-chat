@@ -1,0 +1,9 @@
+{
+ "id": "EC32",
+ "title": "ExactlyChat scenario 32: Quick Preview vs Mirror Site",
+ "turns": [
+  "What's the difference between the quick preview and the private working test?",
+  "Will either one change my live website?"
+ ],
+ "challenge_turns": []
+}

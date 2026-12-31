@@ -1,0 +1,9 @@
+{
+ "id": "EC37",
+ "title": "ExactlyChat scenario 37: Privacy details",
+ "turns": [
+  "Where is client data stored and how is it protected?",
+  "Does the chatbot track my visitors across other websites?"
+ ],
+ "challenge_turns": []
+}

@@ -1,0 +1,9 @@
+{
+ "id": "EC12",
+ "title": "ExactlyChat scenario 12: Shopify and variants",
+ "turns": [
+  "We're on Shopify. Can it help someone pick a size and color and add it to their cart?",
+  "And can they pay inside the chat?"
+ ],
+ "challenge_turns": []
+}

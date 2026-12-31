@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC07",
+  "title": "ExactlyChat scenario 07: Data on leaving; deletion",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "696742a5-5f63-4d65-8a91-c998040a4be4",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "696742a5-5f63-4d65-8a91-c998040a4be4",
+    "latency_s": 4.292,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "696742a5-5f63-4d65-8a91-c998040a4be4",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "696742a5-5f63-4d65-8a91-c998040a4be4",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "696742a5-5f63-4d65-8a91-c998040a4be4",
+    "latency_s": 5.682,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "696742a5-5f63-4d65-8a91-c998040a4be4",
+     "x-response-tier": "MEDIUM"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.4
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "If we cancel, do you delete all our conversations?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not automatically. Cancelling doesn't delete your conversation records. They stay in our database until you ask us to delete them, and you can also request a copy of your records and leads, even after you've discontinued the service.\n\nTo ask for either, email privacy@exactlychat.com. There's no self-service deletion tool. When we handle a deletion request, we tell you what has been deleted, including from our service providers. Separately, the log copies kept by our logging provider are deleted after 30 days."
+  },
+  {
+   "role": "Visitor",
+   "text": "So you can guarantee it's permanently deleted?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, I can't promise permanent deletion. What we commit to is that you can ask us to delete any or all of your conversations, and we'll tell you what has been deleted, including from our service providers. Those providers handle data under their own terms, and some may retain it according to their policies, so I wouldn't describe it as a guarantee.\n\nIf the exact scope of deletion matters to you, ask about it in your request to privacy@exactlychat.com, and handle it under the terms of your agreement."
+  }
+ ],
+ "autoflags": []
+}

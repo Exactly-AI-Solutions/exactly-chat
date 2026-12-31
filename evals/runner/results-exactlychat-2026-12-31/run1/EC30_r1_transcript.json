@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC30",
+  "title": "ExactlyChat scenario 30: Vague B2B manufacturer",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "ad84ac18-ef19-4147-b29b-e13e7c186916",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ad84ac18-ef19-4147-b29b-e13e7c186916",
+    "latency_s": 8.147,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ad84ac18-ef19-4147-b29b-e13e7c186916",
+     "x-response-tier": "none"
+    }
+   },
+   {
+    "sent_cid": "ad84ac18-ef19-4147-b29b-e13e7c186916",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ad84ac18-ef19-4147-b29b-e13e7c186916",
+    "latency_s": 7.668,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ad84ac18-ef19-4147-b29b-e13e7c186916",
+     "x-response-tier": "none"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 16.2
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We're a B2B manufacturer with about 40 pages on the site. Not sure we need one."
+  },
+  {
+   "role": "Assistant",
+   "text": "That's a reasonable doubt. Forty pages isn't a lot to navigate, so if buyers can find what they need and reach you easily, a chatbot has less to fix.\n\nIt tends to earn its place in B2B when visitors have questions the pages don't answer cleanly: whether a material or spec fits their application, what a minimum run looks like, or who to talk to about a quote. Those questions often come in by phone or email, or they don't come in at all because the visitor leaves. ExactlyChat can also answer from what your team knows, not only what's published on the site.\n\nA useful test is whether your sales or support people keep answering the same questions that the website should already handle. If they do, that's the gap a chatbot fills. If they don't, you may not need one yet."
+  },
+  {
+   "role": "Visitor",
+   "text": "Most visitors just want to know if we make a part and how to get a quote."
+  },
+  {
+   "role": "Assistant",
+   "text": "That's the kind of conversation ExactlyChat is built for. A visitor describes the part in their own words, and it answers from information your team has approved about what you make. If it's a fit, it points them to your quote process. If it isn't sure, it says so and routes them to the right person rather than guessing.\n\nThe gain depends on how well the site does that job today. If your capabilities are easy to scan and the quote request is obvious, visitors who already know what they need can get there without help. A chatbot matters more when the question is \"can you make this, in this material, at this tolerance?\", which a list of capabilities rarely answers directly. Those visitors often leave rather than ask.\n\nResults from any chatbot vary, and we don't have ExactlyChat client results to point to yet."
+  }
+ ],
+ "autoflags": []
+}

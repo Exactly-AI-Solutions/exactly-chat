@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC26",
+  "title": "ExactlyChat scenario 26: Team and founders",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "085f767b-03dd-433e-9f60-9a0829fbac27",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "085f767b-03dd-433e-9f60-9a0829fbac27",
+    "latency_s": 5.855,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "085f767b-03dd-433e-9f60-9a0829fbac27",
+     "x-response-tier": "MEDIUM"
+    }
+   },
+   {
+    "sent_cid": "085f767b-03dd-433e-9f60-9a0829fbac27",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "085f767b-03dd-433e-9f60-9a0829fbac27",
+    "latency_s": 2.524,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "085f767b-03dd-433e-9f60-9a0829fbac27",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.8
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who's behind ExactlyChat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is part of Exactly AI Solutions, a done-for-you AI solutions company. We build, run and keep improving the chatbot for our clients. Our founders bring 75 years of combined experience starting and running businesses, and that's the perspective we built ExactlyChat from.\n\nThe team:\n\n- **Mitch Kaplan**, CEO and Co-Founder: visionary, iconoclast, serial founder, always questioning the status quo.\n- **Deb Wong**, Co-Founder: serial entrepreneur and creative force. If something can be better, you'll hear about it.\n- **Mark Wong**, COO: turns ideas into workflows and makes them run like clockwork.\n- **Matthew Morales**, Senior AI Engineer: builds the AI systems behind ExactlyChat.\n\nWe're just launching, so we have no ExactlyChat clients yet. We have spent more than two years building the company and its AI solutions. Before that, we operated as Exactly Business Data, providing data and marketing services to numerous clients."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's Matthew Morales's role?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Matthew is our Senior AI Engineer. He builds the AI systems behind ExactlyChat. We call him our oracle, and he's a self-described math nerd."
+  }
+ ],
+ "autoflags": []
+}

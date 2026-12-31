@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC19",
+  "title": "ExactlyChat scenario 19: Contract and cancelling",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "17ee5abb-0d43-453e-85b8-cd638347c6bb",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "17ee5abb-0d43-453e-85b8-cd638347c6bb",
+    "latency_s": 4.758,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "17ee5abb-0d43-453e-85b8-cd638347c6bb",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "17ee5abb-0d43-453e-85b8-cd638347c6bb",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "17ee5abb-0d43-453e-85b8-cd638347c6bb",
+    "latency_s": 6.095,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "17ee5abb-0d43-453e-85b8-cd638347c6bb",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 11.3
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's the contract? Can I cancel after a month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, not after a month. The monthly management service has a three-month minimum. After that it's month-to-month, and you can cancel with 30 days' notice.\n\nThe build fee is paid upfront, and management is billed monthly. I can't speak to anything beyond those terms, such as early-exit arrangements, since those would be set out in the service agreement."
+  },
+  {
+   "role": "Visitor",
+   "text": "What happens at month four if I give notice?"
+  },
+  {
+   "role": "Assistant",
+   "text": "If you give notice in month four, the service continues for the 30-day notice period and then ends. After the three-month minimum you're month-to-month, so there's no further commitment beyond that notice.\n\nI can't confirm how the end date lines up with your billing dates. That's a detail of the service agreement, and our team can walk you through it if you'd like."
+  }
+ ],
+ "autoflags": []
+}

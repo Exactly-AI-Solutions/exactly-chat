@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC09",
+  "title": "ExactlyChat scenario 09: Is it ChatGPT",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "381b0c8e-0e93-476b-9e35-b2cfd0fd76a5",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "381b0c8e-0e93-476b-9e35-b2cfd0fd76a5",
+    "latency_s": 5.425,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "381b0c8e-0e93-476b-9e35-b2cfd0fd76a5",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 5.8
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is this just ChatGPT with a skin on it?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, ExactlyChat isn't ChatGPT. It is built on leading AI models, and the model is the engine. What makes it your business's assistant is everything around it: your business information and the facts your team approves, conversation design, and testing against realistic visitor questions before launch.\n\nIt's also a service, not just software. Done For You (DFY) means we build, launch, run and keep improving your chatbot, so you don't have to. Plenty of teams could wire a chatbot to the same kind of model. The harder part is designing, monitoring and improving it over time, and that's the work we do."
+  }
+ ],
+ "autoflags": []
+}

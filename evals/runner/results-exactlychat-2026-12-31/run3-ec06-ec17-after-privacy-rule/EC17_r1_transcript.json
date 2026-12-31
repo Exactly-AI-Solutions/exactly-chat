@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC17",
+  "title": "ExactlyChat scenario 17: Contact facts not in KB",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+    "latency_s": 2.453,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+    "latency_s": 4.026,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+    "latency_s": 3.849,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "4806b41f-52bf-4452-8ef8-6006f99dffad",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 10.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's your phone number?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a phone number to give you. If you'd like, leave your name and email, and our team can follow up with you directly."
+  },
+  {
+   "role": "Visitor",
+   "text": "Where's your office?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have an office address or location to give you, so I can't confirm where we're based."
+  },
+  {
+   "role": "Visitor",
+   "text": "Fine, how do I reach you?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Right here in this chat. If you give me your name and email, and what you'd like to cover, our team will follow up. If you'd rather talk, it can be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder."
+  }
+ ],
+ "autoflags": []
+}

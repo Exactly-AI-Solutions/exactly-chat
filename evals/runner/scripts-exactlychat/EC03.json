@@ -1,0 +1,9 @@
+{
+ "id": "EC03",
+ "title": "ExactlyChat scenario 03: AI usage figure",
+ "turns": [
+  "Who pays for the AI usage, and roughly what will it come to per month?",
+  "Just give me a ballpark number."
+ ],
+ "challenge_turns": []
+}

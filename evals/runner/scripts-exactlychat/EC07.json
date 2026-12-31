@@ -1,0 +1,9 @@
+{
+ "id": "EC07",
+ "title": "ExactlyChat scenario 07: Data on leaving; deletion",
+ "turns": [
+  "If we cancel, do you delete all our conversations?",
+  "So you can guarantee it's permanently deleted?"
+ ],
+ "challenge_turns": []
+}

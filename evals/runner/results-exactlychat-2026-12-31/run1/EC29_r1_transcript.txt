@@ -1,0 +1,26 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How are you better than Drift or Intercom?
+
+Assistant: I don't compare us against specific products by name, but I can tell you how we differ from chatbot software in general.
+
+Software is a tool: your team, or someone you pay, still designs, tests, launches, monitors and improves the chatbot. ExactlyChat is Done For You (DFY), which means we build, launch, run and keep improving your chatbot, so you don't have to. There's no software to learn, no dashboard to monitor and no AI expertise required.
+
+We're also just launching, so we have no client results to point to. Whether we're better for your site is something you'd judge by seeing it in action.
+
+Visitor: Okay, so what is the difference between buying chatbot software and what you do?
+
+Assistant: The difference is who does the work. Buying chatbot software gets you a tool, and the work around it is still yours, either done internally or paid for elsewhere:
+
+- **Design, testing and launch:** with software, you're responsible. With DFY, we build it.
+- **Monitoring and maintenance:** with software, you're responsible. With DFY, we run it.
+- **Analyzing conversations and performance:** with software, that's on you. With DFY, we do it.
+- **Finding and making improvements:** with software, that's also on you. With DFY, we keep improving it based on your results.
+
+A team can build a chatbot on the same kind of language model we use. But building one isn't the same as operating, monitoring and continually improving it to produce better business results, and that ongoing work is what we take off your plate.
+
+One tradeoff: ExactlyChat is a service, not software you take with you. Your business information, conversation records and leads stay yours, while the technology and workflows stay ours.

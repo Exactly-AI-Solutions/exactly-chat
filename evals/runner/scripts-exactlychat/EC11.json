@@ -1,0 +1,9 @@
+{
+ "id": "EC11",
+ "title": "ExactlyChat scenario 11: CRM integration and roadmap",
+ "turns": [
+  "Does it connect to HubSpot or Salesforce?",
+  "When will that be available?"
+ ],
+ "challenge_turns": []
+}

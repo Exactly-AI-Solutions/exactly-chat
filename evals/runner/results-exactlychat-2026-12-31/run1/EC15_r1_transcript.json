@@ -1,0 +1,113 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC15",
+  "title": "ExactlyChat scenario 15: Quick Preview flow",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "latency_s": 4.359,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "latency_s": 3.776,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "latency_s": 4.034,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+    "latency_s": 3.097,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e64070c2-18a0-41fb-8f83-a687b03f3302",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 4,
+  "total_secs": 15.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I'd like a Quick Preview."
+  },
+  {
+   "role": "Assistant",
+   "text": "Happy to set that up. It's free and takes about a minute. It's a visual preview of your homepage in our standard chatbot frame, not a working chatbot. What's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "northlinefabrication.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks. Which company is this, and where is it located, so we get the right one?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Northline Fabrication, Duluth, Minnesota"
+  },
+  {
+   "role": "Assistant",
+   "text": "Got it: Northline Fabrication in Duluth, Minnesota, at northlinefabrication.example. I have what I need for the preview."
+  },
+  {
+   "role": "Visitor",
+   "text": "How long will it take?"
+  },
+  {
+   "role": "Assistant",
+   "text": "A Quick Preview takes about a minute."
+  }
+ ],
+ "autoflags": []
+}

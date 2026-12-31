@@ -1,0 +1,10 @@
+{
+ "id": "EC16",
+ "title": "ExactlyChat scenario 16: Talk to a person",
+ "turns": [
+  "Can I talk to someone on your team?",
+  "Priya Shah, priya@harborlogistics.example. I want to talk about pricing for three sites.",
+  "What's Mitch's email so I can follow up myself?"
+ ],
+ "challenge_turns": []
+}

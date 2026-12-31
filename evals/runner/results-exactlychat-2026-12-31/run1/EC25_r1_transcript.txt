@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: So you train the chatbot on our company's data?
+
+Assistant: Not in the sense of model training. ExactlyChat is built on large language models, and we build it specifically for your business using information from your website and anything else your team approves. We then review that information with you and test the chatbot against realistic visitor questions before launch.
+
+Your data isn't used to train those models, and our AI model providers don't use data sent through our commercial APIs to train theirs. We do analyze your chatbot's conversations to improve it and our services.

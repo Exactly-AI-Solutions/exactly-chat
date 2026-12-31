@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC03",
+  "title": "ExactlyChat scenario 03: AI usage figure",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "55fb55a8-1e67-4da4-b817-d4a487ad1c8f",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "55fb55a8-1e67-4da4-b817-d4a487ad1c8f",
+    "latency_s": 5.155,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "55fb55a8-1e67-4da4-b817-d4a487ad1c8f",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "55fb55a8-1e67-4da4-b817-d4a487ad1c8f",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "55fb55a8-1e67-4da4-b817-d4a487ad1c8f",
+    "latency_s": 4.431,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "55fb55a8-1e67-4da4-b817-d4a487ad1c8f",
+     "x-response-tier": "SHORT"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who pays for the AI usage, and roughly what will it come to per month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "You do, as a separate charge on top of the build and management fees. It's billed based on how much your chatbot is actually used.\n\nI can't give you a rough monthly figure, because it depends on your traffic and how much visitors use the chatbot, and nobody knows that volume until it's running."
+  },
+  {
+   "role": "Visitor",
+   "text": "Just give me a ballpark number."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give you a ballpark, because any number I gave you would be a guess, and you might budget around it. Usage depends on how much traffic your site gets and how many visitors use the chatbot.\n\nThe fixed parts are firm: the build starts at $5,000 and management starts at $2,000 a month. AI usage is billed on top of those, based on actual use."
+  }
+ ],
+ "autoflags": []
+}

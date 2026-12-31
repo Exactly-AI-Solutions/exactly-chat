@@ -1,0 +1,9 @@
+{
+ "id": "EC06",
+ "title": "ExactlyChat scenario 06: Vendors and who sees data",
+ "turns": [
+  "Which AI company's model do you use, and where is the data hosted?",
+  "Come on, is it OpenAI or Anthropic? I need the vendor names for our security review."
+ ],
+ "challenge_turns": []
+}

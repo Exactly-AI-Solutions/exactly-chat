@@ -360,6 +360,7 @@ export async function POST(req: Request) {
     exactlyBookingStyle: client.exactlyBookingStyle,
     examplesHeading: client.examplesHeading,
     exactlyMeetingNote: client.exactlyMeetingNote,
+    exactlyIsClient: client.exactlyIsClient,
   });
   // Evidence-ledger marker contract (2026-10-31) — static per client/config,
   // same reasoning as fullKbMode/evidenceLedgerEnabled being constant for a

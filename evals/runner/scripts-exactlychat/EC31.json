@@ -1,0 +1,9 @@
+{
+ "id": "EC31",
+ "title": "ExactlyChat scenario 31: Hotels and appointments",
+ "turns": [
+  "We run a boutique hotel. Can it take reservations?",
+  "What about helping people book a spa appointment?"
+ ],
+ "challenge_turns": []
+}

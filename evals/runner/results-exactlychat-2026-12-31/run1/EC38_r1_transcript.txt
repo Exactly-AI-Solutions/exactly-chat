@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Sounds great. Let's do it.
+
+Assistant: Great, we'll set up your free Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built for your business. What's your website address?
+
+Visitor: Actually, can you tell me more first?
+
+Assistant: Of course. What would you like to know? I can cover how ExactlyChat works, what it costs, how your data is handled, or what the Mirror Site involves.

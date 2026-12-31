@@ -1,0 +1,9 @@
+{
+ "id": "EC05",
+ "title": "ExactlyChat scenario 05: Data: training and analysis",
+ "turns": [
+  "Is my customer data used to train AI models?",
+  "So do you read my visitors' conversations?"
+ ],
+ "challenge_turns": []
+}

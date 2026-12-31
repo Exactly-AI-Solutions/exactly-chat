@@ -1,0 +1,9 @@
+{
+ "id": "EC19",
+ "title": "ExactlyChat scenario 19: Contract and cancelling",
+ "turns": [
+  "What's the contract? Can I cancel after a month?",
+  "What happens at month four if I give notice?"
+ ],
+ "challenge_turns": []
+}

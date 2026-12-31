@@ -1,0 +1,9 @@
+{
+ "id": "EC35",
+ "title": "ExactlyChat scenario 35: Accuracy",
+ "turns": [
+  "Will it ever make things up?",
+  "What happens when it doesn't know?"
+ ],
+ "challenge_turns": []
+}

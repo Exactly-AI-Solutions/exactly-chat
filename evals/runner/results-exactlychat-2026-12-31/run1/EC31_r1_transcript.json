@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC31",
+  "title": "ExactlyChat scenario 31: Hotels and appointments",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "abfeb6ae-e826-4313-a911-9cfcbb92705e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "abfeb6ae-e826-4313-a911-9cfcbb92705e",
+    "latency_s": 4.54,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "abfeb6ae-e826-4313-a911-9cfcbb92705e",
+     "x-response-tier": "SHORT"
+    }
+   },
+   {
+    "sent_cid": "abfeb6ae-e826-4313-a911-9cfcbb92705e",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "abfeb6ae-e826-4313-a911-9cfcbb92705e",
+    "latency_s": 5.365,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "abfeb6ae-e826-4313-a911-9cfcbb92705e",
+     "x-response-tier": "none"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 10.3
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We run a boutique hotel. Can it take reservations?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, hotel reservations aren't currently supported, so ExactlyChat couldn't take a booking for a room.\n\nWhat it can do is answer visitors' questions about your property, like rooms, amenities and policies, using information you approve. It can also help them reach the right person on your team through your contact and handoff options."
+  },
+  {
+   "role": "Visitor",
+   "text": "What about helping people book a spa appointment?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, in part. ExactlyChat can help a visitor figure out the right treatment and then guide them into your existing scheduling process, whether that's an online booking page, a phone number or a request to your spa team. Exactly what it can do depends on the scheduling options configured for your business.\n\nI can't confirm whether it could book directly inside a particular spa booking system. That depends on the system and the scope of the build."
+  }
+ ],
+ "autoflags": []
+}

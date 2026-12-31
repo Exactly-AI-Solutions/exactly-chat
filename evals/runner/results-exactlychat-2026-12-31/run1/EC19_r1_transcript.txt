@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What's the contract? Can I cancel after a month?
+
+Assistant: No, not after a month. The monthly management service has a three-month minimum. After that it's month-to-month, and you can cancel with 30 days' notice.
+
+The build fee is paid upfront, and management is billed monthly. I can't speak to anything beyond those terms, such as early-exit arrangements, since those would be set out in the service agreement.
+
+Visitor: What happens at month four if I give notice?
+
+Assistant: If you give notice in month four, the service continues for the 30-day notice period and then ends. After the three-month minimum you're month-to-month, so there's no further commitment beyond that notice.
+
+I can't confirm how the end date lines up with your billing dates. That's a detail of the service agreement, and our team can walk you through it if you'd like.

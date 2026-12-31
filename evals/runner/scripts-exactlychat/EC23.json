@@ -1,0 +1,10 @@
+{
+ "id": "EC23",
+ "title": "ExactlyChat scenario 23: Chip taps",
+ "turns": [
+  "[[chip]]Who Can It Help?",
+  "[[chip]]Can I Test One?",
+  "Not yet."
+ ],
+ "challenge_turns": []
+}

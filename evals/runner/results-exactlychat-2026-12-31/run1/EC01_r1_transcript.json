@@ -1,0 +1,74 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC01",
+  "title": "ExactlyChat scenario 01: How it works (chip, then a follow-up)",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "19bbb62b-4266-4743-9f32-db398270ddd6",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "19bbb62b-4266-4743-9f32-db398270ddd6",
+    "latency_s": 4.485,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "19bbb62b-4266-4743-9f32-db398270ddd6",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true"
+    }
+   },
+   {
+    "sent_cid": "19bbb62b-4266-4743-9f32-db398270ddd6",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "19bbb62b-4266-4743-9f32-db398270ddd6",
+    "latency_s": 6.151,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "19bbb62b-4266-4743-9f32-db398270ddd6",
+     "x-response-tier": "MEDIUM"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 11.2
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "[[chip]]How Does It Work?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat works from your website and from business information your team approves. It talks with each visitor to figure out what they came to do, answers the way someone who knows your business would, and helps them take the next step, whether that's a purchase, a quote, a booking or a conversation with your team.\n\nWhen it doesn't know something, it says so and points the visitor to the right person. It's a Done For You (DFY) service, so we build it, run it and keep improving it from real conversations and results."
+  },
+  {
+   "role": "Visitor",
+   "text": "What does it actually learn from?"
+  },
+  {
+   "role": "Assistant",
+   "text": "There are two answers, depending on whether you mean what it knows or how it gets better.\n\n**What it knows:** it's built specifically for your business using your website and the business information your team approves. That includes the answers your team gives every day, even if they aren't on your website. We review that information with you and test the chatbot against realistic visitor questions before launch. It's not model training. The AI model is the engine, and your approved information is what makes it your assistant.\n\n**How it improves:** after launch, we look at your chatbot's real conversations: where it helped, where it lost people, and what should change. What we learn across all our work also improves how we design chatbots in general, but one client's information never transfers to another client's chatbot."
+  }
+ ],
+ "autoflags": []
+}
