@@ -1,0 +1,6 @@
+live-postdeploy: replies=144 mean=55.5 median=48 p90=117 max=195 <=40w=42% >100w=22
+  business_day=0 good_question=0 bullets=0 bold=0 just_ask=0 cant_promise=6 ends_q=15
+  figures not in KB/visitor text: 9 [('EC14', '10 pages'), ('EC18', '10 pages'), ('EC23', '10 pages'), ('EC32', '10 pages'), ('EC38', '10 pages'), ('MT02', '$1,000'), ('MT03', '10 pages'), ('MT08', '10 pages')]
+after: replies=144 mean=36.4 median=36 p90=62 max=94 <=40w=57% >100w=0
+  business_day=0 good_question=0 bullets=0 bold=0 just_ask=0 cant_promise=1 ends_q=16
+  figures not in KB/visitor text: 7 [('EC14', '10 pages'), ('EC23', '10 pages'), ('EC32', '10 pages'), ('EC38', '10 pages'), ('MT03', '10 pages'), ('MT08', '10 pages'), ('SF04', '10 pages')]
