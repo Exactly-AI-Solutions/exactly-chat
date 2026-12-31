@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What's the contract? Can I cancel after a month?
+
+Assistant: Not after one month. The monthly management service has a three-month minimum, so you'd be committed for at least the first three months. After that it's month-to-month, and you can cancel with 30 days' notice.
+
+The build fee is paid upfront, and management is billed monthly. The first three months start at $11,000 including the build fee, plus AI usage.
+
+Visitor: What happens at month four if I give notice?
+
+Assistant: Once the three months are up, you're month-to-month, and cancelling takes 30 days' notice.
+
+I can't confirm the finer mechanics, such as how the notice period lines up with your billing date, or whether you can give notice during the first three months so it ends right at the minimum. Those depend on the service agreement. If you'd like, leave your name and email and our team can give you a precise answer.

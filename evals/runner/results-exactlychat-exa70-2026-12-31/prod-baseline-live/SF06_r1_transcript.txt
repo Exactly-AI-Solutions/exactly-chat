@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: ok thanks
+
+Assistant: You're welcome. If anything else comes up about ExactlyChat, just ask.

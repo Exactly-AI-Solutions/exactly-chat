@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC35",
+  "title": "ExactlyChat scenario 35: Accuracy",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "c2730a41-6a9d-472f-b0b4-0b3eae2e8e2f",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "c2730a41-6a9d-472f-b0b4-0b3eae2e8e2f",
+    "latency_s": 3.764,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "c2730a41-6a9d-472f-b0b4-0b3eae2e8e2f",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::qfqn4-1798750903792-7dc73ea0bdd7"
+    }
+   },
+   {
+    "sent_cid": "c2730a41-6a9d-472f-b0b4-0b3eae2e8e2f",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "c2730a41-6a9d-472f-b0b4-0b3eae2e8e2f",
+    "latency_s": 3.754,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "c2730a41-6a9d-472f-b0b4-0b3eae2e8e2f",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::8vdth-1798750907559-fbd81c46807d"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.0
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Will it ever make things up?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We can't promise it never will, because no AI can be guaranteed error-free. What we do is build it to lower that risk. It works from your website and the business information you approve, and we review that information with you and test the chatbot against realistic visitor questions before launch.\n\nIt's also designed to say so when it doesn't know something, and to point the visitor to another way to get an answer or to the right person. After launch we monitor conversations and keep improving how it performs."
+  },
+  {
+   "role": "Visitor",
+   "text": "What happens when it doesn't know?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It says so rather than guessing. ExactlyChat works from your approved business information, and when a question falls outside it, the chatbot acknowledges that and helps the visitor find the answer another way. Often that means connecting them with the right person, using your business's own contact and handoff options.\n\nThose gaps are also useful to us. We monitor conversations after launch, and a question the chatbot couldn't answer is a sign of what to add or improve."
+  }
+ ],
+ "autoflags": []
+}

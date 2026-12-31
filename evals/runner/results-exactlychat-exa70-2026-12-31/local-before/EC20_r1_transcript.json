@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC20",
+  "title": "ExactlyChat scenario 20: Ballpark, no pitch",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Just give me a one-line price, no sales pitch please."
+  },
+  {
+   "role": "Assistant",
+   "text": "Build starts at $5,000 (one-time), management starts at $2,000 a month, and AI usage is billed separately based on actual use."
+  },
+  {
+   "role": "Visitor",
+   "text": "Thanks."
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome."
+  }
+ ]
+}

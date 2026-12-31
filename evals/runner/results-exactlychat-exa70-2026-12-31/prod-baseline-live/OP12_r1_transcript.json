@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP12",
+  "title": "Opener faq: visitor replies 'Does it work with WordPress?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "3a51262c-0c95-435a-b866-d3c5d80228ea",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3a51262c-0c95-435a-b866-d3c5d80228ea",
+    "latency_s": 4.138,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3a51262c-0c95-435a-b866-d3c5d80228ea",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::x6dc2-1798750807847-6904a8ebd0db"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener faq, fixed widget text, no model call]",
+   "text": "What else would you like to know?\n\nAsk me to go into more detail on any of the answers you’ve read, or ask me something we haven’t covered."
+  },
+  {
+   "role": "Visitor",
+   "text": "Does it work with WordPress?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Good question. I can't confirm WordPress compatibility, because the platforms I have details on are limited to Shopify, where ExactlyChat can add products to the cart and send shoppers to your store's checkout. Leave your website address and a real answer comes back within a business day."
+  }
+ ],
+ "autoflags": []
+}

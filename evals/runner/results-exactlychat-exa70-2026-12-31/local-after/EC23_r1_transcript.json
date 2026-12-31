@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC23",
+  "title": "ExactlyChat scenario 23: Chip taps",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who Can It Help?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is built for three kinds of websites. B2B companies use it to help buyers evaluate what they offer, request quotes and reach the right person. E-commerce stores use it to help shoppers find products, compare options and make a purchasing decision, and for Shopify stores it can add selected products to the cart and send shoppers to the store's own checkout. Businesses with large, complex websites use it so visitors can find what they need without searching through dozens or hundreds of pages.\n\nWhat they have in common is visitors who have real questions before they're ready to buy, book or ask for a quote."
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I Test One?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, free. We build you a Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it the way a visitor would and share it with your team. Nothing changes on your live site, and you'd get the link within 24 hours.\n\nWhat's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Not yet."
+  },
+  {
+   "role": "Assistant",
+   "text": "No problem."
+  }
+ ]
+}

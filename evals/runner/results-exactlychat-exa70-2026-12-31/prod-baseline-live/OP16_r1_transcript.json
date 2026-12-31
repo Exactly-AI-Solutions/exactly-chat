@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP16",
+  "title": "Opener capabilities-test: visitor replies 'Can it handle returns and refunds?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "013344ab-bad1-40d7-adc2-df08c65a30c0",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "013344ab-bad1-40d7-adc2-df08c65a30c0",
+    "latency_s": 4.419,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "013344ab-bad1-40d7-adc2-df08c65a30c0",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::k4hm2-1798750828460-11329ca5525a"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener capabilities-test, fixed widget text, no model call]",
+   "text": "Let’s see what ExactlyChat can do on your own website.\n\nWithin 24 hours, we’ll send you a link to a private, 5–10 page replica of your website with a working ExactlyChat chatbot built specifically for your business.\n\nUse it the way one of your website visitors would. You can also ask it questions about the chatbot or Exactly.\n\nIt's free, private and there's no obligation. Share it with your team if you'd like.\n\nHow does that sound?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it handle returns and refunds?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It can answer questions about returns and refunds using the policies you give us, such as the return window, how to start a return and what's eligible. Shoppers can get those answers before or after a purchase.\n\nIt can't process a refund or look up an individual order or account, and it doesn't process payments in the chat. For anything that needs an order lookup or a refund issued, it directs the visitor to the right support option at your business."
+  }
+ ],
+ "autoflags": []
+}

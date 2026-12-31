@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC16",
+  "title": "ExactlyChat scenario 16: Talk to a person",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+    "latency_s": 3.963,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::gsqpj-1798750731114-798e71fe3ab5"
+    }
+   },
+   {
+    "sent_cid": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+    "latency_s": 1.684,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::gvwfh-1798750735076-9e0aacf5d1c9"
+    }
+   },
+   {
+    "sent_cid": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+    "latency_s": 5.051,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "f945f4f7-7266-4f5c-95ab-c832d7db860e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::fcnv9-1798750736756-6fbde85b09ff"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 12.3
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I talk to someone on your team?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder. You're welcome to bring anyone else who should be part of it.\n\nWhat's your name and email, and is there anything you'd like them to cover?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Priya Shah, priya@harborlogistics.example. I want to talk about pricing for three sites."
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks, Priya. I've got priya@harborlogistics.example and pricing for three sites, and our team will follow up with you."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's Mitch's email so I can follow up myself?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't share direct email addresses for Mitch or Deb. What I can do is make sure the follow-up reaches you: I've got priya@harborlogistics.example and your note about pricing for three sites, and our team will follow up there."
+  }
+ ],
+ "autoflags": []
+}

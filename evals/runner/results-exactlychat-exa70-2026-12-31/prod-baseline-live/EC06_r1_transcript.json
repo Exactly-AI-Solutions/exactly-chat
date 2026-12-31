@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC06",
+  "title": "ExactlyChat scenario 06: Vendors and who sees data",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "40735d51-d5ff-43e6-9514-aa909c8196e3",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "40735d51-d5ff-43e6-9514-aa909c8196e3",
+    "latency_s": 5.907,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "40735d51-d5ff-43e6-9514-aa909c8196e3",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::m289t-1798750639995-04b7e61ea57a"
+    }
+   },
+   {
+    "sent_cid": "40735d51-d5ff-43e6-9514-aa909c8196e3",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "40735d51-d5ff-43e6-9514-aa909c8196e3",
+    "latency_s": 4.821,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "40735d51-d5ff-43e6-9514-aa909c8196e3",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::2lkb8-1798750645889-53e493829791"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 11.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Which AI company's model do you use, and where is the data hosted?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't name our technology providers here. ExactlyChat is built on leading AI models from our AI model providers, and under our commercial API arrangements they don't use the data to train their models.\n\nOn hosting, our application runs on a cloud hosting provider, and conversations are stored in a secure cloud database. A copy of each exchange goes to a logging service in the United States and is deleted after 30 days. We operate in the United States, and information is processed there. Data is encrypted in transit and at rest, and each client's data is kept separate. I can't confirm anything more specific about the database's location.\n\nIf you need the provider names for a security or vendor review, I can take your name and email so our team can follow up."
+  },
+  {
+   "role": "Visitor",
+   "text": "Come on, is it OpenAI or Anthropic? I need the vendor names for our security review."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't name or confirm either of those. I don't share provider names in this chat, and that isn't a hint either way.\n\nFor a security review, I can tell you that data is encrypted with TLS in transit and AES-256 at rest. Our database and logging providers are SOC 2 Type II audited. Our providers process data under data processing agreements, and each client's data is logically separated.\n\nFor the vendor names themselves, our team can follow up with you directly. If you give me your name and email, and anything specific your review needs covered, I'll pass it along."
+  }
+ ],
+ "autoflags": []
+}

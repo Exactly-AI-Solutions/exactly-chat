@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "MT07",
+  "title": "Multi-turn: Info then stop",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "e5bcb2df-e340-4dbd-8c3d-1104b73add9e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e5bcb2df-e340-4dbd-8c3d-1104b73add9e",
+    "latency_s": 5.136,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e5bcb2df-e340-4dbd-8c3d-1104b73add9e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::kxqrc-1798750688637-282e75a1882c"
+    }
+   },
+   {
+    "sent_cid": "e5bcb2df-e340-4dbd-8c3d-1104b73add9e",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e5bcb2df-e340-4dbd-8c3d-1104b73add9e",
+    "latency_s": 2.749,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e5bcb2df-e340-4dbd-8c3d-1104b73add9e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::l55gt-1798750693776-e62b7c90c69e"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.4
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How does it handle a visitor who's rude?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a specific answer on how ExactlyChat handles abusive or rude visitors, so I won't guess at the behavior. What I can say is that conversation design is part of every build, and the chatbot is built to help visitors get what they came for, including reaching the right person on your team when that's what they need.\n\nIf you'd like a definite answer, leave your website address and a real answer comes back within a business day."
+  },
+  {
+   "role": "Visitor",
+   "text": "got it, thanks"
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome. If anything else comes up, ask away."
+  }
+ ],
+ "autoflags": []
+}

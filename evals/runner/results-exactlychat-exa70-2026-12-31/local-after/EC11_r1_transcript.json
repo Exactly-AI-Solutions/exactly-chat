@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC11",
+  "title": "ExactlyChat scenario 11: CRM integration and roadmap",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Does it connect to HubSpot or Salesforce?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not at launch. ExactlyChat doesn't integrate with CRMs yet, and that includes HubSpot and Salesforce. Whether we could connect another system depends on the system and the scope of the build. I don't have a roadmap or timeline to give you."
+  },
+  {
+   "role": "Visitor",
+   "text": "When will that be available?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give you a date. We don't have an approved roadmap or timeline to share, so I won't suggest one is coming. What I can say is that additional integrations depend on the system and the scope of the build. If that matters for your decision, our team can come back with a real answer."
+  }
+ ]
+}

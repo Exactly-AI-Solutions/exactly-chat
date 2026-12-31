@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Our site has about 800 pages. Can it cope?
+
+Assistant: Yes. Large, complex websites are one of the things ExactlyChat is built for. We build a knowledge base around your products, services and relevant website content, so visitors get answers and are taken straight to the right pages, products or resources without having to search through hundreds of pages.
+
+We tailor the scope to your business, and coverage depends on the information you provide, so we'd work out with you what the chatbot should know and which pages matter most.
+
+Visitor: How do you keep it accurate when our info changes?
+
+Assistant: We maintain your chatbot's knowledge base as part of our Done For You (DFY) service, which means we build, launch, run and keep improving your chatbot so you don't have to. When your business changes, we update the information the chatbot uses, and we agree with you up front on how important information is kept current. There's no software for you to manage.
+
+No AI can be guaranteed error-free, so we also build for accuracy in other ways. The chatbot works from information you've approved, and it's designed to say so when it doesn't know something and point the visitor to the right person. We test it against realistic visitor questions before launch, then monitor conversations afterward to see where it fell short.

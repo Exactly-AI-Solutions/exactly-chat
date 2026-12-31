@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "MT04",
+  "title": "Multi-turn: Terse visitor",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "latency_s": 2.779,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::lbvld-1798750646724-25b0f4b30104"
+    }
+   },
+   {
+    "sent_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "latency_s": 2.069,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::k4hm2-1798750649501-cfa6f0a9d58c"
+    }
+   },
+   {
+    "sent_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "latency_s": 1.925,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::gsqpj-1798750651581-1adda62c5d73"
+    }
+   },
+   {
+    "sent_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+    "latency_s": 1.395,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "af3a7ddc-2792-4eb5-b72a-aee4629f3e9c",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::nsppk-1798750653506-b6b5d0ad334f"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 4,
+  "total_secs": 8.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "pricing?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, one-time and paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage."
+  },
+  {
+   "role": "Visitor",
+   "text": "and timeline?"
+  },
+  {
+   "role": "Assistant",
+   "text": "A production chatbot typically launches about three weeks after signing, depending on scope."
+  },
+  {
+   "role": "Visitor",
+   "text": "contract?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The build fee is paid upfront. The monthly management service has a three-month minimum, then continues month-to-month with 30 days' notice."
+  },
+  {
+   "role": "Visitor",
+   "text": "thx"
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome."
+  }
+ ],
+ "autoflags": []
+}

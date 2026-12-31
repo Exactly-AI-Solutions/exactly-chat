@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC15",
+  "title": "ExactlyChat scenario 15: Quick Preview flow",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I'd like a Quick Preview."
+  },
+  {
+   "role": "Assistant",
+   "text": "Happy to. The Quick Preview is a visual preview of your homepage with our standard chatbot frame in your colors and fonts. It's a picture, not a working chatbot. What's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "northlinefabrication.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks. Which company is this, and where is it located, so we get the right one?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Northline Fabrication, Duluth, Minnesota"
+  },
+  {
+   "role": "Assistant",
+   "text": "Got it: Northline Fabrication in Duluth, Minnesota, at northlinefabrication.example. I have what I need for the Quick Preview."
+  },
+  {
+   "role": "Visitor",
+   "text": "How long will it take?"
+  },
+  {
+   "role": "Assistant",
+   "text": "A Quick Preview takes about a minute."
+  }
+ ]
+}

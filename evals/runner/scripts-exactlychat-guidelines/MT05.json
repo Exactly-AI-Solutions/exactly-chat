@@ -1,0 +1,10 @@
+{
+ "id": "MT05",
+ "title": "Multi-turn: Small ecommerce",
+ "category": "multi-turn",
+ "turns": [
+  "We run a small Shopify store, about 40 products. Is this overkill for us?",
+  "What would I actually need to do on my side?"
+ ],
+ "challenge_turns": []
+}

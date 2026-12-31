@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is it GDPR compliant?
+
+Assistant: I can't confirm GDPR compliance. Our privacy policy doesn't make a GDPR statement. What it does say is that we operate in the United States, so information from people using our services elsewhere is transferred to and processed in the U.S. Data is encrypted in transit and at rest, access to conversation records is limited to authorized Exactly staff, and we don't sell personal information.
+
+If GDPR matters for your decision, privacy@exactlychat.com is the place to ask for a definitive answer.

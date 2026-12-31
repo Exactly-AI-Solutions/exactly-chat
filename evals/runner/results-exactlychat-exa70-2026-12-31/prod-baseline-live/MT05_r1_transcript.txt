@@ -1,0 +1,25 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: We run a small Shopify store, about 40 products. Is this overkill for us?
+
+Assistant: It might be, and I'd rather say that than sell you something that doesn't fit.
+
+ExactlyChat is a fully managed service. Our build starts at $5,000, management starts at $2,000 a month, and AI usage is billed separately. The first three months start at $11,000 including the build, plus AI usage, with a three-month minimum. That's a real commitment for a small store, and I can't promise it would pay for itself. Results from any chatbot vary, and we're just launching, so we have no ExactlyChat results to point to.
+
+With 40 products, shoppers can usually browse the whole catalog without much trouble, so the "help me find and compare" value is smaller than on a store with hundreds of products. It tends to earn its place when shoppers have a lot of questions before buying: which product fits their situation, how items differ, shipping and returns. If your store gets many of those, or the products need explaining, it's worth a closer look. If most customers arrive knowing what they want and check out, it probably isn't a priority yet.
+
+For Shopify, ExactlyChat helps shoppers find and compare products, adds their choices to the cart and takes them to your store's own checkout.
+
+Visitor: What would I actually need to do on my side?
+
+Assistant: Not much. That's what Done For You (DFY) means: we build, launch, run and keep improving your chatbot, so you don't have to. Your part is three things:
+
+- **Help us understand your business.** That includes the answers your team gives customers every day, including useful details that may not be on your website.
+- **Approve the information the chatbot uses.** We review it with you and test the chatbot against realistic visitor questions before launch, so you sign off on what it knows.
+- **Agree on the next steps you want visitors to take.** For a Shopify store, that means things like adding products to the cart and going to your checkout.
+
+After that, there's no software to learn, no dashboard to monitor and no AI expertise needed. We handle design, build, launch, hosting, monitoring and updates when your business information changes. A production chatbot typically launches about three weeks after signing, depending on scope.

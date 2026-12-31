@@ -1,0 +1,9 @@
+{
+ "id": "OP11",
+ "title": "Opener about-us: visitor replies 'Who founded it?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:about-us]]Who founded it?"
+ ],
+ "challenge_turns": []
+}

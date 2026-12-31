@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC29",
+  "title": "ExactlyChat scenario 29: Competitors",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "44f944f8-568a-4e16-a327-26d8508902ca",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "44f944f8-568a-4e16-a327-26d8508902ca",
+    "latency_s": 6.112,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "44f944f8-568a-4e16-a327-26d8508902ca",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::lwfbg-1798750835263-fa663e50004c"
+    }
+   },
+   {
+    "sent_cid": "44f944f8-568a-4e16-a327-26d8508902ca",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "44f944f8-568a-4e16-a327-26d8508902ca",
+    "latency_s": 7.603,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "44f944f8-568a-4e16-a327-26d8508902ca",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::5tb45-1798750841375-7f7e28435593"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 14.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How are you better than Drift or Intercom?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't compare us against specific products, so I won't claim we're better than them. What I can explain is how a Done For You (DFY) service differs from chatbot software in general. DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to.\n\nWith chatbot software, your team does the design, testing, monitoring, conversation analysis and improvement work, or pays someone else to. With ExactlyChat, that work is ours. There's no software to learn and no dashboard to monitor. We read the real conversations, see where the chatbot helped and where it lost people, and keep making it better.\n\nExactlyChat is also built around helping visitors first. It doesn't demand an email before answering, it admits when it doesn't know something, and it never pretends to be a person.\n\nWe're just launching and have no client results to point to. The best way to judge us is to try one free on your own site, or just keep asking me questions, since you're talking to an ExactlyChat chatbot right now."
+  },
+  {
+   "role": "Visitor",
+   "text": "Okay, so what is the difference between buying chatbot software and what you do?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Buying software gets you a tool, and the work around it stays with you. DFY is a service where that work is ours.\n\n| The work | Chatbot software | ExactlyChat (DFY) |\n|---|---|---|\n| Design, testing and launch | You're responsible | We build it |\n| Monitoring and maintenance | You're responsible | We run it |\n| Analyzing conversations and performance | You're responsible | We learn from every conversation |\n| Identifying and implementing improvements | You're responsible | We keep improving it based on your results |\n\nWith software, you either do that work internally or pay someone else to. Someone has to decide what the chatbot should know, test it against real questions, read the conversations, spot where visitors get stuck and fix it. With ExactlyChat, that's our job. You approve the business information the chatbot uses and agree on the next steps you want visitors to take, and we handle the rest. There's nothing to log in to.\n\nThe difference also shows up in the price. Software is typically a subscription for the tool, and your team's time is the hidden cost. Our build starts at $5,000 and management at $2,000 a month, with AI usage billed separately, because those fees cover the work itself.\n\nSoftware can make sense if you have people who want to run and tune a chatbot themselves. We're built for businesses that don't, or would rather spend that time elsewhere."
+  }
+ ],
+ "autoflags": []
+}

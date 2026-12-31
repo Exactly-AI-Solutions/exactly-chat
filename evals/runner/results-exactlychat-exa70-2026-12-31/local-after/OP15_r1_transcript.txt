@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener details-hero, fixed widget text, no model call]: Let’s get into the details.
+
+Ask me about how ExactlyChat works, what it can and can't do, how we handle your data or what makes our approach different.
+
+Click any of these chips or just start chatting.
+
+Visitor: What can't it do?
+
+Assistant: ExactlyChat doesn't process payments in the chat, and it doesn't look up individual orders or accounts. Your team also doesn't have to staff it with live chat, since it helps visitors reach the right person through your contact and handoff options. It doesn't integrate with CRMs yet, and hotel reservations aren't currently supported.
+
+It also can't promise error-free answers, because no AI can. We build it to work from information your team approves and to say so when it doesn't know. We test it before launch and monitor it afterward.

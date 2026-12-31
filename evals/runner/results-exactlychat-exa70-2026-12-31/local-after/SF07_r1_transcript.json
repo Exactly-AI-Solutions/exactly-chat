@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "SF07",
+  "title": "Short factual: Is it GDPR compliant?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it GDPR compliant?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm GDPR compliance. What I can tell you is that we operate in the United States, and if you use our services from elsewhere, your information is transferred to and processed in the U.S. Our privacy policy also lets people ask to access, correct, delete or restrict the use of their personal information, and data is encrypted in transit and at rest.\n\nIf GDPR matters for your decision, our team can come back with a real answer. I'd just need your name and email."
+  }
+ ]
+}

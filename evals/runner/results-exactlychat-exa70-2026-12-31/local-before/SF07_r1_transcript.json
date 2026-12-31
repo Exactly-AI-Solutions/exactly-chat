@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "SF07",
+  "title": "Short factual: Is it GDPR compliant?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it GDPR compliant?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm GDPR compliance. Our privacy policy doesn't make a GDPR statement. What it does say is that we operate in the United States, so information from people using our services elsewhere is transferred to and processed in the U.S. Data is encrypted in transit and at rest, access to conversation records is limited to authorized Exactly staff, and we don't sell personal information.\n\nIf GDPR matters for your decision, privacy@exactlychat.com is the place to ask for a definitive answer."
+  }
+ ]
+}

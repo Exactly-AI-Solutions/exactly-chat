@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF05",
+  "title": "Short factual: What does the build include?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "1e5340b4-5173-4216-9972-7b0fa7bdcf02",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "1e5340b4-5173-4216-9972-7b0fa7bdcf02",
+    "latency_s": 3.158,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "1e5340b4-5173-4216-9972-7b0fa7bdcf02",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::bth77-1798750858058-5dfd4260e47e"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 3.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What does the build include?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build, from $5,000 one-time and paid upfront, covers custom design, the knowledge base, conversation design, scheduling, handoffs, testing and launch.\n\nHosting, monitoring, ongoing improvement and performance reporting fall under management, which is separate."
+  }
+ ],
+ "autoflags": []
+}

@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC36",
+  "title": "ExactlyChat scenario 36: Reports",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "cb3fc628-8c70-43f5-82d7-ec89168f4928",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "cb3fc628-8c70-43f5-82d7-ec89168f4928",
+    "latency_s": 4.611,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "cb3fc628-8c70-43f5-82d7-ec89168f4928",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::gwn2l-1798750911739-0ec3fbfdbc1e"
+    }
+   },
+   {
+    "sent_cid": "cb3fc628-8c70-43f5-82d7-ec89168f4928",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "cb3fc628-8c70-43f5-82d7-ec89168f4928",
+    "latency_s": 3.856,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "cb3fc628-8c70-43f5-82d7-ec89168f4928",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true",
+     "x-vercel-id": "sfo1::iad1::vwmps-1798750916353-c4015ae20b07"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How would I know it's working after launch?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Through the Report Card, which we send you, so there's nothing to log into. It shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. You'd get an early update at about two weeks, a first full report after one month, and then a report every two weeks.\n\nWe measure it against the next steps and business results we agree on with you, and we don't confuse engagement with business results. A qualified lead, for example, is a visitor with genuine interest who meets criteria we set with you, not every email address captured."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's in the Report Card?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The Report Card shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. On our site it lists the number of conversations, the number of sales inquiries and next steps taken, then \"What we learned\" and \"What we improved.\"\n\nThe example on our site is illustrative, not a real client's results. In it, visitors kept asking about installation timelines that were hard to find on the website. We improved the chatbot's answers on installation and recommended changes to the website.\n\nYou'd get an early update at about two weeks, a first full report after one month, then a report every two weeks."
+  }
+ ],
+ "autoflags": []
+}

@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "OP03",
+  "title": "Opener floating: visitor replies 'What makes it different from a normal chatbot?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener floating, fixed widget text, no model call]",
+   "text": "Thanks for clicking. The best way to understand what makes ExactlyChat different is to experience it.\n\nClick any of these chips or ask me anything else that comes to mind."
+  },
+  {
+   "role": "Visitor",
+   "text": "What makes it different from a normal chatbot?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Two things. First, how it behaves. Most website chatbots waste your time, push an agenda, or ask for your email before they've helped. ExactlyChat is built to work out what a visitor came to do and help them do it. It answers from business information your team approves and says so when it doesn't know. It never pretends to be human, and it gets visitors to a real person when they want one. It asks for contact details only when they're needed for something the visitor asked for.\n\nSecond, someone runs it. With chatbot software, your team does the design, testing, monitoring and improvement, or pays someone else to. With ExactlyChat, we build it, run it, and keep improving it from real conversations, so there's no software for you to manage."
+  }
+ ]
+}

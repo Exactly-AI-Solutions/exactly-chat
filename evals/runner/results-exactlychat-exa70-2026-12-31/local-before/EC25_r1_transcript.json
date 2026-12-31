@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC25",
+  "title": "ExactlyChat scenario 25: Trained on my data",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "So you train the chatbot on our company's data?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not in the sense of model training. We build the chatbot specifically for your business, using information from your website and business materials your team approves. It works from that approved information, and we review it with you and test the chatbot against realistic visitor questions before launch.\n\nYour data isn't used to train any large language model. We don't do it, and our AI model providers don't use data sent through our commercial APIs to train theirs."
+  }
+ ]
+}

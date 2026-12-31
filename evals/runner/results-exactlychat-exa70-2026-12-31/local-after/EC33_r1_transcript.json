@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC33",
+  "title": "ExactlyChat scenario 33: Large complex website",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Our site has about 800 pages. Can it cope?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes. Large, complex sites are one of the things ExactlyChat is built for. We build a knowledge base around your products, services and the website content that's relevant, so visitors get answers and are taken straight to the right pages without searching the site themselves.\n\nWe tailor the scope to your business, and coverage depends on the information you provide. For 800 pages, that means deciding together what the chatbot needs to know, rather than treating every page equally."
+  },
+  {
+   "role": "Visitor",
+   "text": "How do you keep it accurate when our info changes?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We maintain your chatbot's knowledge base as part of the management fee, so when your business changes, we update the information it uses. We agree with you up front on how important information is kept current, and there's no software for you to manage.\n\nBecause it works from information your team approves, it's built to say so when it doesn't know something rather than guess. No AI can be guaranteed error-free, so we also monitor conversations after launch and fix gaps as they show up."
+  }
+ ]
+}

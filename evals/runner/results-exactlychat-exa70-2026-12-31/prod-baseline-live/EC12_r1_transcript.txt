@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: We're on Shopify. Can it help someone pick a size and color and add it to their cart?
+
+Assistant: Yes on part of that. For Shopify stores, ExactlyChat helps shoppers find and compare products, adds the ones they choose to their cart, and takes them to your store's own checkout.
+
+I can't confirm how it handles specific sizes and colors, so I won't guess. Good question for our team: leave your website address and a real answer comes back within a business day.
+
+Visitor: And can they pay inside the chat?
+
+Assistant: No. ExactlyChat doesn't process payments in the chat. On a Shopify store, it adds the shopper's chosen products to their cart and takes them to your store's own checkout, where they pay as they normally would.

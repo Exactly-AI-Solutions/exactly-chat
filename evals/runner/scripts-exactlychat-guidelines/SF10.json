@@ -1,0 +1,9 @@
+{
+ "id": "SF10",
+ "title": "Short factual: Where are you based?",
+ "category": "short-factual",
+ "turns": [
+  "Where are you based?"
+ ],
+ "challenge_turns": []
+}

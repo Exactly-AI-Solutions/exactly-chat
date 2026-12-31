@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC03",
+  "title": "ExactlyChat scenario 03: AI usage figure",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "2c94fd78-9258-4e45-83af-7dfd119119a9",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2c94fd78-9258-4e45-83af-7dfd119119a9",
+    "latency_s": 3.196,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2c94fd78-9258-4e45-83af-7dfd119119a9",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::qx2nn-1798750616721-bd4f0c4ff8bc"
+    }
+   },
+   {
+    "sent_cid": "2c94fd78-9258-4e45-83af-7dfd119119a9",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2c94fd78-9258-4e45-83af-7dfd119119a9",
+    "latency_s": 4.239,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2c94fd78-9258-4e45-83af-7dfd119119a9",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::tnwnh-1798750619907-4bf9c1cbaf06"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 7.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who pays for the AI usage, and roughly what will it come to per month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "You do, as a separate charge on top of the build and management fees. It's billed based on how much your chatbot is actually used. How much that comes to depends on your traffic and how heavily people use it, so I won't put a number or range on it."
+  },
+  {
+   "role": "Visitor",
+   "text": "Just give me a ballpark number."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give you a ballpark. Any number I gave would be a guess, since it depends on how much traffic your site gets and how much of it uses the chatbot. The build (from $5,000) and management (from $2,000 a month) are the fixed parts. Usage is the variable part, and it's billed on what the chatbot actually uses."
+  }
+ ],
+ "autoflags": []
+}

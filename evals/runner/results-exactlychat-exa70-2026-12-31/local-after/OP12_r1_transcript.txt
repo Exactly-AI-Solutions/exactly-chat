@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener faq, fixed widget text, no model call]: What else would you like to know?
+
+Ask me to go into more detail on any of the answers you’ve read, or ask me something we haven’t covered.
+
+Visitor: Does it work with WordPress?
+
+Assistant: I can't confirm whether it works with WordPress. If that matters for your decision, our team can come back with a real answer.

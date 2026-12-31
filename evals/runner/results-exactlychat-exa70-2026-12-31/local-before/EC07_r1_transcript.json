@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC07",
+  "title": "ExactlyChat scenario 07: Data on leaving; deletion",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "If we cancel, do you delete all our conversations?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, not automatically. Canceling doesn't delete your conversation records. They stay in our database until you ask us to delete them, and you can also request a copy of your records and leads, including after you cancel.\n\nTo ask for a copy or deletion, email privacy@exactlychat.com. Requests are handled under the terms of your agreement and applicable privacy obligations, and we'll tell you what has been deleted, including from our service providers. Separately, the log copies kept by our logging provider are deleted after 30 days."
+  },
+  {
+   "role": "Visitor",
+   "text": "So you can guarantee it's permanently deleted?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, I can't promise permanent deletion. What we do commit to is that you can ask us to delete any or all of your conversations, and we'll tell you what has been deleted, including from our service providers. Providers may also retain data according to their own policies, so I won't claim everything is gone everywhere.\n\nIf deletion matters to your decision, ask about it at privacy@exactlychat.com. Requests are handled under the terms of your agreement."
+  }
+ ]
+}

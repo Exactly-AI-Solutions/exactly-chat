@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "MT05",
+  "title": "Multi-turn: Small ecommerce",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We run a small Shopify store, about 40 products. Is this overkill for us?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It might be, and it's worth being straight about that. With about 40 products, shoppers can usually browse the whole catalog without much help, and that's where a chatbot adds the most on larger stores.\n\nIt earns its place when shoppers have questions your product pages don't answer well: which one fits their situation, how products compare, shipping and returns, or anything that makes them hesitate before buying. For Shopify stores, ExactlyChat can also add the products a shopper chooses to their cart and take them to your store's checkout.\n\nThe cost is the other half. Our build starts at $5,000, and management starts at $2,000 a month, plus AI usage billed separately. The first three months start at $11,000 including the build. Whether that makes sense depends on how much traffic you get and how much of it leaves with unanswered questions. Results from any chatbot vary, and we're just launching, so I have no results from other stores to point to.\n\nIf your store gets modest traffic and your product pages already answer most questions, the price is probably hard to justify. If you get a lot of \"does this work for X?\" questions by email or lose shoppers at the consideration stage, it's worth a closer look."
+  },
+  {
+   "role": "Visitor",
+   "text": "What would I actually need to do on my side?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not much, because it's Done For You (DFY): we build, launch, run and keep improving your chatbot, so you don't have to. Your part comes down to three things:\n\n- Help us understand your business.\n- Approve the information the chatbot works from. We start with your website, add what your team knows, such as shipping, returns and the questions customers ask you, and review it with you before launch.\n- Agree on the next steps you want shoppers to take.\n\nWe handle the design, build, testing, launch, hosting, monitoring and updates when your business changes. There's no software to learn and no dashboard to watch. We send regular reports on what we've learned from conversations and what we've improved.\n\nA production chatbot typically launches about three weeks after signing, depending on scope."
+  }
+ ]
+}

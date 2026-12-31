@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What's DFY?
+
+Assistant: DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to. There's no software to learn, no dashboard to monitor and no AI expertise required.

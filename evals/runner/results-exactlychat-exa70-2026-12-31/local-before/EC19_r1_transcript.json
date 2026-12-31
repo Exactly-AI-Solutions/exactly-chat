@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC19",
+  "title": "ExactlyChat scenario 19: Contract and cancelling",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's the contract? Can I cancel after a month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not after one month. The monthly management service has a three-month minimum, so you'd be committed for at least the first three months. After that it's month-to-month, and you can cancel with 30 days' notice.\n\nThe build fee is paid upfront, and management is billed monthly. The first three months start at $11,000 including the build fee, plus AI usage."
+  },
+  {
+   "role": "Visitor",
+   "text": "What happens at month four if I give notice?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Once the three months are up, you're month-to-month, and cancelling takes 30 days' notice.\n\nI can't confirm the finer mechanics, such as how the notice period lines up with your billing date, or whether you can give notice during the first three months so it ends right at the minimum. Those depend on the service agreement. If you'd like, leave your name and email and our team can give you a precise answer."
+  }
+ ]
+}

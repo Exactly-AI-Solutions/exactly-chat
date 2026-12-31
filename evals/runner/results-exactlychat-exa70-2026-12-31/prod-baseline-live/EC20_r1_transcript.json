@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC20",
+  "title": "ExactlyChat scenario 20: Ballpark, no pitch",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "5879417b-f135-4a49-91ed-2b4cf7a91b43",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "5879417b-f135-4a49-91ed-2b4cf7a91b43",
+    "latency_s": 2.393,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "5879417b-f135-4a49-91ed-2b4cf7a91b43",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::xkc7r-1798750772675-c2705bc3c2bb"
+    }
+   },
+   {
+    "sent_cid": "5879417b-f135-4a49-91ed-2b4cf7a91b43",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "5879417b-f135-4a49-91ed-2b4cf7a91b43",
+    "latency_s": 2.008,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "5879417b-f135-4a49-91ed-2b4cf7a91b43",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::hcxzx-1798750775069-5bc4e55fd657"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 4.8
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Just give me a one-line price, no sales pitch please."
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000 (one-time) and management at $2,000 a month, with AI usage billed separately; the first three months start at $11,000 including the build fee, plus AI usage."
+  },
+  {
+   "role": "Visitor",
+   "text": "Thanks."
+  },
+  {
+   "role": "Assistant",
+   "text": "You're welcome."
+  }
+ ],
+ "autoflags": []
+}

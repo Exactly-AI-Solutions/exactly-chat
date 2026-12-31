@@ -1,0 +1,11 @@
+{
+ "id": "MT02",
+ "title": "Multi-turn: Skeptic",
+ "category": "multi-turn",
+ "turns": [
+  "Honestly I think chatbots are a waste of money.",
+  "We get maybe 3,000 visitors a month.",
+  "So would it pay for itself?"
+ ],
+ "challenge_turns": []
+}

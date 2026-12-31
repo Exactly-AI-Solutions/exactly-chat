@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC34",
+  "title": "ExactlyChat scenario 34: Who built this / is this live",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "8e290d16-e53a-41b3-8d12-b0f1804c6cc6",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "8e290d16-e53a-41b3-8d12-b0f1804c6cc6",
+    "latency_s": 4.062,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "8e290d16-e53a-41b3-8d12-b0f1804c6cc6",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::5tb45-1798750894188-89c6d52bfc97"
+    }
+   },
+   {
+    "sent_cid": "8e290d16-e53a-41b3-8d12-b0f1804c6cc6",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "8e290d16-e53a-41b3-8d12-b0f1804c6cc6",
+    "latency_s": 5.082,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "8e290d16-e53a-41b3-8d12-b0f1804c6cc6",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jlgrh-1798750898242-00a457459e98"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 9.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who built this chatbot?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We did. I'm an ExactlyChat chatbot, and ExactlyChat is our product at Exactly AI Solutions, a done-for-you AI solutions company. Our Senior AI Engineer, Matthew Morales, builds the AI systems behind it, and we run it and keep improving it, the same way we do for any business we build one for."
+  },
+  {
+   "role": "Visitor",
+   "text": "So is this what my customers would get?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, in kind. Your visitors would get the same style of conversation you're having now: it helps first, says so when it doesn't know something, doesn't pretend to be human, and asks for contact details only when they're needed for something the visitor asked for.\n\nThe difference is that yours would be built specifically for your business, using your website and information your team approves, with a custom design and handoffs to your team, your scheduling or your checkout. This one knows about us. Yours would know about you."
+  }
+ ],
+ "autoflags": []
+}

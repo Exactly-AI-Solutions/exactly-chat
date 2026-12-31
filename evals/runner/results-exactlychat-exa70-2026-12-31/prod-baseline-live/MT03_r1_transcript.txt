@@ -1,0 +1,21 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: I'm just looking around, no need to sell me anything. What is this?
+
+Assistant: ExactlyChat is our AI website chatbot. It's built to help visitors do what they came to your site to do: get questions answered, compare options, and take the next step, whether that's a purchase, a quote or reaching the right person. And it's fully done for you: we build it, run it and keep improving it, so there's nothing for you to manage.
+
+You're chatting with one right now. Look around as long as you like, and ask me anything.
+
+Visitor: ok
+
+Assistant: Sounds good. I'm here if anything comes up.
+
+Visitor: what's a mirror site
+
+Assistant: A Mirror Site is one of our two free ways to try ExactlyChat. We build a private replica of 5 to 10 pages of your website, with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it the way a visitor would, and share the link with your team.
+
+It's ready within 24 hours, there's no obligation, and nothing changes on your live site. We copy only publicly available pages, never anything behind a login.

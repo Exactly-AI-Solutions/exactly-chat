@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What does the build include?
+
+Assistant: Our build covers custom design, the knowledge base, conversation design, scheduling, handoffs, testing and launch. We build the knowledge base from your website and the business information your team approves, and we test the chatbot against realistic visitor questions before it goes live.
+
+Hosting, monitoring, ongoing improvement and performance reporting aren't part of the build. They're covered by the monthly management fee.

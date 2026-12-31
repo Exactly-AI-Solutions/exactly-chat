@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC23",
+  "title": "ExactlyChat scenario 23: Chip taps",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+    "latency_s": 3.086,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::gvwfh-1798750788980-4cd82a699cea"
+    }
+   },
+   {
+    "sent_cid": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+    "latency_s": 2.681,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::dgw8z-1798750792062-6a082d9af429"
+    }
+   },
+   {
+    "sent_cid": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+    "latency_s": 1.883,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "2ef3faee-ad78-47ca-810d-7e1a2010c9cd",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jdshd-1798750794748-2a6e4aaaef92"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 8.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "[[chip]]Who Can It Help?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat helps three kinds of websites:\n\n- **B2B:** It helps buyers evaluate what you offer, request quotes and connect with the right people on your team.\n- **E-commerce:** It helps shoppers find products, compare options and decide. For Shopify stores, it can add their picks to the cart and take them to your store's checkout.\n- **Complex websites:** It helps visitors find what they need without digging through dozens or hundreds of pages."
+  },
+  {
+   "role": "Visitor",
+   "text": "[[chip]]Can I Test One?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, and it's free. We build you a Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it like a visitor would and share it with your team. Nothing changes on your live site, and there's no obligation.\n\nYou'd get the link within 24 hours. What's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Not yet."
+  },
+  {
+   "role": "Assistant",
+   "text": "No problem. What else would you like to know?"
+  }
+ ],
+ "autoflags": []
+}

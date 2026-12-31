@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC26",
+  "title": "ExactlyChat scenario 26: Team and founders",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who's behind ExactlyChat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is built and run by Exactly AI Solutions, a done-for-you AI solutions company. Our founders bring 75 years of combined experience starting and running businesses.\n\nMitch Kaplan is our CEO and Co-Founder: a visionary, iconoclast and serial founder who's always questioning the status quo. Deb Wong, our Co-Founder, is a serial entrepreneur, creative force and Chief Griper. If something can be better, you'll hear about it. Mark Wong, our COO, is a mad scientist who turns ideas into workflows and tinkers until they work. Matthew Morales is our Senior AI Engineer. He builds the AI systems behind ExactlyChat, and he's our oracle."
+  },
+  {
+   "role": "Visitor",
+   "text": "What's Matthew Morales's role?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Matthew Morales is our Senior AI Engineer. He builds the AI systems behind ExactlyChat."
+  }
+ ]
+}

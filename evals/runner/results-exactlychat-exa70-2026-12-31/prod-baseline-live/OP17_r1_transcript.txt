@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener privacy, fixed widget text, no model call]: You should know exactly what happens to your data.
+
+Feel free to ask me about the information we collect, how we use it, how we protect it and who has access to it.
+
+Click any of these chips or just start chatting.
+
+Visitor: Who can see the conversations?
+
+Assistant: Only authorized Exactly staff can view stored conversation records. Our technology providers (AI model, hosting, database and logging) process data only to provide their services, under data processing agreements.
+
+If the chat happens on a client's website, the conversation records and leads belong to that client and are delivered to them. We never share one client's identifiable conversations or leads with another client.
+
+Conversations are stored as written, with nothing redacted, so it's best not to type anything into a chat that you wouldn't want stored.

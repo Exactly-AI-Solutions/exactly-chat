@@ -1,0 +1,33 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How would I know it's working after launch?
+
+Assistant: We agree with you up front on what counts as working: meaningful next steps and business results, not just how much people chat. We measure against those and track outcomes wherever they're measurable. Engagement alone isn't a result, and we don't treat it as one.
+
+You see it in the Report Card, which covers:
+
+- Your chatbot's conversation activity
+- Measurable next steps taken, such as sales inquiries
+- What we've learned about your visitors
+- The improvements we've made because of it
+
+You'd get an early update at about two weeks, a first full report after one month, and then a report every two weeks. There's nothing to log into, since we send the reports and do the improving.
+
+The reports also show what visitors ask and where they struggle, which sometimes points to changes your website itself could use. Results from any chatbot vary, so the reports are there to show you what's actually happening on your site.
+
+Visitor: What's in the Report Card?
+
+Assistant: The Report Card shows four things:
+
+- **Conversation activity:** how many conversations your chatbot had.
+- **Measurable next steps:** such as sales inquiries and other actions visitors took.
+- **What we learned:** what visitors are looking for, what they ask, and where they struggle.
+- **What we improved:** the changes we made to your chatbot because of it.
+
+Expect an early update at about two weeks, a first full report after one month, then a report every two weeks.
+
+As an illustration only, not a real client's result: a Report Card might show that visitors kept asking about installation timelines that were hard to find on the website. The "What we improved" section would then note that we strengthened the chatbot's installation answers and recommended website changes.

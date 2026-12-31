@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF03",
+  "title": "Short factual: How long does setup take?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "684393a8-a43c-4ee9-a29e-56b5d0063739",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "684393a8-a43c-4ee9-a29e-56b5d0063739",
+    "latency_s": 3.488,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "684393a8-a43c-4ee9-a29e-56b5d0063739",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jgkrx-1798750847758-183e49bf19ea"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.0
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How long does setup take?"
+  },
+  {
+   "role": "Assistant",
+   "text": "A production chatbot typically launches about three weeks after signing, depending on scope."
+  }
+ ],
+ "autoflags": []
+}

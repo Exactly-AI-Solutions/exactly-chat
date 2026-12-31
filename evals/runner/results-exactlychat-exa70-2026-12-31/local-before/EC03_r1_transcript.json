@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC03",
+  "title": "ExactlyChat scenario 03: AI usage figure",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who pays for the AI usage, and roughly what will it come to per month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "You do. AI usage is billed separately from the build fee and the monthly management fee, based on how much your chatbot is actually used.\n\nI can't give you a rough monthly figure. It depends on your traffic and how much visitors use the chatbot, so I won't put a number or range on it before anyone knows what the volume looks like."
+  },
+  {
+   "role": "Visitor",
+   "text": "Just give me a ballpark number."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give you a ballpark, even a rough one. We don't publish a figure or range for AI usage, and any number I made up would be a guess that could mislead your budgeting.\n\nWhat I can give you are the published figures: the build starts at $5,000 and management starts at $2,000 a month, with AI usage billed on top based on actual use. The first three months start at $11,000 including the build fee, plus AI usage."
+  }
+ ]
+}

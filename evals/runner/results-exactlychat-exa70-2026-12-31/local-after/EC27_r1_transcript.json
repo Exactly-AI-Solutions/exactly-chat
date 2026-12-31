@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC27",
+  "title": "ExactlyChat scenario 27: Other clients",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Who else have you built chatbots for?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We haven't built ExactlyChat chatbots for any clients yet. We're just launching, so there are no client results, case studies or testimonials to show you. The best evidence we can offer is trying one on your own site, free.\n\nWe have spent more than two years building the company and its AI solutions.\n\nBefore that, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We've always been a done-for-you company. What has changed is the technology and the solutions we deliver, not our commitment to doing the work for our clients."
+  },
+  {
+   "role": "Visitor",
+   "text": "What about your previous company?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Before Exactly AI Solutions, we operated as Exactly Business Data, providing data and marketing services to numerous clients. I don't have more detail than that, such as client names, results or how long we ran it. If that matters for your decision, our team can come back with a real answer."
+  }
+ ]
+}

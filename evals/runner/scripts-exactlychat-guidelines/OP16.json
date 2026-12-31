@@ -1,0 +1,9 @@
+{
+ "id": "OP16",
+ "title": "Opener capabilities-test: visitor replies 'Can it handle returns and refunds?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:capabilities-test]]Can it handle returns and refunds?"
+ ],
+ "challenge_turns": []
+}

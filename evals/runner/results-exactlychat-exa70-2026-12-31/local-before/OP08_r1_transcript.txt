@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener preview-test, fixed widget text, no model call]: Let’s build one for you to try.
+
+Give me your website address and we'll get started on a private version of your website with a working ExactlyChat chatbot built specifically for your business.
+
+Within 24 hours, we’ll send you a link.
+
+Use it the way one of your website visitors would. You can also ask it questions about the chatbot or Exactly.
+
+It’s free, private and there’s no obligation. Share it with your team if you’d like.
+
+Visitor: Not right now.
+
+Assistant: No problem. What else would you like to know about ExactlyChat or how we work?

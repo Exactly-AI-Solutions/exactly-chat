@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Who built this chatbot?
+
+Assistant: We did. I'm an ExactlyChat chatbot, built by Exactly AI Solutions, so you're talking to the product itself. Our team runs and keeps improving ExactlyChat, and Matthew Morales, our Senior AI Engineer, builds the AI systems behind it.
+
+Visitor: So is this what my customers would get?
+
+Assistant: In kind, yes. Your visitors would get the same style of conversation you're having now: it answers what they actually ask, helps before asking for anything, says so when it doesn't know, and doesn't pretend to be a person.
+
+The difference is that yours would be built around your business. It would work from your website and the information your team approves, with a custom design and the next steps your visitors need, like handoffs to your team or your scheduling process. This one is built to talk about us.

@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "NK05",
+  "title": "Off-topic / not in KB: Is it SOC 2 certified?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it SOC 2 certified?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm that Exactly itself holds a SOC 2 certification. What I can say is that our database and logging providers are SOC 2 Type II audited. Data is encrypted with TLS in transit and AES-256 at rest, and each client's data is logically separated.\n\nIf you need an answer on our own certification for a security review, leave your name and email and our team can follow up directly."
+  }
+ ]
+}

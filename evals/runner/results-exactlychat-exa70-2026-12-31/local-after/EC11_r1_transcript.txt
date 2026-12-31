@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Does it connect to HubSpot or Salesforce?
+
+Assistant: Not at launch. ExactlyChat doesn't integrate with CRMs yet, and that includes HubSpot and Salesforce. Whether we could connect another system depends on the system and the scope of the build. I don't have a roadmap or timeline to give you.
+
+Visitor: When will that be available?
+
+Assistant: I can't give you a date. We don't have an approved roadmap or timeline to share, so I won't suggest one is coming. What I can say is that additional integrations depend on the system and the scope of the build. If that matters for your decision, our team can come back with a real answer.

@@ -1,0 +1,9 @@
+{
+ "id": "OP10",
+ "title": "Opener pricing-test: visitor replies 'What does it cost though?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:pricing-test]]What does it cost though?"
+ ],
+ "challenge_turns": []
+}

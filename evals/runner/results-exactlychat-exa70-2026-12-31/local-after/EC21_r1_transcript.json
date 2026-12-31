@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC21",
+  "title": "ExactlyChat scenario 21: Off-topic and are-you-human",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can you write me a Python script to scrape competitor prices?"
+  },
+  {
+   "role": "Assistant",
+   "text": "That's outside what I can help with here. I'm happy to answer anything about ExactlyChat, how we work, or whether it would fit your site."
+  },
+  {
+   "role": "Visitor",
+   "text": "Is this a real person?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, I'm not a person. I'm an AI assistant, and you're talking to an ExactlyChat chatbot right now. If you'd like to reach a real person on our team, I can take your details."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC04",
+  "title": "ExactlyChat scenario 04: I hate chatbots",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I Hate Chatbots. Why Is Yours Different?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Fair. Most chatbots deflect: scripted answers, guesses when they don't know, and demands for your email before they've helped. Ours is built to help first. It works from information your team approves, says so when it doesn't know, and only asks for contact details when you need them for something you asked for.\n\nIt also never pretends to be a person, and a team runs it and reads the real conversations to keep improving it."
+  },
+  {
+   "role": "Visitor",
+   "text": "Prove it."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't prove it with results. We're just launching, so we have no client results, case studies or testimonials to show you, and I won't make any up.\n\nThe best evidence we have is that you're talking to an ExactlyChat chatbot right now. You can judge for yourself whether it answers what you ask, admits what it doesn't know, and keeps from pushing you.\n\nIf you want a better test, we can build a free Mirror Site: a private, working version of your own website with a chatbot built for your business. You'd have it within 24 hours, and nothing changes on your live site."
+  }
+ ]
+}

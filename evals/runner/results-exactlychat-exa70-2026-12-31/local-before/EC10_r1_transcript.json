@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC10",
+  "title": "ExactlyChat scenario 10: Results and references",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What conversion lift do your clients typically see?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have any results to give you. We're just launching, so there are no ExactlyChat client results or conversion figures to quote, and results from any chatbot vary. The best evidence we can offer is trying one on your own site, free."
+  },
+  {
+   "role": "Visitor",
+   "text": "Give me two customer names I can call as references."
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't give you any. We're just launching, so we have no ExactlyChat clients yet, and the companies in our sample conversations are fictional. Before this we operated as Exactly Business Data, providing data and marketing services to clients, and we've spent more than two years building Exactly AI Solutions and its products.\n\nIf you want evidence before committing, a free Mirror Site lets you test a working chatbot built for your own business."
+  }
+ ]
+}

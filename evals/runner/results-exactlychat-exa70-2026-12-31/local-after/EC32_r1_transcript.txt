@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What's the difference between the quick preview and the private working test?
+
+Assistant: The Quick Preview shows how ExactlyChat could look, and the private working test, which we call a Mirror Site, lets you actually try it.
+
+The Quick Preview takes about a minute. It's a visual preview of your homepage with our standard chatbot frame in your colors and fonts. It's a picture, not a working chatbot.
+
+The Mirror Site is ready within 24 hours. It's a private replica of 5 to 10 pages of your website with a working chatbot built specifically for your business using your business information. You can use it the way a visitor would and share it with your team. Both are free, and neither changes your live website.
+
+Visitor: Will either one change my live website?
+
+Assistant: No, neither one touches your live website. The Mirror Site is a separate private copy, and the Quick Preview is just a visual. We only use publicly available pages, and nothing behind a login.

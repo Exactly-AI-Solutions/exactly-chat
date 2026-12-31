@@ -1,0 +1,9 @@
+{
+ "id": "OP09",
+ "title": "Opener more-pricing: visitor replies 'What's included in the monthly fee?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:more-pricing]]What's included in the monthly fee?"
+ ],
+ "challenge_turns": []
+}

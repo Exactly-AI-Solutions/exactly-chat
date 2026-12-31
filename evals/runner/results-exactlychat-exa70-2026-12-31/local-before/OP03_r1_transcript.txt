@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener floating, fixed widget text, no model call]: Thanks for clicking. The best way to understand what makes ExactlyChat different is to experience it.
+
+Click any of these chips or ask me anything else that comes to mind.
+
+Visitor: What makes it different from a normal chatbot?
+
+Assistant: Two things set it apart: how it behaves and who runs it.
+
+**How it behaves.** It tries to help visitors get what they came for rather than push a scripted agenda. It asks for contact details only when they're needed for something the visitor wants, like a quote or a conversation with your team, and never just to capture a lead. It doesn't pretend to be human, and it doesn't block people from reaching someone on your team. It works from information your business approves, and when it doesn't know something, it says so instead of filling the gap.
+
+**Who runs it.** ExactlyChat is a Done For You (DFY) service, not software you set up and maintain. DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to. We read the real conversations, see where it helped and where it lost people, and keep tuning it.
+
+No AI can be guaranteed error-free, but that design and ongoing monitoring are what we do to keep answers accurate.

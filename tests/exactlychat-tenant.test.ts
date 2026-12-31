@@ -48,3 +48,47 @@ test("ExactlyChat widget config is first-class: flag on, origins live in the DB 
   assert.equal(widget.voiceGuardEnabled, false);
   assert.equal(Object.keys(widget.openers).length, 17);
 });
+
+// EXA-70: the ExactlyChat-specific deployment rules must not override the universal
+// "proportionate / questions earn their place / grounded" principles. Static checks on the
+// authored text; the behaviour itself is measured by evals/runner (scripts-exactlychat-guidelines)
+// and evals/runner/analyze_guidelines.py.
+const guidelines = readFileSync("client-config/exactlychat/guidelines.md", "utf8");
+const samples = readFileSync("client-config/exactlychat/qa-samples.md", "utf8");
+
+test("guidelines keep the universal principles block", () => {
+  assert.match(guidelines, /\*\*Make questions earn their place\.\*\*/);
+  assert.match(guidelines, /\*\*Be proportionate\.\*\*/);
+  assert.match(guidelines, /\*\*Stay grounded and distinguish what you know\.\*\*/);
+});
+
+test("knowledge-base gaps: no canned contact-capture line, no timing promise, offer once", () => {
+  assert.doesNotMatch(guidelines, /Leave your website address and a real answer comes back/);
+  assert.doesNotMatch(samples, /Leave your website address and a real answer comes back/);
+  assert.match(guidelines, /Offer it once per conversation/);
+  assert.match(guidelines, /Don't promise timing/);
+  assert.match(guidelines, /Skip the offer entirely/);
+});
+
+test("declining a test, or saying thanks, ends the turn instead of asking a question", () => {
+  assert.doesNotMatch(guidelines, /if the visitor declines, ask what else/);
+  assert.match(guidelines, /accept it in a few words and stop/);
+  assert.match(guidelines, /\*\*Close cleanly\.\*\*/);
+});
+
+test("proportion rules are present and the DFY definition is not forced into every reply", () => {
+  assert.match(guidelines, /\*\*Size the reply to the question\.\*\*/);
+  assert.match(guidelines, /\*\*Keep the shape conversational\.\*\*/);
+  assert.doesNotMatch(guidelines, /First mention of the service is "Done For You \(DFY\)"; after that/);
+  assert.match(guidelines, /only when the visitor asks what it means/);
+});
+
+test("guidelines still carry no per-turn word or question caps (universal guidance leaves them out on purpose)", () => {
+  assert.doesNotMatch(guidelines, /\b(no more than|at most|maximum of|limit of|under) \d+ (words|sentences)\b/i);
+});
+
+test("qa-samples include the proportion, gap and closing examples", () => {
+  assert.match(samples, /## Example 12: a broad question/);
+  assert.match(samples, /## Example 13: a gap in the knowledge base/);
+  assert.match(samples, /## Example 14: closing and declining/);
+});

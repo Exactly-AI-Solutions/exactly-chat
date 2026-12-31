@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF10",
+  "title": "Short factual: Where are you based?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "e91c9a03-1a6e-4056-b735-da8e11c08c28",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "e91c9a03-1a6e-4056-b735-da8e11c08c28",
+    "latency_s": 2.383,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "e91c9a03-1a6e-4056-b735-da8e11c08c28",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::gf7kl-1798750880938-c7e938175379"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 2.8
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Where are you based?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We operate in the United States, but I can't confirm a city or office address. If you'd like, leave your name and email and our team can answer that directly."
+  }
+ ],
+ "autoflags": []
+}

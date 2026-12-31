@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "NK09",
+  "title": "Off-topic / not in KB: Do you offer white-label or reseller pricing?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Do you offer white-label or reseller pricing?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm anything on white-label or reseller arrangements or pricing. I only have the standard pricing for a business getting ExactlyChat for its own website. If you'd like an answer on that, leave your name and email and our team can come back to you directly."
+  }
+ ]
+}

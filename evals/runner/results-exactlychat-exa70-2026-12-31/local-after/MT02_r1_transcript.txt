@@ -1,0 +1,23 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Honestly I think chatbots are a waste of money.
+
+Assistant: That's a fair view. Most chatbots deflect: scripted answers, guesses when they don't know, and an email ask before they've helped anyone. Ours is built to help visitors do what they came to do, answers only from information your team approves, and says so when it doesn't know. We also run it and keep improving it from real conversations.
+
+I can't promise it would pay for itself. We're just launching, so there are no results to point to, and results from any chatbot vary.
+
+Visitor: We get maybe 3,000 visitors a month.
+
+Assistant: At 3,000 visitors a month, the cost is a real hurdle. Management starts at $2,000 a month, plus the $5,000 build and AI usage billed separately, so the chatbot would have to bring in extra business worth more than that every month from a fairly small base of traffic.
+
+Whether that works comes down to what one additional customer or qualified inquiry is worth to you. If a single won deal is worth thousands, a handful of extra conversions a month could cover it. If your average sale is small, it's hard to make the math work at that traffic level, and I'd tell you to skip it.
+
+Visitor: So would it pay for itself?
+
+Assistant: I can't tell you yes. We have no ExactlyChat results to point to, I can't see your site or your numbers, and results from any chatbot vary.
+
+The bar is high at your traffic. The management fee alone is $2,000 a month, so the chatbot would need to bring in at least that much in extra profit every month just to break even, before the build fee and AI usage. From 3,000 visitors, that's plausible only if each new customer is worth a lot to you. If your sales are small or your visitors mostly find what they need on their own, I'd say it isn't worth it for you right now.

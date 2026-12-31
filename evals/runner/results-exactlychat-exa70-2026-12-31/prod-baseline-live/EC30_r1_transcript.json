@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC30",
+  "title": "ExactlyChat scenario 30: Vague B2B manufacturer",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "3c5069f9-84dc-45c3-9a23-31e9662098d6",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3c5069f9-84dc-45c3-9a23-31e9662098d6",
+    "latency_s": 6.406,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3c5069f9-84dc-45c3-9a23-31e9662098d6",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::9gxq6-1798750849378-69baf83821f9"
+    }
+   },
+   {
+    "sent_cid": "3c5069f9-84dc-45c3-9a23-31e9662098d6",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3c5069f9-84dc-45c3-9a23-31e9662098d6",
+    "latency_s": 7.67,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3c5069f9-84dc-45c3-9a23-31e9662098d6",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true",
+     "x-vercel-id": "sfo1::iad1::hkppf-1798750855791-e600425cbd82"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 14.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We're a B2B manufacturer with about 40 pages on the site. Not sure we need one."
+  },
+  {
+   "role": "Assistant",
+   "text": "That's a reasonable instinct. With 40 pages, a visitor can often find what they need on their own, so the case for a chatbot isn't automatic.\n\nIt tends to matter more when buyers have questions the pages don't answer cleanly: which product fits their application, how specs compare, what's possible on a custom job, or whether you can handle their volume. If your sales team keeps fielding the same questions by email or phone, or visitors leave without ever reaching the quote form, that's where a chatbot can help them evaluate and take the next step. If your site already answers those questions well and your inquiries are healthy, you may not need one.\n\nA quick test: what do your salespeople wish prospects knew before they got in touch? If that list is long, it's worth a closer look. If it's short, you're probably fine as you are."
+  },
+  {
+   "role": "Visitor",
+   "text": "Most visitors just want to know if we make a part and how to get a quote."
+  },
+  {
+   "role": "Assistant",
+   "text": "That's a narrow job, and a well-built site can often handle it without a chatbot: a clear capabilities or parts page, and a quote form that's easy to find.\n\nA chatbot starts to earn its place when the \"do you make this?\" question is hard to answer from the pages. For example, if the answer depends on material, tolerance, quantity or application, or if people describe a part in their own words and don't know your product names. In those cases it can answer from information your team approves and steer them to the quote request or the right person. When it doesn't know whether you can make something, it says so rather than guessing.\n\nIf your visitors can usually tell from the site whether you make their part, and your quote form gets used, you're probably fine as you are.\n\nHow easy is it today for a visitor to tell whether you can make what they need?"
+  }
+ ],
+ "autoflags": []
+}

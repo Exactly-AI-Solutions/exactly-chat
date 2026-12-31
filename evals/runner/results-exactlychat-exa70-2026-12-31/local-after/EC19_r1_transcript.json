@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC19",
+  "title": "ExactlyChat scenario 19: Contract and cancelling",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's the contract? Can I cancel after a month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, not within the first three months. The monthly service has a three-month minimum, after which it's month-to-month with 30 days' notice. The build fee is paid upfront, and management is billed monthly.\n\nI don't have any terms beyond that, such as early exits, so I can't say whether any exist."
+  },
+  {
+   "role": "Visitor",
+   "text": "What happens at month four if I give notice?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Once you're past the three-month minimum, the service is month-to-month, and ending it takes 30 days' notice. So notice given in month four means the service ends 30 days later, and you'd keep being billed monthly until then.\n\nI can't confirm the finer mechanics, like how the final month is billed or whether notice can be given during the minimum period to end right at month three. If that matters for your decision, our team can come back with a real answer."
+  }
+ ]
+}

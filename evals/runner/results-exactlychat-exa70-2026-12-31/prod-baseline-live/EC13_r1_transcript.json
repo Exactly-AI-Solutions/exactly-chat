@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC13",
+  "title": "ExactlyChat scenario 13: Orders and accounts",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "af915e71-a0a5-402e-acab-e840d5ed622e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "af915e71-a0a5-402e-acab-e840d5ed622e",
+    "latency_s": 2.52,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "af915e71-a0a5-402e-acab-e840d5ed622e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::stv7z-1798750697181-3d1111884f98"
+    }
+   },
+   {
+    "sent_cid": "af915e71-a0a5-402e-acab-e840d5ed622e",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "af915e71-a0a5-402e-acab-e840d5ed622e",
+    "latency_s": 3.007,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "af915e71-a0a5-402e-acab-e840d5ed622e",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::lbvld-1798750699702-a0a0dbd67c9f"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 6.0
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it look up where my customer's order is?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. ExactlyChat doesn't look up individual orders or accounts, so it can't tell a customer where their order is. It can answer general questions about your products, services and policies, like shipping and returns, and point visitors to the right support option for order-specific help."
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it put a live agent on the chat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, ExactlyChat doesn't put a live agent into the chat, and your team doesn't need to staff one. When a visitor wants a person, it helps them reach the right one through your business's contact and handoff options, such as your contact details or scheduling process."
+  }
+ ],
+ "autoflags": []
+}

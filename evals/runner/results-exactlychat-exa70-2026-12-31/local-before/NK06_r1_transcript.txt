@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Can it do voice calls?
+
+Assistant: Voice calls aren't something I can confirm. ExactlyChat is a website chatbot, and what I know about it covers text conversations on your site, not phone or voice.
+
+If you'd like a real answer on that, leave your website address and one comes back within a business day.

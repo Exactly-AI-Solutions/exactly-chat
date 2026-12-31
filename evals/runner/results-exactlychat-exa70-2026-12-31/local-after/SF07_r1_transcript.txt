@@ -1,0 +1,11 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is it GDPR compliant?
+
+Assistant: I can't confirm GDPR compliance. What I can tell you is that we operate in the United States, and if you use our services from elsewhere, your information is transferred to and processed in the U.S. Our privacy policy also lets people ask to access, correct, delete or restrict the use of their personal information, and data is encrypted in transit and at rest.
+
+If GDPR matters for your decision, our team can come back with a real answer. I'd just need your name and email.

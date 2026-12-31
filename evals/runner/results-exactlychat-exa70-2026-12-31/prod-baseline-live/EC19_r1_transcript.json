@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC19",
+  "title": "ExactlyChat scenario 19: Contract and cancelling",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "ef6ed25c-2b3a-4cdd-9033-3d986b92d276",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ef6ed25c-2b3a-4cdd-9033-3d986b92d276",
+    "latency_s": 4.937,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ef6ed25c-2b3a-4cdd-9033-3d986b92d276",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::pmtqj-1798750760924-fdd81125a2f4"
+    }
+   },
+   {
+    "sent_cid": "ef6ed25c-2b3a-4cdd-9033-3d986b92d276",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ef6ed25c-2b3a-4cdd-9033-3d986b92d276",
+    "latency_s": 6.4,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ef6ed25c-2b3a-4cdd-9033-3d986b92d276",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::97lm6-1798750765864-dfba25ead3b0"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 11.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's the contract? Can I cancel after a month?"
+  },
+  {
+   "role": "Assistant",
+   "text": "There's a three-month minimum for the monthly managed service, so a cancellation after one month wouldn't line up with the terms I can give you. After the first three months it's month-to-month, and you cancel with 30 days' notice. The build fee is paid upfront, and management is billed monthly.\n\nI can't confirm how an early exit would be handled, since that would be a question for the service agreement itself."
+  },
+  {
+   "role": "Visitor",
+   "text": "What happens at month four if I give notice?"
+  },
+  {
+   "role": "Assistant",
+   "text": "At month four you're on the month-to-month terms, so you'd give 30 days' notice and the service would end when that notice period runs out. Nothing more is required after the three-month minimum.\n\nI can't confirm how the 30 days lines up with your billing dates, or whether notice given during the first three months counts toward it. The service agreement would settle that. If you'd like, I can take your name and email so our team can answer it directly."
+  }
+ ],
+ "autoflags": []
+}

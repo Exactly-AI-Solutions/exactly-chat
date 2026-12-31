@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Assistant [opener final-ask, fixed widget text, no model call]: What more would you like to know about us?
+
+We can get into anything from the way our chatbots interact with website visitors to how we'd build, manage and continually improve one for your business.
+
+Click any of these chips or just start chatting.
+
+Visitor: How do you keep improving it?
+
+Assistant: We read the real conversations your chatbot has and look at where it helped, where it lost people, and what should change. Then we make those changes: sharpening answers, keeping its business information current, and sometimes recommending changes to your website when visitors struggle to find something. That's part of the monthly management, not an add-on.
+
+You see the results in the Report Card, which covers conversation activity, the next steps visitors took, what we learned and what we improved. You'd get an early update at about two weeks, a first full report after one month, then reports every two weeks. What we learn across all our work also improves how we design and tune chatbots generally, but your business's information never carries over to anyone else's chatbot.

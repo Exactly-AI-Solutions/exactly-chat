@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: I'm interested in trying it
+
+Assistant: We can set up a free Mirror Site for you: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business. You'd get a link within 24 hours, and nothing changes on your live site.
+
+What's your website address?
+
+Visitor: acme-hvac.example
+
+Assistant: Thanks. Which company and where, so I get the right one, and what email should we send the link to?
+
+Visitor: Acme HVAC, Denver Colorado, sam@acme-hvac.example
+
+Assistant: Got it: Acme HVAC in Denver, Colorado, at acme-hvac.example, with the link going to sam@acme-hvac.example. We'll send it within 24 hours.

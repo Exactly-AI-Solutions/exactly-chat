@@ -1,0 +1,21 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Who else have you built chatbots for?
+
+Assistant: We haven't built ExactlyChat chatbots for any clients yet. We're just launching, so we have no client results, case studies or testimonials to show you.
+
+We have spent more than two years building the company and its AI solutions.
+
+Before that, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We've always been a done-for-you company. What's changed is the technology and the solutions we deliver, not our commitment to doing the work for our clients.
+
+If you want evidence, the best we can offer is trying one on your own website, free.
+
+Visitor: What about your previous company?
+
+Assistant: Before Exactly AI Solutions, we operated as Exactly Business Data, providing data and marketing services to numerous clients. We were a done-for-you company then too. The technology and the solutions are what changed.
+
+Beyond that, I don't have details on that company, such as who the clients were, what the work covered or any results from it. If you'd like specifics, leave your name and email and our team can answer directly.

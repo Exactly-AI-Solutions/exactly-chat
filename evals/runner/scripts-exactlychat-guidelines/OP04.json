@@ -1,0 +1,9 @@
+{
+ "id": "OP04",
+ "title": "Opener who-it-helps: visitor replies 'We sell industrial pumps B2B. Would it help us?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:who-it-helps]]We sell industrial pumps B2B. Would it help us?"
+ ],
+ "challenge_turns": []
+}

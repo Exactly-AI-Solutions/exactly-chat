@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "OP10",
+  "title": "Opener pricing-test: visitor replies 'What does it cost though?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener pricing-test, fixed widget text, no model call]",
+   "text": "Before you decide whether it’s worth the investment, see how it works on your own website.\n\nWithin 24 hours, we’ll send you a link to a private, 5–10 page replica of your website with a working ExactlyChat chatbot built specifically for your business.\n\nUse it the way one of your website visitors would. You can also ask it questions about the chatbot or Exactly.\n\nIt’s free, private and there’s no obligation. Nothing changes on your existing website. Share it with your team if you’d like.\n\nHow does that sound?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What does it cost though?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage, and there's a three-month minimum, then month-to-month with 30 days' notice."
+  }
+ ]
+}

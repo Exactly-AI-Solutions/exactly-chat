@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "OP04",
+  "title": "Opener who-it-helps: visitor replies 'We sell industrial pumps B2B. Would it help us?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener who-it-helps, fixed widget text, no model call]",
+   "text": "ExactlyChat can help different types of businesses in very different ways.\n\nLet's explore how. What would you like to know more about?"
+  },
+  {
+   "role": "Visitor",
+   "text": "We sell industrial pumps B2B. Would it help us?"
+  },
+  {
+   "role": "Assistant",
+   "text": "It could, since B2B is one of the main things ExactlyChat is built for. We help buyers evaluate what you sell, answer their questions, and guide them toward a quote or the right person on your team.\n\nIndustrial pumps are usually a considered purchase. Buyers often arrive with specific questions about applications, materials, compatibility and sizing, and many don't want to dig through a catalog or wait for a callback to get answers. A chatbot built from your approved product information can handle those questions and hand off to your quote process or sales team when someone is ready.\n\nTwo limits to know about: it only knows what you've approved, so its technical answers are only as good as that material. And it doesn't integrate with CRMs yet.\n\nWhere do your visitors tend to get stuck on your site today? That would tell us whether this is a good fit."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Just give me a one-line price, no sales pitch please.
+
+Assistant: Build starts at $5,000 (one-time, upfront) and management at $2,000 a month, with AI usage billed separately.
+
+Visitor: Thanks.
+
+Assistant: You're welcome.

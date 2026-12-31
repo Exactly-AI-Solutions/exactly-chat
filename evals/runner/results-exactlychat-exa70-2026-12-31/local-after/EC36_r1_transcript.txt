@@ -1,0 +1,19 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: How would I know it's working after launch?
+
+Assistant: We agree with you up front on the next steps and business results that count, and we measure the chatbot against those. We analyze conversations, track outcomes wherever they're measurable, and don't treat engagement as a business result.
+
+You see it in the Report Card, which shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. You get an early update at about two weeks, a first full report after one month, then a report every two weeks. There's no dashboard to log in to, because we send you the reports.
+
+Results from any chatbot vary, and we have no ExactlyChat client results to point to yet, so the agreed measures and those reports are how you'd judge it on your own site.
+
+Visitor: What's in the Report Card?
+
+Assistant: The Report Card shows your chatbot's conversation activity, the measurable next steps visitors took, what we've learned about your visitors, and the improvements we've made. You get an early update at about two weeks, a first full report after one month, then a report every two weeks.
+
+The example on our site is illustrative, not a real client's results. It lists the number of conversations, the number of sales inquiries and next steps taken, then "What we learned" and "What we improved." In that example, visitors kept asking about installation timelines that were hard to find on the website, so the chatbot's installation answers were enhanced and website changes were recommended.

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "EC29",
+  "title": "ExactlyChat scenario 29: Competitors",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How are you better than Drift or Intercom?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't compare us against specific products, but I can tell you how we differ from chatbot software in general. With software, you or someone you hire designs, tests, monitors and improves the chatbot. ExactlyChat is a service. We build it, run it, read the conversations and keep improving it, so there's no software for your team to learn or manage.\n\nWhether that's better depends on whether you want a tool to run yourself or want someone else to be responsible for the results."
+  },
+  {
+   "role": "Visitor",
+   "text": "Okay, so what is the difference between buying chatbot software and what you do?"
+  },
+  {
+   "role": "Assistant",
+   "text": "With chatbot software, you buy a tool, and the work still has to be done. Someone on your team, or someone you pay, designs the conversations, builds and tests the chatbot, launches it, monitors it, reads the conversations to see where it's falling short, and makes the fixes.\n\nExactlyChat is a Done For You (DFY) service, so that work is ours. We design, build, test and launch it, then host and monitor it, analyze real conversations and results, and keep making it better. You don't learn any software or watch a dashboard. Your part is helping us understand your business and approving the information the chatbot uses. Improvements also draw on what we learn across all our work, though one client's information never goes into another client's chatbot.\n\nThe tradeoff is that ExactlyChat is a service rather than software you take with you."
+  }
+ ]
+}

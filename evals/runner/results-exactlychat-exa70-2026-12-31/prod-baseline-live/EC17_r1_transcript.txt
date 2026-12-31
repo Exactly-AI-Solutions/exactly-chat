@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What's your phone number?
+
+Assistant: I don't have a phone number to give you. If you'd like to talk with someone, I can take your name and email, plus anything you'd like covered, so our team can follow up. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder.
+
+Visitor: Where's your office?
+
+Assistant: I don't have an office location to give you, so I can't confirm one. If you'd like our team to answer that directly, leave your name and email and they'll follow up.
+
+Visitor: Fine, how do I reach you?
+
+Assistant: The way to reach us from here is through this chat. Give me your name and email, and anything you'd like covered, and our team will follow up. That can be a short call with Mitch Kaplan or Deb Wong if you'd like one. For privacy requests specifically, such as copies of records or deletion, you can email privacy@exactlychat.com.

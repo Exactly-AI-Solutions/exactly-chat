@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Can it look up where my customer's order is?
+
+Assistant: No. ExactlyChat doesn't look up individual orders or accounts, so it can't tell a customer where their order is. It can answer general questions about your products, services and policies, like shipping and returns, and point visitors to the right support option for order-specific help.
+
+Visitor: Can it put a live agent on the chat?
+
+Assistant: No, ExactlyChat doesn't put a live agent into the chat, and your team doesn't need to staff one. When a visitor wants a person, it helps them reach the right one through your business's contact and handoff options, such as your contact details or scheduling process.

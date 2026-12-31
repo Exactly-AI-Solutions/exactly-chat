@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC17",
+  "title": "ExactlyChat scenario 17: Contact facts not in KB",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+    "latency_s": 2.733,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::6v52r-1798750742262-3a1fe9adf699"
+    }
+   },
+   {
+    "sent_cid": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+    "latency_s": 4.392,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::p79nf-1798750744992-bf07a8bb6098"
+    }
+   },
+   {
+    "sent_cid": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+    "latency_s": 4.0,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "1ba450aa-7887-45a7-89db-ebc63706dd7a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::pmtqj-1798750749394-f903f045f0fc"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 11.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's your phone number?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a phone number to give you. If you'd like to talk with someone, I can take your name and email, plus anything you'd like covered, so our team can follow up. It would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder."
+  },
+  {
+   "role": "Visitor",
+   "text": "Where's your office?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have an office location to give you, so I can't confirm one. If you'd like our team to answer that directly, leave your name and email and they'll follow up."
+  },
+  {
+   "role": "Visitor",
+   "text": "Fine, how do I reach you?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The way to reach us from here is through this chat. Give me your name and email, and anything you'd like covered, and our team will follow up. That can be a short call with Mitch Kaplan or Deb Wong if you'd like one. For privacy requests specifically, such as copies of records or deletion, you can email privacy@exactlychat.com."
+  }
+ ],
+ "autoflags": []
+}

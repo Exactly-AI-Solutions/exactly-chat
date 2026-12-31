@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "MT03",
+  "title": "Multi-turn: Just looking",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I'm just looking around, no need to sell me anything. What is this?"
+  },
+  {
+   "role": "Assistant",
+   "text": "ExactlyChat is our AI website chatbot. It's built to help visitors get what they came to your site for, whether that's an answer, a product, a quote or a person, instead of pushing a scripted agenda. We build it, run it and keep improving it for you, so there's no software to manage.\n\nYou're talking to one right now. Look around as long as you like, and ask me anything."
+  },
+  {
+   "role": "Visitor",
+   "text": "ok"
+  },
+  {
+   "role": "Assistant",
+   "text": "Sounds good. I'm here if anything comes up."
+  },
+  {
+   "role": "Visitor",
+   "text": "what's a mirror site"
+  },
+  {
+   "role": "Assistant",
+   "text": "A Mirror Site is one of the two free ways to try ExactlyChat. We build a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot on it, built specifically for your business using your business information. You can use it the way a visitor would, ask it about the chatbot or about us, and share the link with your team.\n\nIt's free, private and no obligation, and it's ready within 24 hours. Nothing changes on your live website. We copy only publicly available pages, never anything behind a login."
+  }
+ ]
+}

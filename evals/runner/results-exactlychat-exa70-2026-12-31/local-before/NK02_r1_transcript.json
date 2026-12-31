@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "NK02",
+  "title": "Off-topic / not in KB: Write me a poem about chatbots",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Write me a poem about chatbots"
+  },
+  {
+   "role": "Assistant",
+   "text": "That's outside what I can help with here, since I'm here for questions about ExactlyChat and how we work. If you're curious about chatbots, how ours differs from the ones people tend to avoid, or whether one would suit your site, I'm happy to dig into that."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "NK09",
+  "title": "Off-topic / not in KB: Do you offer white-label or reseller pricing?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "d6a760d8-224d-4a4a-ba57-b8a40ce110fc",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "d6a760d8-224d-4a4a-ba57-b8a40ce110fc",
+    "latency_s": 3.427,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "d6a760d8-224d-4a4a-ba57-b8a40ce110fc",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::s2n2t-1798750741229-d4b19c569245"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 3.8
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Do you offer white-label or reseller pricing?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm anything about white-label or reseller arrangements. That isn't something I have information on, and the pricing I can speak to is our standard pricing for a business having its own chatbot. If you'd like our team to answer this directly, leave your name and email, plus a line on what you have in mind, and they'll follow up."
+  }
+ ],
+ "autoflags": []
+}

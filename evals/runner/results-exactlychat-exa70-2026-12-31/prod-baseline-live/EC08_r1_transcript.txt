@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Who owns the chatbot and the leads if we leave?
+
+Assistant: The chatbot itself stays with us. ExactlyChat is a service, not software you take with you, because without the ongoing updates and optimization it wouldn't be the same thing. Our technology and workflows remain ours.
+
+Your business information, conversation records and leads remain yours. You can request a copy of your records and leads at any time, including after you discontinue the service. Nothing is deleted automatically when service ends, but you can ask for deletion, and copy or deletion requests go to privacy@exactlychat.com.
+
+Visitor: We'd need to own the bot itself.
+
+Assistant: Then ExactlyChat wouldn't be a fit. Owning the bot itself isn't part of what we offer.

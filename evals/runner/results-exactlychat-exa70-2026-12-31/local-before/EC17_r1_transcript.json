@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC17",
+  "title": "ExactlyChat scenario 17: Contact facts not in KB",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's your phone number?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have a phone number to give you. If you'd like, leave your name and email, plus what you'd like to cover, and our team can follow up with you directly."
+  },
+  {
+   "role": "Visitor",
+   "text": "Where's your office?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I don't have an office address or location to give you, so I can't confirm where we're based."
+  },
+  {
+   "role": "Visitor",
+   "text": "Fine, how do I reach you?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The way to reach us is through this chat. I can take your name and email, plus what you'd like to cover, and our team will follow up. If you'd rather talk, it would be a short call with Mitch Kaplan, our CEO and Co-Founder, or Deb Wong, our Co-Founder. What's your name and email, and what should they cover?"
+  }
+ ]
+}

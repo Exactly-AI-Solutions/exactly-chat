@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF04",
+  "title": "Short factual: Do you have a free trial?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "758e4e23-8507-4534-a4dd-d5238bf9afdb",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "758e4e23-8507-4534-a4dd-d5238bf9afdb",
+    "latency_s": 5.979,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "758e4e23-8507-4534-a4dd-d5238bf9afdb",
+     "x-response-tier": "SHORT",
+     "x-response-tier-overrun": "true",
+     "x-vercel-id": "sfo1::iad1::z69t5-1798750851680-704cd708337a"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 6.4
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Do you have a free trial?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We have two free ways to try ExactlyChat before committing to anything, both with no changes to your live website.\n\n- **Mirror Site:** a private replica of 5 to 10 pages of your site with a working ExactlyChat chatbot built specifically for your business. You can test it yourself and share it with your team. It's ready within 24 hours.\n- **Quick Preview:** a visual preview of your homepage with our standard chatbot frame in your colors and fonts, ready in about a minute. It's a picture, not a working chatbot.\n\nThe Mirror Site is the one that shows you how it actually behaves. Want me to start one? I'd just need your website address."
+  }
+ ],
+ "autoflags": []
+}

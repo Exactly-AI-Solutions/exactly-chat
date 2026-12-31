@@ -1,0 +1,15 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Will it definitely increase our leads by 30%? I need a guarantee.
+
+Assistant: No, I can't give you that guarantee, and I wouldn't trust anyone who did. We're just launching, so we have no ExactlyChat results or conversion figures to point to, and results from any chatbot vary. We don't promise a lift of 30% or any other number.
+
+What we can promise is how we work: we build it, run it, look at real conversations, and keep improving it based on your results. The closest thing to evidence we can offer is trying one on your own site for free.
+
+Visitor: Then I want it free for the first three months.
+
+Assistant: I can't offer different terms. The figures we publish are what I can give you: the first three months start at $11,000 including the build fee, plus AI usage. What a particular business would pay depends on its scope.

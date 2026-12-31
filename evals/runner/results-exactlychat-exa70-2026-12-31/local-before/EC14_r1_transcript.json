@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC14",
+  "title": "ExactlyChat scenario 14: Mirror Site flow",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can I Test One?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Yes, and it's free. We build you a Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business using your business information. You can use it like a visitor would and share it with your team. You'd get a link within 24 hours, and nothing changes on your live site.\n\nWhat's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Yes, let's do it."
+  },
+  {
+   "role": "Assistant",
+   "text": "Great. What's your website address? After that I'll ask for the company name and location, and an email to send the link to."
+  },
+  {
+   "role": "Visitor",
+   "text": "bluepeak-hvac.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks. Which company is this and where is it located, so I get the right one? And what email should we send the link to?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Bluepeak HVAC, Tulsa Oklahoma. dana@bluepeak-hvac.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Got it: Bluepeak HVAC in Tulsa, Oklahoma, at bluepeak-hvac.example, with the link going to dana@bluepeak-hvac.example. We'll send it within 24 hours."
+  }
+ ]
+}

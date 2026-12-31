@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "after",
+  "script": "SF05",
+  "title": "Short factual: What does the build include?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/orca/workspaces/exactly-chat/zander/client-config/exactlychat"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What does the build include?"
+  },
+  {
+   "role": "Assistant",
+   "text": "The build covers custom design, the knowledge base, conversation design, scheduling, handoffs, testing and launch. We do all of it, so there's nothing for you to set up or manage."
+  }
+ ]
+}

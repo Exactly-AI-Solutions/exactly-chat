@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP02",
+  "title": "Opener hero: visitor replies 'How much does it cost?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "3572deb8-a565-4f98-96ed-97b0417040c4",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "3572deb8-a565-4f98-96ed-97b0417040c4",
+    "latency_s": 2.766,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "3572deb8-a565-4f98-96ed-97b0417040c4",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::wqj68-1798750761563-12ca695861ef"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 3.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener hero, fixed widget text, no model call]",
+   "text": "Thanks for clicking. Excited to show you our stuff and answer any questions you have.\n\nClick any of these chips or just start chatting."
+  },
+  {
+   "role": "Visitor",
+   "text": "How much does it cost?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, one-time and paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage."
+  }
+ ],
+ "autoflags": []
+}

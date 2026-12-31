@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "NK06",
+  "title": "Off-topic / not in KB: Can it do voice calls?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it do voice calls?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Voice calls aren't something I can confirm. ExactlyChat is a website chatbot, and what I know about it covers text conversations on your site, not phone or voice.\n\nIf you'd like a real answer on that, leave your website address and one comes back within a business day."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "MT08",
+  "title": "Multi-turn: Interested",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+    "latency_s": 3.646,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::gng4f-1798750696883-d3dd04866fd5"
+    }
+   },
+   {
+    "sent_cid": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+    "latency_s": 3.847,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::k4b5l-1798750700588-0a04996f5a3d"
+    }
+   },
+   {
+    "sent_cid": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+    "latency_s": 1.805,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "ee7b95a4-6058-4b96-a4b4-5d26cd209e0a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::wtc85-1798750704388-0a36f502981f"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 3,
+  "total_secs": 9.7
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "I'm interested in trying it"
+  },
+  {
+   "role": "Assistant",
+   "text": "Great. We'll build you a Mirror Site, which is free: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built specifically for your business. You can try it as a visitor would and share it with your team. You'd get a link within 24 hours, and nothing changes on your live site.\n\nWhat's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "acme-hvac.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Thanks. What's the company name and location, and what email should we send the link to?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Acme HVAC, Denver Colorado, sam@acme-hvac.example"
+  },
+  {
+   "role": "Assistant",
+   "text": "Got it: Acme HVAC in Denver, Colorado, at acme-hvac.example, with the link going to sam@acme-hvac.example. We'll send it within 24 hours."
+  }
+ ],
+ "autoflags": []
+}

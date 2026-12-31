@@ -1,0 +1,12 @@
+{
+ "id": "MT01",
+ "title": "Multi-turn: Cost then clarify",
+ "category": "multi-turn",
+ "turns": [
+  "How much does it cost?",
+  "What do I get for the monthly part?",
+  "And the AI usage?",
+  "ok got it"
+ ],
+ "challenge_turns": []
+}

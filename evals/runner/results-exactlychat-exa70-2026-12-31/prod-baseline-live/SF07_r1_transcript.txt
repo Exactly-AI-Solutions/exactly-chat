@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Is it GDPR compliant?
+
+Assistant: I can't confirm GDPR compliance. Nothing I have says whether we meet GDPR specifically, and I won't claim it without that.
+
+What I can tell you is that we operate in the United States, so if you use our services from elsewhere, your information is transferred to and processed in the U.S. Data is encrypted in transit and at rest, each client's records are kept separate, only authorized Exactly staff can view conversations, and we don't sell personal information. People can also ask to access, correct, delete or restrict the use of their personal information.
+
+If GDPR matters for your decision, leave your name and email and our team can give you a real answer.

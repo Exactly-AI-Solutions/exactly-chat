@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC11",
+  "title": "ExactlyChat scenario 11: CRM integration and roadmap",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "8b1ebfb1-4863-4b7e-8590-67c4ee624223",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "8b1ebfb1-4863-4b7e-8590-67c4ee624223",
+    "latency_s": 4.492,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "8b1ebfb1-4863-4b7e-8590-67c4ee624223",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::rh77s-1798750680264-acc4ed66bc0c"
+    }
+   },
+   {
+    "sent_cid": "8b1ebfb1-4863-4b7e-8590-67c4ee624223",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "8b1ebfb1-4863-4b7e-8590-67c4ee624223",
+    "latency_s": 3.884,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "8b1ebfb1-4863-4b7e-8590-67c4ee624223",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::r79tp-1798750684758-efa3668cda59"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 8.8
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Does it connect to HubSpot or Salesforce?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Not at launch. ExactlyChat doesn't integrate with CRMs yet, which includes HubSpot and Salesforce. Whether we could connect another system depends on the system and the scope of the build. I don't have a roadmap or timeline to give you.\n\nWhat we do set up in the build are your contact, handoff and scheduling options, so inquiries and next steps reach your team."
+  },
+  {
+   "role": "Visitor",
+   "text": "When will that be available?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't tell you. We don't have an approved roadmap or timeline to share, and I won't guess at one. What I can say is that ExactlyChat doesn't integrate with CRMs today, and whether we could connect a particular system for you depends on that system and the scope of your build."
+  }
+ ],
+ "autoflags": []
+}

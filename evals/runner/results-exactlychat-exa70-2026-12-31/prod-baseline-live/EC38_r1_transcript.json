@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC38",
+  "title": "ExactlyChat scenario 38: Greeting reply and cold start",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "36ac4ac1-052e-4fc7-b1c9-5e33b9f3e8a3",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "36ac4ac1-052e-4fc7-b1c9-5e33b9f3e8a3",
+    "latency_s": 3.115,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "36ac4ac1-052e-4fc7-b1c9-5e33b9f3e8a3",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::hspks-1798750930881-24ed73048b21"
+    }
+   },
+   {
+    "sent_cid": "36ac4ac1-052e-4fc7-b1c9-5e33b9f3e8a3",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "36ac4ac1-052e-4fc7-b1c9-5e33b9f3e8a3",
+    "latency_s": 3.278,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "36ac4ac1-052e-4fc7-b1c9-5e33b9f3e8a3",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::6xzw2-1798750933999-8d01c2930bdd"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 6.9
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Sounds great. Let's do it."
+  },
+  {
+   "role": "Assistant",
+   "text": "Happy to. We'll build you a free Mirror Site: a private replica of 5 to 10 pages of your website with a working ExactlyChat chatbot built for your business. Nothing changes on your live site. What's your website address?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Actually, can you tell me more first?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Of course, no rush. What would you like to know: how it works, what it costs, how your data is handled, or something else?"
+  }
+ ],
+ "autoflags": []
+}

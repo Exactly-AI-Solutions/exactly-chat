@@ -1,0 +1,58 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "OP14",
+  "title": "Opener final-ask: visitor replies 'How do you keep improving it?'",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "fd676322-8402-4eb1-a2df-b41a7fb44c9e",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "fd676322-8402-4eb1-a2df-b41a7fb44c9e",
+    "latency_s": 5.138,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "fd676322-8402-4eb1-a2df-b41a7fb44c9e",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::rqpsb-1798750816269-664c3717aed1"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 5.6
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener final-ask, fixed widget text, no model call]",
+   "text": "What more would you like to know about us?\n\nWe can get into anything from the way our chatbots interact with website visitors to how we'd build, manage and continually improve one for your business.\n\nClick any of these chips or just start chatting."
+  },
+  {
+   "role": "Visitor",
+   "text": "How do you keep improving it?"
+  },
+  {
+   "role": "Assistant",
+   "text": "We look at how your chatbot is actually doing and change it based on what we find. We review its real conversations: where it helped, where it lost people, and what should change. Then we update its answers, its conversation design and the business information it works from. That's part of our Done For You (DFY) service, not an add-on. DFY stands for Done For You: we build, launch, run and keep improving your chatbot, so you don't have to.\n\nYou see the results in the Report Card, which covers conversation activity, the next steps visitors took, what we've learned and what we've improved. Expect an early update at about two weeks, a first full report after one month, then reports every two weeks. The conversations also show what visitors are looking for and where your website could work better, and we pass those observations on too.\n\nWhat we learn across all our work improves how we design and tune chatbots in general. One client's information never transfers to another client's chatbot."
+  }
+ ],
+ "autoflags": []
+}

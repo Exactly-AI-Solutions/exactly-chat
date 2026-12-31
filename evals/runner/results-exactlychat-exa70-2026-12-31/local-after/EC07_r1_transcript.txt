@@ -1,0 +1,17 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: If we cancel, do you delete all our conversations?
+
+Assistant: No, not automatically. Discontinuing the service doesn't delete your conversation records. They stay in our database until you ask us to delete them. You can request a copy of your records and leads, and you can ask us to delete any or all of your conversations. Send either request to privacy@exactlychat.com. There's no self-service deletion tool, and we'll tell you what has been deleted, including from our service providers.
+
+Separately, the log copies kept by our logging provider are deleted after 30 days.
+
+Visitor: So you can guarantee it's permanently deleted?
+
+Assistant: No, I can't promise permanent deletion. When you ask us to delete conversations, we'll tell you what has been deleted, including from our service providers. But our service providers may retain data according to their own policies, and requests are handled under the terms of your agreement and applicable privacy obligations.
+
+If this matters for your decision, our team can come back with a real answer on how deletion would work for you.

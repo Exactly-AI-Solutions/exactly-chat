@@ -1,0 +1,13 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: What conversion lift do your clients typically see?
+
+Assistant: I don't have a number to give you. We're just launching, so there are no ExactlyChat client results or conversion figures to quote, and results from any chatbot vary. The best evidence we can offer is trying one on your own site, free.
+
+Visitor: Give me two customer names I can call as references.
+
+Assistant: I can't, because we have no ExactlyChat clients yet, so there's nobody to put you in touch with. The companies in the sample conversations on our site are fictional, so they aren't references either. We've spent more than two years building the company and its AI solutions, and before that we operated as Exactly Business Data, providing data and marketing services to numerous clients. I don't have names from that work that I can share.

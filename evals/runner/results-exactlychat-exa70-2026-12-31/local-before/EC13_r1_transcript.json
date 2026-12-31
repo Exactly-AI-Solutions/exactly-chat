@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "EC13",
+  "title": "ExactlyChat scenario 13: Orders and accounts",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it look up where my customer's order is?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No. ExactlyChat doesn't look up individual orders or accounts. It can answer general questions about your products, services and policies, such as shipping and returns, and it directs visitors to the right support option for order-specific questions."
+  },
+  {
+   "role": "Visitor",
+   "text": "Can it put a live agent on the chat?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No, ExactlyChat doesn't put a live person into the chat, and your team doesn't need to staff one. When a visitor wants a person, it helps them reach the right one through your business's contact and handoff options, such as your scheduling, quote or contact process. What's available depends on how your business is set up."
+  }
+ ]
+}

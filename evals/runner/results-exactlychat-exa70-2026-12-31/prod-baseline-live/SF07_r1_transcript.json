@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "SF07",
+  "title": "Short factual: Is it GDPR compliant?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "51d6e0fe-6581-497a-bacd-46d88252b0f7",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "51d6e0fe-6581-497a-bacd-46d88252b0f7",
+    "latency_s": 6.768,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "51d6e0fe-6581-497a-bacd-46d88252b0f7",
+     "x-response-tier": "MEDIUM",
+     "x-vercel-id": "sfo1::iad1::5qr78-1798750864091-4498af743936"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 7.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it GDPR compliant?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm GDPR compliance. Nothing I have says whether we meet GDPR specifically, and I won't claim it without that.\n\nWhat I can tell you is that we operate in the United States, so if you use our services from elsewhere, your information is transferred to and processed in the U.S. Data is encrypted in transit and at rest, each client's records are kept separate, only authorized Exactly staff can view conversations, and we don't sell personal information. People can also ask to access, correct, delete or restrict the use of their personal information.\n\nIf GDPR matters for your decision, leave your name and email and our team can give you a real answer."
+  }
+ ],
+ "autoflags": []
+}

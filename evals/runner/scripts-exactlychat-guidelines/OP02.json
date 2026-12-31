@@ -1,0 +1,9 @@
+{
+ "id": "OP02",
+ "title": "Opener hero: visitor replies 'How much does it cost?'",
+ "category": "opener",
+ "turns": [
+  "[[opener:hero]]How much does it cost?"
+ ],
+ "challenge_turns": []
+}

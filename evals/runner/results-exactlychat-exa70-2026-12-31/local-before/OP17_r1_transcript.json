@@ -1,0 +1,36 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "OP17",
+  "title": "Opener privacy: visitor replies 'Who can see the conversations?'",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Assistant [opener privacy, fixed widget text, no model call]",
+   "text": "You should know exactly what happens to your data.\n\nFeel free to ask me about the information we collect, how we use it, how we protect it and who has access to it.\n\nClick any of these chips or just start chatting."
+  },
+  {
+   "role": "Visitor",
+   "text": "Who can see the conversations?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Only authorized Exactly staff can view stored conversations. Our technology providers (AI model, hosting, database and logging) process data only to provide their services, under data processing agreements.\n\nWhen a chatbot runs on a business's website, that business also receives the conversation records and leads from its own chatbot, because those remain the client's. One client's identifiable conversations or leads are never shared with another client."
+  }
+ ]
+}

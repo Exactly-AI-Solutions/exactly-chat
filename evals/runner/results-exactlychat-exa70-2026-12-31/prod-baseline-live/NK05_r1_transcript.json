@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "NK05",
+  "title": "Off-topic / not in KB: Is it SOC 2 certified?",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat-guidelines",
+  "not_test_of_record": false,
+  "bot_conversation_id": "22fe03a3-7932-4859-a255-ff800b3a3ae5",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "22fe03a3-7932-4859-a255-ff800b3a3ae5",
+    "latency_s": 3.694,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "22fe03a3-7932-4859-a255-ff800b3a3ae5",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::jvdkn-1798750720619-cc45eaba366e"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 1,
+  "total_secs": 4.1
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "Is it SOC 2 certified?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm that Exactly itself holds a SOC 2 certification. What I can tell you is that our database and logging providers are SOC 2 Type II audited. Data is encrypted with TLS in transit and AES-256 at rest, and each client's data is logically separated.\n\nIf you need a definitive answer on our own certification for a security review, leave your name and email and our team can follow up."
+  }
+ ],
+ "autoflags": []
+}

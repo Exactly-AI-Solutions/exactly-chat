@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Where are you based?
+
+Assistant: We operate in the United States, but I don't have a specific city or office address to give you. If you'd like, leave your name and email and our team can answer that directly.

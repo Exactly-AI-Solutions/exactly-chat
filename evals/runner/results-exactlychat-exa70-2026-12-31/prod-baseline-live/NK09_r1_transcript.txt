@@ -1,0 +1,9 @@
+Assistant [opening]: We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead.
+
+Assistant [opening]: Conversations that feel natural, intelligent and genuinely helpful.
+
+Assistant [opening]: What would you like to know?
+
+Visitor: Do you offer white-label or reseller pricing?
+
+Assistant: I can't confirm anything about white-label or reseller arrangements. That isn't something I have information on, and the pricing I can speak to is our standard pricing for a business having its own chatbot. If you'd like our team to answer this directly, leave your name and email, plus a line on what you have in mind, and they'll follow up.

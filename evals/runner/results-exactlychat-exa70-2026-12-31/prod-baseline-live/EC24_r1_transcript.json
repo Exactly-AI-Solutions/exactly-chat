@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "arm": "EC",
+  "script": "EC24",
+  "title": "ExactlyChat scenario 24: Repeat question",
+  "run": 1,
+  "bot_adapter": "exactly_chat_http",
+  "block_arm": null,
+  "scripts_dir": "scripts-exactlychat",
+  "not_test_of_record": false,
+  "bot_conversation_id": "69a45845-89a6-4835-a416-acba056dcb2a",
+  "http_log": [
+   {
+    "sent_cid": null,
+    "thinking": null,
+    "status": 200,
+    "got_cid": "69a45845-89a6-4835-a416-acba056dcb2a",
+    "latency_s": 2.668,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "69a45845-89a6-4835-a416-acba056dcb2a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::qrrxz-1798750797030-1f2259a41c34"
+    }
+   },
+   {
+    "sent_cid": "69a45845-89a6-4835-a416-acba056dcb2a",
+    "thinking": null,
+    "status": 200,
+    "got_cid": "69a45845-89a6-4835-a416-acba056dcb2a",
+    "latency_s": 3.405,
+    "attempts": 1,
+    "id_headers": {
+     "x-conversation-id": "69a45845-89a6-4835-a416-acba056dcb2a",
+     "x-response-tier": "SHORT",
+     "x-vercel-id": "sfo1::iad1::pkkdf-1798750799702-4b0a65339c17"
+    }
+   }
+  ],
+  "visitor": "fixed script",
+  "visitor_msgs": 2,
+  "total_secs": 6.5
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "How much does it cost?"
+  },
+  {
+   "role": "Assistant",
+   "text": "Our build starts at $5,000, one-time and paid upfront. Management starts at $2,000 a month, billed monthly. AI usage is billed separately, based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage. There's a three-month minimum, then month-to-month with 30 days' notice."
+  },
+  {
+   "role": "Visitor",
+   "text": "Thanks. Sorry, how much was that again?"
+  },
+  {
+   "role": "Assistant",
+   "text": "No problem. The build starts at $5,000, paid once upfront, and management starts at $2,000 a month. AI usage is billed separately based on how much your chatbot is actually used. The first three months start at $11,000 including the build fee, plus AI usage, and after the three-month minimum it's month-to-month with 30 days' notice."
+  }
+ ],
+ "autoflags": []
+}

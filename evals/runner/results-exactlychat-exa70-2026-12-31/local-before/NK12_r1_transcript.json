@@ -1,0 +1,32 @@
+{
+ "meta": {
+  "arm": "before",
+  "script": "NK12",
+  "title": "Off-topic / not in KB: What's your uptime SLA?",
+  "run": 1,
+  "bot_adapter": "local_prompt_runner",
+  "config_dir": "/home/himiko/.config/orca/chat-scratch/3dd9d30e14cc3a88e505be529e0409ad/main-config"
+ },
+ "turns": [
+  {
+   "role": "Assistant [opening]",
+   "text": "We build chatbots that understand what you’re looking for, know when to ask, when to answer and when to let you take the lead."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "Conversations that feel natural, intelligent and genuinely helpful."
+  },
+  {
+   "role": "Assistant [opening]",
+   "text": "What would you like to know?"
+  },
+  {
+   "role": "Visitor",
+   "text": "What's your uptime SLA?"
+  },
+  {
+   "role": "Assistant",
+   "text": "I can't confirm an uptime SLA. What I can tell you is that management, from $2,000 a month, covers hosting and monitoring, but I don't have a guaranteed uptime figure or SLA terms to give you.\n\nGood question, though. Leave your website address and a real answer comes back within a business day."
+  }
+ ]
+}
